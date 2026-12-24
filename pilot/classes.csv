@@ -1,0 +1,21 @@
+id,name,train,validation,test,train_patches,validation_patches,test_patches,train_crop_pct
+0,Background,68269,34383,47723,12,4,4,
+1,Meadow,43569,10992,4712,12,4,4,38.95
+2,Soft winter wheat,8074,4465,1626,6,3,1,7.218
+3,Maize,24435,5001,1705,7,3,2,21.844
+4,Winter barley,1210,2691,1494,5,3,2,1.082
+5,Winter rapeseed,534,677,255,1,1,1,0.477
+6,Spring barley,1192,0,161,2,0,2,1.066
+7,Sunflower,1319,1229,0,2,1,0,1.179
+8,Grapevine,5611,511,2114,2,1,1,5.016
+9,Beet,841,0,0,1,0,0,0.752
+10,Winter triticale,581,0,610,2,0,1,0.519
+11,Winter durum wheat,6243,120,344,3,1,1,5.581
+12,"Fruits, vegetables & flowers",5989,0,2160,3,0,1,5.354
+13,Potatoes,5187,0,0,4,0,0,4.637
+14,Leguminous fodder,3655,1004,1399,6,2,2,3.268
+15,Soybeans,696,0,0,3,0,0,0.622
+16,Orchard,692,32,0,3,1,0,0.619
+17,Mixed cereal,1330,0,383,3,0,1,1.189
+18,Sorghum,701,0,0,3,0,0,0.627
+19,Void,16480,4431,850,12,4,4,
