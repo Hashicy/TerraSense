@@ -1,0 +1,17 @@
+S2 median matches source
+Horizontal 999 edge pairs. Contrast ratios for shifts -4 through +4 pixels [0.96 0.91 1.08 1.37 1.67 1.35 1.04 1.01 0.93] peak 0
+Vertical 1108 edge pairs. Contrast ratios for shifts -4 through +4 pixels [0.92 0.94 1.01 1.44 1.56 1.27 1.07 1.02 1.05] peak 0
+S1A median matches source
+Horizontal 999 edge pairs. Contrast ratios for shifts -4 through +4 pixels [0.95 0.94 0.97 1.   1.07 1.07 0.98 0.9  0.88] peak 0
+Vertical 1108 edge pairs. Contrast ratios for shifts -4 through +4 pixels [0.89 0.89 1.03 1.06 1.03 0.93 0.91 0.95 0.91] peak -1
+All five grids match {(Affine(9.992553487179066, 0.0, 844706.6714114695,
+       0.0, -9.992553418669559, 6586448.215841291), BoundingBox(left=844706.6714114695, bottom=6585169.169003701, right=845985.7182578284, top=6586448.215841291))}
+Additional check using mean absolute differences over all dates, channels 0 and 1 separately
+S1A 0 horizontal [0.985 0.991 0.999 1.006 1.028 1.023 0.992 0.981 0.976] peak 0
+S1A 0 vertical [0.976 0.984 0.997 1.017 1.02  0.994 0.985 0.987 0.983] peak 0
+S1A 1 horizontal [0.992 0.989 1.001 1.026 1.039 1.038 1.002 0.972 0.98 ] peak 0
+S1A 1 vertical [0.983 0.992 1.006 1.034 1.042 1.016 0.994 0.999 0.993] peak 0
+S2 0 horizontal [0.999 0.986 1.065 1.288 1.442 1.228 1.04  1.006 0.988] peak 0
+S2 0 vertical [0.969 0.975 1.027 1.274 1.362 1.154 1.041 1.036 1.04 ] peak 0
+S2 1 horizontal [0.991 0.977 1.071 1.31  1.482 1.255 1.042 1.    0.983] peak 0
+S2 1 vertical [0.959 0.965 1.032 1.309 1.396 1.167 1.037 1.027 1.033] peak 0
