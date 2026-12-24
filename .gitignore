@@ -9,3 +9,6 @@ __pycache__/
 *.qgz~
 *.log
 /checkpoints/
+
+# Superseded project with external layer paths
+/gis/TerraSense_30000.qgz

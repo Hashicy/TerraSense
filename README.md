@@ -1,29 +1,59 @@
-# TerraSense • 12-week research log
+# TerraSense
 
-Does adding Sentinel-1 radar help identify crops early when prolonged cloud cover interrupts Sentinel-2 observations?
+Can Sentinel-1 radar improve early crop identification when cloud cover interrupts Sentinel-2 observations?
 
-| Weeks | Milestone | Evidence to move on |
-|---|---|---|
-| 1–2 | Acquire and validate | Inspect optical, radar and class boundaries in QGIS. Check multiple patches across folds, record dates, ignore codes and spatial splits. |
-| 3–4 | Optical baseline | Train a Random Forest on per-pixel optical summaries up to fixed calendar cutoffs. Record validation mean IoU and per-class F1. |
-| 5–6 | Radar test | Compare optical, radar and combined features on identical pixels and dates. Measure paired score changes. |
-| 7–9 | Architecture decision | If summaries miss growth timing, test a GRU against the forest. Keep added complexity only if validation gains justify runtime. |
-| 10–11 | Research validation | Freeze settings. Evaluate held-out spatial folds under 0, 14 and 28 day optical gaps ending at each cutoff. Report variation across folds and inspect errors in QGIS. |
-| 12 | Report | Reproduce one run from scratch. Archive splits, settings, maps, metrics and limitations. |
+**Milestone 1 · Data preparation.** This repository contains a 20-patch optical pilot and a paired radar example. Optical baseline training and radar comparisons are planned. No model scores have been reported yet.
 
-The gap lengths and baseline are starting proposals. Simulated gaps test missing observations, not actual cloud detection. Exclude future images from all features and fit preprocessing only on training folds. Keep Haryana separate until local labels are verified.
+## Explore the maps
 
-## Milestone 1 • First exercise
+Open [TerraSense Spectral](gis/TerraSense_Spectral.qgz) in QGIS. The project includes eight embedded layers. Toggle the top three layers individually to compare NDVI, false colour and true colour for 23 May 2019. The [five-layer alignment project](gis/TerraSense_Portable.qgz) is also self-contained.
 
-In QGIS drag the five TIFF files from gis into a blank project. Put S2_overlay on top of S2_median_channel0. Right-click the top layer and choose Zoom to Layer. Toggle it off and on. Yellow marks changes in label ID, including background and ignored areas. Adjacent fields of the same class can share a label. Repeat with S1A. Look for a consistent shift at several distinct corners. Record a pass, fail or uncertain for each sensor and save the project in gis.
+![NDVI in QGIS](spectral/window.png)
 
-The previews use channel zero medians across all available dates for visual inspection only. The common north-up grid approximates the supplied slightly rotated footprint with its bounding box in EPSG:2154. It cannot independently verify absolute geolocation. Never use these previews as early-season training features.
+## Follow the growing season
 
-## Rebuild from this directory
+Patch 30000 has 46 optical acquisitions. The exploratory quality screen retained 30 dates. The median maize NDVI rose from 0.157 on 23 May to 0.823 on 7 July while winter barley fell from 0.771 to 0.211. These are patch-level observations. Full-season screening must be replaced with cutoff-aware screening before early prediction.
+
+![Growth curves for six agricultural classes](phenology/growth.png)
+
+[Screening method](phenology/README.md) · [Measurements](phenology/curves.csv) · [Quality flags](phenology/quality.csv)
+
+## Spatial pilot
+
+| Split | Folds | Patches | Crop pixels | Classes present |
+|---|---|---:|---:|---:|
+| Training | 1–3 | 12 | 111,859 | 18 |
+| Validation | 4 | 4 | 26,722 | 10 |
+| Test | 5 | 4 | 16,963 | 12 |
+
+The nearest cross-split bounding boxes are 4.61 km apart. All splits share four tiles. Evaluation covers only a subset of classes. Patch 40240 has weak vertical edge contrast and remains flagged for review.
+
+![Agricultural training pixel distribution](pilot/imbalance.png)
+
+[Split methodology](pilot/README.md) · [Manifest](pilot/manifest.csv) · [Class counts](pilot/classes.csv) · [Alignment checks](pilot/alignment.csv)
+
+## Reproduce locally
+
+Run from the repository root with Python 3.13 and curl with range support. The first block downloads one sample and the metadata. The second retrieves the remaining pilot patches. Allow about 1 GB of free space. Rerun the download command if a transfer fails.
+
 ```sh
-.venv/bin/python fetch.py S2_30000.npy S1A_30000.npy TARGET_30000.npy
-.venv/bin/python inspect_patch.py
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python fetch.py S2_30000.npy S1A_30000.npy TARGET_30000.npy
+python inspect_patch.py
+python scripts/alignment.py
+(cd spectral && python maps.py)
+python phenology/run.py
 ```
 
-Source [PASTIS-R](https://zenodo.org/records/5735646) • [Benchmark](https://github.com/VSainteuf/pastis-benchmark). The script reads selected ZIP entries and checks their CRCs. Only ascending radar is included in this pilot.
-# TerraSense
+```sh
+python pilot/select_patches.py
+python pilot/download.py
+python pilot/build.py
+python pilot/edges.py
+```
+
+The QGIS projects are ready to open without rebuilding. Optional PyQGIS builders target QGIS 4.0.3 on macOS and require its bundled Python environment. Raw archives, generated NPZ files and the local environment stay outside Git.
+
+[Research roadmap](ROADMAP.md) · [Data attribution and licence](DATA.md)
