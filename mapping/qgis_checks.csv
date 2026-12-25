@@ -1,0 +1,389 @@
+patch,layer,opaque_samples_of_2916
+10467,Confidence | Forest | Apr,1894
+10467,Confidence | Forest | Jul,1894
+10467,Confidence | Forest | Jun,1894
+10467,Confidence | Forest | Mar,1894
+10467,Confidence | Forest | May,1894
+10467,Confidence | Forest | Oct,1894
+10467,Confidence | Logistic | Apr,1894
+10467,Confidence | Logistic | Jul,1894
+10467,Confidence | Logistic | Jun,1894
+10467,Confidence | Logistic | Mar,1894
+10467,Confidence | Logistic | May,1894
+10467,Confidence | Logistic | Oct,1894
+10467,Confidence | Weighted forest | Apr,1894
+10467,Confidence | Weighted forest | Jul,1894
+10467,Confidence | Weighted forest | Jun,1894
+10467,Confidence | Weighted forest | Mar,1894
+10467,Confidence | Weighted forest | May,1894
+10467,Confidence | Weighted forest | Oct,1894
+10467,Confidence | Weighted logistic | Apr,1894
+10467,Confidence | Weighted logistic | Jul,1894
+10467,Confidence | Weighted logistic | Jun,1894
+10467,Confidence | Weighted logistic | Mar,1894
+10467,Confidence | Weighted logistic | May,1894
+10467,Confidence | Weighted logistic | Oct,1894
+10467,Entropy | Forest | Apr,1894
+10467,Entropy | Forest | Jul,1894
+10467,Entropy | Forest | Jun,1894
+10467,Entropy | Forest | Mar,1894
+10467,Entropy | Forest | May,1894
+10467,Entropy | Forest | Oct,1894
+10467,Entropy | Logistic | Apr,1894
+10467,Entropy | Logistic | Jul,1894
+10467,Entropy | Logistic | Jun,1894
+10467,Entropy | Logistic | Mar,1894
+10467,Entropy | Logistic | May,1894
+10467,Entropy | Logistic | Oct,1894
+10467,Entropy | Weighted forest | Apr,1894
+10467,Entropy | Weighted forest | Jul,1894
+10467,Entropy | Weighted forest | Jun,1894
+10467,Entropy | Weighted forest | Mar,1894
+10467,Entropy | Weighted forest | May,1894
+10467,Entropy | Weighted forest | Oct,1894
+10467,Entropy | Weighted logistic | Apr,1894
+10467,Entropy | Weighted logistic | Jul,1894
+10467,Entropy | Weighted logistic | Jun,1894
+10467,Entropy | Weighted logistic | Mar,1894
+10467,Entropy | Weighted logistic | May,1894
+10467,Entropy | Weighted logistic | Oct,1894
+10467,Error | Forest | Apr,1894
+10467,Error | Forest | Jul,1894
+10467,Error | Forest | Jun,1894
+10467,Error | Forest | Mar,1894
+10467,Error | Forest | May,1894
+10467,Error | Forest | Oct,1894
+10467,Error | Logistic | Apr,1894
+10467,Error | Logistic | Jul,1894
+10467,Error | Logistic | Jun,1894
+10467,Error | Logistic | Mar,1894
+10467,Error | Logistic | May,1894
+10467,Error | Logistic | Oct,1894
+10467,Error | Weighted forest | Apr,1894
+10467,Error | Weighted forest | Jul,1894
+10467,Error | Weighted forest | Jun,1894
+10467,Error | Weighted forest | Mar,1894
+10467,Error | Weighted forest | May,1894
+10467,Error | Weighted forest | Oct,1894
+10467,Error | Weighted logistic | Apr,1894
+10467,Error | Weighted logistic | Jul,1894
+10467,Error | Weighted logistic | Jun,1894
+10467,Error | Weighted logistic | Mar,1894
+10467,Error | Weighted logistic | May,1894
+10467,Error | Weighted logistic | Oct,1894
+10467,Ground truth,1894
+10467,Prediction | Forest | Apr,1894
+10467,Prediction | Forest | Jul,1894
+10467,Prediction | Forest | Jun,1894
+10467,Prediction | Forest | Mar,1894
+10467,Prediction | Forest | May,1894
+10467,Prediction | Forest | Oct,1894
+10467,Prediction | Logistic | Apr,1894
+10467,Prediction | Logistic | Jul,1894
+10467,Prediction | Logistic | Jun,1894
+10467,Prediction | Logistic | Mar,1894
+10467,Prediction | Logistic | May,1894
+10467,Prediction | Logistic | Oct,1894
+10467,Prediction | Weighted forest | Apr,1894
+10467,Prediction | Weighted forest | Jul,1894
+10467,Prediction | Weighted forest | Jun,1894
+10467,Prediction | Weighted forest | Mar,1894
+10467,Prediction | Weighted forest | May,1894
+10467,Prediction | Weighted forest | Oct,1894
+10467,Prediction | Weighted logistic | Apr,1894
+10467,Prediction | Weighted logistic | Jul,1894
+10467,Prediction | Weighted logistic | Jun,1894
+10467,Prediction | Weighted logistic | Mar,1894
+10467,Prediction | Weighted logistic | May,1894
+10467,Prediction | Weighted logistic | Oct,1894
+20541,Confidence | Forest | Apr,765
+20541,Confidence | Forest | Jul,765
+20541,Confidence | Forest | Jun,765
+20541,Confidence | Forest | Mar,765
+20541,Confidence | Forest | May,765
+20541,Confidence | Forest | Oct,765
+20541,Confidence | Logistic | Apr,765
+20541,Confidence | Logistic | Jul,765
+20541,Confidence | Logistic | Jun,765
+20541,Confidence | Logistic | Mar,765
+20541,Confidence | Logistic | May,765
+20541,Confidence | Logistic | Oct,765
+20541,Confidence | Weighted forest | Apr,765
+20541,Confidence | Weighted forest | Jul,765
+20541,Confidence | Weighted forest | Jun,765
+20541,Confidence | Weighted forest | Mar,765
+20541,Confidence | Weighted forest | May,765
+20541,Confidence | Weighted forest | Oct,765
+20541,Confidence | Weighted logistic | Apr,765
+20541,Confidence | Weighted logistic | Jul,765
+20541,Confidence | Weighted logistic | Jun,765
+20541,Confidence | Weighted logistic | Mar,765
+20541,Confidence | Weighted logistic | May,765
+20541,Confidence | Weighted logistic | Oct,765
+20541,Entropy | Forest | Apr,765
+20541,Entropy | Forest | Jul,765
+20541,Entropy | Forest | Jun,765
+20541,Entropy | Forest | Mar,765
+20541,Entropy | Forest | May,765
+20541,Entropy | Forest | Oct,765
+20541,Entropy | Logistic | Apr,765
+20541,Entropy | Logistic | Jul,765
+20541,Entropy | Logistic | Jun,765
+20541,Entropy | Logistic | Mar,765
+20541,Entropy | Logistic | May,765
+20541,Entropy | Logistic | Oct,765
+20541,Entropy | Weighted forest | Apr,765
+20541,Entropy | Weighted forest | Jul,765
+20541,Entropy | Weighted forest | Jun,765
+20541,Entropy | Weighted forest | Mar,765
+20541,Entropy | Weighted forest | May,765
+20541,Entropy | Weighted forest | Oct,765
+20541,Entropy | Weighted logistic | Apr,765
+20541,Entropy | Weighted logistic | Jul,765
+20541,Entropy | Weighted logistic | Jun,765
+20541,Entropy | Weighted logistic | Mar,765
+20541,Entropy | Weighted logistic | May,765
+20541,Entropy | Weighted logistic | Oct,765
+20541,Error | Forest | Apr,765
+20541,Error | Forest | Jul,765
+20541,Error | Forest | Jun,765
+20541,Error | Forest | Mar,765
+20541,Error | Forest | May,765
+20541,Error | Forest | Oct,765
+20541,Error | Logistic | Apr,765
+20541,Error | Logistic | Jul,765
+20541,Error | Logistic | Jun,765
+20541,Error | Logistic | Mar,765
+20541,Error | Logistic | May,765
+20541,Error | Logistic | Oct,765
+20541,Error | Weighted forest | Apr,765
+20541,Error | Weighted forest | Jul,765
+20541,Error | Weighted forest | Jun,765
+20541,Error | Weighted forest | Mar,765
+20541,Error | Weighted forest | May,765
+20541,Error | Weighted forest | Oct,765
+20541,Error | Weighted logistic | Apr,765
+20541,Error | Weighted logistic | Jul,765
+20541,Error | Weighted logistic | Jun,765
+20541,Error | Weighted logistic | Mar,765
+20541,Error | Weighted logistic | May,765
+20541,Error | Weighted logistic | Oct,765
+20541,Ground truth,765
+20541,Prediction | Forest | Apr,765
+20541,Prediction | Forest | Jul,765
+20541,Prediction | Forest | Jun,765
+20541,Prediction | Forest | Mar,765
+20541,Prediction | Forest | May,765
+20541,Prediction | Forest | Oct,765
+20541,Prediction | Logistic | Apr,765
+20541,Prediction | Logistic | Jul,765
+20541,Prediction | Logistic | Jun,765
+20541,Prediction | Logistic | Mar,765
+20541,Prediction | Logistic | May,765
+20541,Prediction | Logistic | Oct,765
+20541,Prediction | Weighted forest | Apr,765
+20541,Prediction | Weighted forest | Jul,765
+20541,Prediction | Weighted forest | Jun,765
+20541,Prediction | Weighted forest | Mar,765
+20541,Prediction | Weighted forest | May,765
+20541,Prediction | Weighted forest | Oct,765
+20541,Prediction | Weighted logistic | Apr,765
+20541,Prediction | Weighted logistic | Jul,765
+20541,Prediction | Weighted logistic | Jun,765
+20541,Prediction | Weighted logistic | Mar,765
+20541,Prediction | Weighted logistic | May,765
+20541,Prediction | Weighted logistic | Oct,765
+30294,Confidence | Forest | Apr,1442
+30294,Confidence | Forest | Jul,1442
+30294,Confidence | Forest | Jun,1442
+30294,Confidence | Forest | Mar,1442
+30294,Confidence | Forest | May,1442
+30294,Confidence | Forest | Oct,1442
+30294,Confidence | Logistic | Apr,1442
+30294,Confidence | Logistic | Jul,1442
+30294,Confidence | Logistic | Jun,1442
+30294,Confidence | Logistic | Mar,1442
+30294,Confidence | Logistic | May,1442
+30294,Confidence | Logistic | Oct,1442
+30294,Confidence | Weighted forest | Apr,1442
+30294,Confidence | Weighted forest | Jul,1442
+30294,Confidence | Weighted forest | Jun,1442
+30294,Confidence | Weighted forest | Mar,1442
+30294,Confidence | Weighted forest | May,1442
+30294,Confidence | Weighted forest | Oct,1442
+30294,Confidence | Weighted logistic | Apr,1442
+30294,Confidence | Weighted logistic | Jul,1442
+30294,Confidence | Weighted logistic | Jun,1442
+30294,Confidence | Weighted logistic | Mar,1442
+30294,Confidence | Weighted logistic | May,1442
+30294,Confidence | Weighted logistic | Oct,1442
+30294,Entropy | Forest | Apr,1442
+30294,Entropy | Forest | Jul,1442
+30294,Entropy | Forest | Jun,1442
+30294,Entropy | Forest | Mar,1442
+30294,Entropy | Forest | May,1442
+30294,Entropy | Forest | Oct,1442
+30294,Entropy | Logistic | Apr,1442
+30294,Entropy | Logistic | Jul,1442
+30294,Entropy | Logistic | Jun,1442
+30294,Entropy | Logistic | Mar,1442
+30294,Entropy | Logistic | May,1442
+30294,Entropy | Logistic | Oct,1442
+30294,Entropy | Weighted forest | Apr,1442
+30294,Entropy | Weighted forest | Jul,1442
+30294,Entropy | Weighted forest | Jun,1442
+30294,Entropy | Weighted forest | Mar,1442
+30294,Entropy | Weighted forest | May,1442
+30294,Entropy | Weighted forest | Oct,1442
+30294,Entropy | Weighted logistic | Apr,1442
+30294,Entropy | Weighted logistic | Jul,1442
+30294,Entropy | Weighted logistic | Jun,1442
+30294,Entropy | Weighted logistic | Mar,1442
+30294,Entropy | Weighted logistic | May,1442
+30294,Entropy | Weighted logistic | Oct,1442
+30294,Error | Forest | Apr,1442
+30294,Error | Forest | Jul,1442
+30294,Error | Forest | Jun,1442
+30294,Error | Forest | Mar,1442
+30294,Error | Forest | May,1442
+30294,Error | Forest | Oct,1442
+30294,Error | Logistic | Apr,1442
+30294,Error | Logistic | Jul,1442
+30294,Error | Logistic | Jun,1442
+30294,Error | Logistic | Mar,1442
+30294,Error | Logistic | May,1442
+30294,Error | Logistic | Oct,1442
+30294,Error | Weighted forest | Apr,1442
+30294,Error | Weighted forest | Jul,1442
+30294,Error | Weighted forest | Jun,1442
+30294,Error | Weighted forest | Mar,1442
+30294,Error | Weighted forest | May,1442
+30294,Error | Weighted forest | Oct,1442
+30294,Error | Weighted logistic | Apr,1442
+30294,Error | Weighted logistic | Jul,1442
+30294,Error | Weighted logistic | Jun,1442
+30294,Error | Weighted logistic | Mar,1442
+30294,Error | Weighted logistic | May,1442
+30294,Error | Weighted logistic | Oct,1442
+30294,Ground truth,1442
+30294,Prediction | Forest | Apr,1442
+30294,Prediction | Forest | Jul,1442
+30294,Prediction | Forest | Jun,1442
+30294,Prediction | Forest | Mar,1442
+30294,Prediction | Forest | May,1442
+30294,Prediction | Forest | Oct,1442
+30294,Prediction | Logistic | Apr,1442
+30294,Prediction | Logistic | Jul,1442
+30294,Prediction | Logistic | Jun,1442
+30294,Prediction | Logistic | Mar,1442
+30294,Prediction | Logistic | May,1442
+30294,Prediction | Logistic | Oct,1442
+30294,Prediction | Weighted forest | Apr,1442
+30294,Prediction | Weighted forest | Jul,1442
+30294,Prediction | Weighted forest | Jun,1442
+30294,Prediction | Weighted forest | Mar,1442
+30294,Prediction | Weighted forest | May,1442
+30294,Prediction | Weighted forest | Oct,1442
+30294,Prediction | Weighted logistic | Apr,1442
+30294,Prediction | Weighted logistic | Jul,1442
+30294,Prediction | Weighted logistic | Jun,1442
+30294,Prediction | Weighted logistic | Mar,1442
+30294,Prediction | Weighted logistic | May,1442
+30294,Prediction | Weighted logistic | Oct,1442
+40528,Confidence | Forest | Apr,284
+40528,Confidence | Forest | Jul,284
+40528,Confidence | Forest | Jun,284
+40528,Confidence | Forest | Mar,284
+40528,Confidence | Forest | May,284
+40528,Confidence | Forest | Oct,284
+40528,Confidence | Logistic | Apr,284
+40528,Confidence | Logistic | Jul,284
+40528,Confidence | Logistic | Jun,284
+40528,Confidence | Logistic | Mar,284
+40528,Confidence | Logistic | May,284
+40528,Confidence | Logistic | Oct,284
+40528,Confidence | Weighted forest | Apr,284
+40528,Confidence | Weighted forest | Jul,284
+40528,Confidence | Weighted forest | Jun,284
+40528,Confidence | Weighted forest | Mar,284
+40528,Confidence | Weighted forest | May,284
+40528,Confidence | Weighted forest | Oct,284
+40528,Confidence | Weighted logistic | Apr,284
+40528,Confidence | Weighted logistic | Jul,284
+40528,Confidence | Weighted logistic | Jun,284
+40528,Confidence | Weighted logistic | Mar,284
+40528,Confidence | Weighted logistic | May,284
+40528,Confidence | Weighted logistic | Oct,284
+40528,Entropy | Forest | Apr,284
+40528,Entropy | Forest | Jul,284
+40528,Entropy | Forest | Jun,284
+40528,Entropy | Forest | Mar,284
+40528,Entropy | Forest | May,284
+40528,Entropy | Forest | Oct,284
+40528,Entropy | Logistic | Apr,284
+40528,Entropy | Logistic | Jul,284
+40528,Entropy | Logistic | Jun,284
+40528,Entropy | Logistic | Mar,284
+40528,Entropy | Logistic | May,284
+40528,Entropy | Logistic | Oct,284
+40528,Entropy | Weighted forest | Apr,284
+40528,Entropy | Weighted forest | Jul,284
+40528,Entropy | Weighted forest | Jun,284
+40528,Entropy | Weighted forest | Mar,284
+40528,Entropy | Weighted forest | May,284
+40528,Entropy | Weighted forest | Oct,284
+40528,Entropy | Weighted logistic | Apr,284
+40528,Entropy | Weighted logistic | Jul,284
+40528,Entropy | Weighted logistic | Jun,284
+40528,Entropy | Weighted logistic | Mar,284
+40528,Entropy | Weighted logistic | May,284
+40528,Entropy | Weighted logistic | Oct,284
+40528,Error | Forest | Apr,284
+40528,Error | Forest | Jul,284
+40528,Error | Forest | Jun,284
+40528,Error | Forest | Mar,284
+40528,Error | Forest | May,284
+40528,Error | Forest | Oct,284
+40528,Error | Logistic | Apr,284
+40528,Error | Logistic | Jul,284
+40528,Error | Logistic | Jun,284
+40528,Error | Logistic | Mar,284
+40528,Error | Logistic | May,284
+40528,Error | Logistic | Oct,284
+40528,Error | Weighted forest | Apr,284
+40528,Error | Weighted forest | Jul,284
+40528,Error | Weighted forest | Jun,284
+40528,Error | Weighted forest | Mar,284
+40528,Error | Weighted forest | May,284
+40528,Error | Weighted forest | Oct,284
+40528,Error | Weighted logistic | Apr,284
+40528,Error | Weighted logistic | Jul,284
+40528,Error | Weighted logistic | Jun,284
+40528,Error | Weighted logistic | Mar,284
+40528,Error | Weighted logistic | May,284
+40528,Error | Weighted logistic | Oct,284
+40528,Ground truth,284
+40528,Prediction | Forest | Apr,284
+40528,Prediction | Forest | Jul,284
+40528,Prediction | Forest | Jun,284
+40528,Prediction | Forest | Mar,284
+40528,Prediction | Forest | May,284
+40528,Prediction | Forest | Oct,284
+40528,Prediction | Logistic | Apr,284
+40528,Prediction | Logistic | Jul,284
+40528,Prediction | Logistic | Jun,284
+40528,Prediction | Logistic | Mar,284
+40528,Prediction | Logistic | May,284
+40528,Prediction | Logistic | Oct,284
+40528,Prediction | Weighted forest | Apr,284
+40528,Prediction | Weighted forest | Jul,284
+40528,Prediction | Weighted forest | Jun,284
+40528,Prediction | Weighted forest | Mar,284
+40528,Prediction | Weighted forest | May,284
+40528,Prediction | Weighted forest | Oct,284
+40528,Prediction | Weighted logistic | Apr,284
+40528,Prediction | Weighted logistic | Jul,284
+40528,Prediction | Weighted logistic | Jun,284
+40528,Prediction | Weighted logistic | Mar,284
+40528,Prediction | Weighted logistic | May,284
+40528,Prediction | Weighted logistic | Oct,284
