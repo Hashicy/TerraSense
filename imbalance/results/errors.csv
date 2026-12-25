@@ -1,0 +1,2033 @@
+date,model,actual,predicted,count,fraction_of_actual
+20190331,forest,Maize,Meadow,2647,0.5292941411717657
+20191031,forest_balanced,Meadow,Leguminous fodder,2462,0.223981077147016
+20190331,forest_balanced,Maize,Meadow,2281,0.45610877824435114
+20191031,logistic_balanced,Meadow,Leguminous fodder,2117,0.19259461426491994
+20190331,logistic_balanced,Meadow,Leguminous fodder,1992,0.1812227074235808
+20190531,forest_balanced,Maize,"Fruits, vegetables & flowers",1825,0.3649270145970806
+20191031,forest,Maize,Meadow,1759,0.35172965406918616
+20190630,logistic_balanced,Meadow,Sorghum,1733,0.15766011644832606
+20190531,logistic_balanced,Soft winter wheat,Mixed cereal,1711,0.3832026875699888
+20190531,forest_balanced,Soft winter wheat,Mixed cereal,1638,0.36685330347144457
+20190531,logistic,Soft winter wheat,Mixed cereal,1633,0.36573348264277716
+20190331,logistic_balanced,Meadow,"Fruits, vegetables & flowers",1550,0.14101164483260553
+20191031,logistic,Winter barley,Soft winter wheat,1437,0.5340022296544036
+20190630,logistic_balanced,Meadow,Leguminous fodder,1391,0.12654657933042213
+20191031,forest_balanced,Winter barley,Soft winter wheat,1348,0.5009290226681531
+20190531,logistic_balanced,Meadow,"Fruits, vegetables & flowers",1317,0.11981441048034934
+20190331,logistic,Winter barley,Soft winter wheat,1313,0.48792270531400966
+20190531,forest,Soft winter wheat,Mixed cereal,1307,0.2927211646136618
+20191031,logistic_balanced,Soft winter wheat,Winter durum wheat,1306,0.2924972004479283
+20190630,forest_balanced,Winter barley,Mixed cereal,1284,0.47714604236343366
+20190731,forest_balanced,Winter barley,Soft winter wheat,1282,0.47640282422891117
+20190430,forest,Maize,Meadow,1275,0.2549490101979604
+20191031,forest,Winter barley,Soft winter wheat,1275,0.4738015607580825
+20190731,logistic,Winter barley,Soft winter wheat,1268,0.4712002972872538
+20190430,logistic_balanced,Meadow,Leguminous fodder,1261,0.11471979621542941
+20190430,logistic_balanced,Meadow,Winter triticale,1258,0.11444687045123726
+20190630,logistic_balanced,Meadow,Winter triticale,1252,0.11390101892285298
+20190731,forest,Winter barley,Soft winter wheat,1236,0.4593088071348941
+20191031,logistic_balanced,Winter barley,Soft winter wheat,1188,0.4414715719063545
+20190430,logistic,Winter barley,Soft winter wheat,1165,0.432924563359346
+20190430,forest,Winter barley,Mixed cereal,1157,0.42995169082125606
+20190731,logistic_balanced,Meadow,Sorghum,1116,0.10152838427947598
+20190630,logistic,Sunflower,Maize,1107,0.9007323026851098
+20190430,forest,Soft winter wheat,Mixed cereal,1076,0.24098544232922733
+20190430,logistic,Sunflower,Maize,1072,0.8722538649308381
+20190430,logistic,Soft winter wheat,Meadow,1044,0.2338185890257559
+20190430,forest_balanced,Soft winter wheat,Winter barley,1044,0.2338185890257559
+20190331,logistic_balanced,Maize,Sunflower,1037,0.20735852829434112
+20190531,logistic,Soft winter wheat,Meadow,1037,0.2322508398656215
+20190430,forest_balanced,Soft winter wheat,Mixed cereal,1031,0.2309070548712206
+20190331,logistic,Maize,Meadow,1025,0.20495900819836033
+20190430,forest_balanced,Maize,Meadow,1024,0.20475904819036192
+20190430,forest_balanced,Winter barley,Soft winter wheat,1022,0.3797844667409885
+20190630,logistic_balanced,Maize,Soybeans,1014,0.20275944811037794
+20190331,logistic_balanced,Meadow,Winter triticale,1008,0.09170305676855896
+20190331,forest_balanced,Soft winter wheat,Mixed cereal,1000,0.22396416573348266
+20190731,logistic,Sunflower,Maize,999,0.8128559804719284
+20190430,logistic_balanced,Soft winter wheat,Winter barley,993,0.22239641657334827
+20190731,logistic_balanced,Meadow,Leguminous fodder,980,0.08915574963609899
+20190531,forest_balanced,Soft winter wheat,Winter barley,975,0.21836506159014557
+20190731,forest,Leguminous fodder,Meadow,972,0.9681274900398407
+20190430,forest,Leguminous fodder,Meadow,970,0.9661354581673307
+20190331,forest,Leguminous fodder,Meadow,965,0.9611553784860558
+20190531,forest,Leguminous fodder,Meadow,962,0.9581673306772909
+20190331,logistic,Meadow,"Fruits, vegetables & flowers",956,0.08697234352256186
+20190630,forest,Winter barley,Mixed cereal,941,0.34968413229282796
+20191031,forest_balanced,Maize,Meadow,941,0.1881623675264947
+20191031,logistic_balanced,Maize,Winter barley,935,0.1869626074785043
+20190331,logistic,Leguminous fodder,Meadow,932,0.9282868525896414
+20190331,forest_balanced,Maize,"Fruits, vegetables & flowers",927,0.1853629274145171
+20191031,logistic,Soft winter wheat,Winter durum wheat,925,0.20716685330347145
+20191031,logistic,Maize,Meadow,923,0.1845630873825235
+20190630,forest,Sunflower,Maize,909,0.7396257119609438
+20190531,logistic_balanced,Soft winter wheat,Winter barley,907,0.20313549832026875
+20190630,forest_balanced,Soft winter wheat,Mixed cereal,907,0.20313549832026875
+20190331,forest_balanced,Meadow,"Fruits, vegetables & flowers",905,0.08233260553129548
+20190630,forest,Leguminous fodder,Meadow,903,0.899402390438247
+20190430,logistic,Leguminous fodder,Meadow,891,0.8874501992031872
+20190331,logistic_balanced,Maize,Winter triticale,890,0.17796440711857628
+20190331,forest,Soft winter wheat,Maize,889,0.19910414333706608
+20190531,forest,Maize,"Fruits, vegetables & flowers",886,0.17716456708658268
+20190731,logistic,Leguminous fodder,Meadow,885,0.8814741035856574
+20190430,logistic,Meadow,"Fruits, vegetables & flowers",877,0.07978529839883551
+20190430,forest_balanced,Maize,"Fruits, vegetables & flowers",871,0.17416516696660667
+20190531,logistic,Winter barley,Soft winter wheat,871,0.32367149758454106
+20190331,logistic_balanced,Winter barley,Soft winter wheat,870,0.3232998885172798
+20190731,forest,Sunflower,Maize,862,0.7013832384052074
+20190430,logistic,Maize,Meadow,855,0.17096580683863227
+20190331,forest_balanced,Winter barley,Soft winter wheat,844,0.31363805276848755
+20190331,logistic,Sunflower,Maize,836,0.6802278275020341
+20190630,logistic_balanced,Soft winter wheat,Winter triticale,821,0.18387458006718924
+20191031,forest,Winter barley,Winter durum wheat,820,0.3047194351542178
+20190430,logistic_balanced,Winter barley,Soft winter wheat,811,0.3013749535488666
+20190331,logistic,Soft winter wheat,Winter durum wheat,810,0.18141097424412095
+20191031,forest_balanced,Winter barley,Winter durum wheat,808,0.3002601263470829
+20190430,forest,Soft winter wheat,Winter barley,805,0.18029115341545351
+20190531,logistic_balanced,Maize,Sunflower,805,0.16096780643871225
+20190731,logistic_balanced,Winter barley,Winter triticale,802,0.2980304719435154
+20190531,logistic_balanced,Winter barley,Soft winter wheat,800,0.29728725380899296
+20190731,forest_balanced,Meadow,Leguminous fodder,800,0.07278020378457059
+20190430,forest,Winter barley,Winter durum wheat,793,0.2946859903381642
+20190731,logistic_balanced,Soft winter wheat,Winter durum wheat,790,0.1769316909294513
+20190531,forest,Soft winter wheat,Winter barley,786,0.17603583426651737
+20190731,logistic,Soft winter wheat,Winter durum wheat,781,0.17491601343784993
+20190531,forest_balanced,Winter barley,Soft winter wheat,779,0.2894834633965069
+20190630,forest_balanced,Winter barley,Winter durum wheat,778,0.28911185432924563
+20190731,logistic,Winter barley,Winter durum wheat,776,0.28836863619472314
+20190430,forest_balanced,Winter barley,Winter durum wheat,774,0.28762541806020064
+20190630,forest,Soft winter wheat,Winter durum wheat,769,0.17222844344904814
+20190531,forest_balanced,Sunflower,"Fruits, vegetables & flowers",768,0.6248982912937348
+20190731,forest_balanced,Winter barley,Winter durum wheat,767,0.28502415458937197
+20190630,forest_balanced,Soft winter wheat,Winter durum wheat,763,0.17088465845464726
+20190331,logistic_balanced,Soft winter wheat,Winter durum wheat,762,0.17066069428891378
+20190531,logistic_balanced,Meadow,Leguminous fodder,761,0.06923216885007279
+20190430,forest,Soft winter wheat,Winter durum wheat,760,0.1702127659574468
+20190630,logistic_balanced,Soft winter wheat,Winter barley,754,0.16886898096304592
+20190531,forest,Winter barley,Soft winter wheat,753,0.2798216276477146
+20190331,logistic,Winter barley,Winter durum wheat,751,0.2790784095131921
+20190430,forest_balanced,Soft winter wheat,Winter durum wheat,748,0.167525195968645
+20190430,logistic_balanced,Soft winter wheat,Mixed cereal,747,0.16730123180291154
+20190331,forest,Soft winter wheat,Winter durum wheat,745,0.16685330347144456
+20190331,forest,Soft winter wheat,Mixed cereal,745,0.16685330347144456
+20190630,forest,Soft winter wheat,Mixed cereal,745,0.16685330347144456
+20190731,forest,Winter barley,Winter durum wheat,744,0.27647714604236345
+20190630,forest,Winter barley,Winter durum wheat,742,0.27573392790784096
+20190531,logistic_balanced,Maize,"Fruits, vegetables & flowers",740,0.14797040591881624
+20190331,forest_balanced,Soft winter wheat,Winter durum wheat,737,0.1650615901455767
+20190531,logistic,Leguminous fodder,Meadow,733,0.7300796812749004
+20190430,logistic,Soft winter wheat,Winter durum wheat,731,0.16371780515117582
+20190331,forest_balanced,Sunflower,"Fruits, vegetables & flowers",726,0.5907241659886087
+20190731,forest,Soft winter wheat,Winter durum wheat,726,0.1625979843225084
+20190630,logistic_balanced,Soft winter wheat,Winter durum wheat,721,0.16147816349384098
+20190430,forest,Maize,"Fruits, vegetables & flowers",718,0.14357128574285144
+20190531,forest,Winter barley,Winter durum wheat,717,0.26644370122630995
+20191031,forest_balanced,Maize,Soybeans,715,0.14297140571885622
+20190731,forest_balanced,Soft winter wheat,Winter durum wheat,714,0.15991041433370662
+20190531,forest,Soft winter wheat,Winter durum wheat,712,0.15946248600223964
+20190331,forest_balanced,Winter barley,Winter durum wheat,708,0.2630992196209587
+20190531,forest,Soft winter wheat,Meadow,707,0.15834266517357223
+20191031,forest_balanced,Soft winter wheat,Soybeans,706,0.15811870100783876
+20190630,logistic,Soft winter wheat,Winter durum wheat,702,0.15722284434490483
+20190531,logistic,Sunflower,Maize,700,0.5695687550854354
+20190531,forest_balanced,Soft winter wheat,Winter durum wheat,697,0.1561030235162374
+20190430,forest_balanced,Maize,Soybeans,695,0.13897220555888823
+20190331,forest,Winter barley,Soft winter wheat,694,0.2578966926793014
+20190331,forest,Winter barley,Winter durum wheat,693,0.25752508361204013
+20190331,forest_balanced,Winter barley,Mixed cereal,693,0.25752508361204013
+20190630,logistic_balanced,Winter barley,Winter triticale,692,0.2571534745447789
+20190731,forest,Maize,Meadow,687,0.13737252549490103
+20190531,logistic,Winter barley,Mixed cereal,683,0.2538089929394277
+20190731,logistic_balanced,Winter barley,Soft winter wheat,683,0.2538089929394277
+20190731,logistic_balanced,Maize,Soybeans,669,0.13377324535092983
+20190531,logistic,Soft winter wheat,Winter durum wheat,667,0.14938409854423293
+20190531,forest_balanced,Leguminous fodder,Meadow,665,0.6623505976095617
+20190531,logistic_balanced,Winter barley,Mixed cereal,664,0.24674842066146413
+20190430,logistic_balanced,Maize,Sunflower,661,0.1321735652869426
+20190531,forest_balanced,Winter barley,Mixed cereal,659,0.24489037532515792
+20190531,forest_balanced,Winter barley,Winter durum wheat,658,0.2445187662578967
+20190331,logistic,Soft winter wheat,Leguminous fodder,657,0.1471444568868981
+20190731,logistic_balanced,Winter barley,Winter durum wheat,655,0.24340393905611296
+20190331,logistic_balanced,Soft winter wheat,Mixed cereal,652,0.14602463605823068
+20190331,forest_balanced,Soft winter wheat,Winter barley,651,0.1458006718924972
+20190331,forest,Sunflower,"Fruits, vegetables & flowers",650,0.5288852725793328
+20190630,logistic,Winter barley,Soft winter wheat,645,0.23968784838350055
+20190331,logistic_balanced,Winter barley,Winter durum wheat,643,0.23894463024897808
+20190430,logistic_balanced,Maize,Soybeans,642,0.12837432513497302
+20191031,logistic_balanced,Maize,Sunflower,641,0.1281743651269746
+20190531,logistic_balanced,Soft winter wheat,Winter durum wheat,632,0.14154535274356103
+20190430,logistic_balanced,Winter barley,Mixed cereal,630,0.23411371237458195
+20190331,forest,Winter rapeseed,Maize,628,0.9276218611521418
+20191031,logistic_balanced,Maize,Soybeans,625,0.1249750049990002
+20190630,logistic,Soft winter wheat,Meadow,624,0.13975363941769317
+20190630,logistic_balanced,Winter barley,Winter durum wheat,619,0.2300260126347083
+20190531,logistic_balanced,Maize,Soybeans,616,0.1231753649270146
+20191031,forest,Soft winter wheat,Winter durum wheat,616,0.1379619260918253
+20190430,forest_balanced,Leguminous fodder,Meadow,614,0.6115537848605578
+20190531,forest,Sunflower,"Fruits, vegetables & flowers",608,0.4947111472742067
+20190331,forest,Maize,"Fruits, vegetables & flowers",607,0.121375724855029
+20190731,forest_balanced,Sunflower,Maize,606,0.49308380797396256
+20190630,logistic,Winter barley,Winter durum wheat,601,0.22333704942400595
+20190630,forest_balanced,Maize,Leguminous fodder,595,0.11897620475904819
+20190630,forest_balanced,Winter rapeseed,Winter barley,595,0.8788774002954209
+20190630,logistic_balanced,Maize,Potatoes,593,0.11857628474305139
+20190630,forest_balanced,Maize,"Fruits, vegetables & flowers",592,0.118376324735053
+20191031,forest,Sunflower,Potatoes,588,0.47843775427176566
+20190430,logistic_balanced,Meadow,Sorghum,585,0.05322052401746725
+20190430,logistic_balanced,Meadow,"Fruits, vegetables & flowers",584,0.05312954876273653
+20190331,forest,Winter barley,Mixed cereal,583,0.21664808621330361
+20190430,forest_balanced,Winter rapeseed,Winter barley,582,0.8596750369276218
+20190630,forest_balanced,Meadow,Leguminous fodder,571,0.05194687045123726
+20190430,forest_balanced,Sunflower,"Fruits, vegetables & flowers",567,0.4613506916192026
+20191031,forest_balanced,Soft winter wheat,Winter durum wheat,564,0.12631578947368421
+20190331,logistic_balanced,Maize,Orchard,559,0.11177764447110577
+20190630,forest_balanced,Meadow,"Fruits, vegetables & flowers",558,0.05076419213973799
+20190331,logistic_balanced,Meadow,Grapevine,557,0.050673216885007276
+20190331,logistic_balanced,Soft winter wheat,Leguminous fodder,554,0.12407614781634939
+20190430,forest_balanced,Meadow,Maize,551,0.050127365356622995
+20190331,logistic,Soft winter wheat,Meadow,547,0.122508398656215
+20190430,logistic,Winter barley,Winter durum wheat,544,0.2021553325901152
+20190531,forest,Sunflower,Maize,544,0.44263628966639545
+20190531,logistic_balanced,Winter rapeseed,Winter durum wheat,543,0.8020679468242246
+20191031,forest,Leguminous fodder,Winter durum wheat,543,0.5408366533864541
+20191031,forest,Soft winter wheat,Soybeans,539,0.12071668533034714
+20190731,forest,Soft winter wheat,Meadow,538,0.12049272116461367
+20190630,forest,Maize,Meadow,534,0.10677864427114576
+20190630,forest_balanced,Sunflower,Maize,529,0.4304312449145647
+20190331,forest,Soft winter wheat,Meadow,528,0.11825307950727884
+20190430,logistic_balanced,Winter barley,Spring barley,521,0.19360832404310666
+20190531,forest_balanced,Meadow,Leguminous fodder,521,0.0473981077147016
+20190531,forest,Winter barley,Mixed cereal,519,0.19286510590858416
+20190531,forest,Maize,Meadow,512,0.10237952409518096
+20190430,forest,Soft winter wheat,Meadow,511,0.11444568868980963
+20191031,logistic_balanced,Winter barley,Spring barley,510,0.189520624303233
+20190630,logistic,Leguminous fodder,Meadow,509,0.5069721115537849
+20191031,forest_balanced,Leguminous fodder,Winter rapeseed,509,0.5069721115537849
+20190331,logistic,Maize,Sunflower,504,0.10077984403119376
+20190731,logistic,Winter rapeseed,Winter triticale,499,0.7370753323485968
+20190531,logistic,Winter barley,Winter durum wheat,498,0.1850613154960981
+20190531,logistic_balanced,Winter barley,Spring barley,494,0.18357487922705315
+20191031,logistic,Leguminous fodder,Meadow,494,0.49203187250996017
+20190430,forest,Sunflower,"Fruits, vegetables & flowers",487,0.39625711960943855
+20190430,logistic_balanced,Maize,Winter barley,486,0.09718056388722256
+20190731,logistic_balanced,Soft winter wheat,Winter triticale,482,0.10795072788353863
+20190430,logistic_balanced,Sunflower,Maize,475,0.386493083807974
+20190531,logistic,Maize,"Fruits, vegetables & flowers",474,0.09478104379124175
+20190531,forest_balanced,Winter rapeseed,Winter barley,472,0.6971935007385525
+20190731,forest_balanced,Maize,Meadow,465,0.09298140371925614
+20191031,logistic,Winter barley,Winter durum wheat,462,0.1716833890746934
+20190331,logistic_balanced,Winter barley,Mixed cereal,458,0.17019695280564845
+20190430,forest_balanced,Sunflower,Soybeans,455,0.37021969080553296
+20190630,forest_balanced,Maize,Meadow,449,0.08978204359128174
+20190630,forest,Winter rapeseed,Winter barley,446,0.6587887740029542
+20190630,forest,Soft winter wheat,Meadow,444,0.09944008958566629
+20190531,logistic_balanced,Meadow,Spring barley,442,0.040211062590975254
+20190731,forest_balanced,Soft winter wheat,Mixed cereal,442,0.09899216125419932
+20191031,forest,Leguminous fodder,Meadow,435,0.43326693227091634
+20190430,logistic_balanced,Winter rapeseed,Winter durum wheat,429,0.6336779911373708
+20190331,logistic,Maize,Orchard,428,0.08558288342331534
+20190430,logistic_balanced,Soft winter wheat,Winter durum wheat,427,0.09563269876819709
+20190430,forest_balanced,Winter barley,Mixed cereal,427,0.15867707172054998
+20190630,logistic_balanced,Sunflower,Soybeans,427,0.34743694060211555
+20190531,logistic_balanced,Meadow,Sorghum,425,0.03866448326055313
+20190430,logistic_balanced,Soft winter wheat,Spring barley,424,0.09496080627099664
+20190731,logistic_balanced,Winter rapeseed,Winter triticale,422,0.6233382570162481
+20190731,logistic_balanced,Leguminous fodder,Spring barley,420,0.41832669322709165
+20190531,logistic_balanced,Meadow,Winter triticale,418,0.03802765647743814
+20190331,forest_balanced,Maize,Soybeans,417,0.08338332333533294
+20190630,logistic,Winter barley,Mixed cereal,417,0.15496098104793757
+20190630,logistic_balanced,Maize,Winter triticale,416,0.08318336332733453
+20190430,logistic_balanced,Meadow,Spring barley,415,0.037754730713246
+20190331,logistic_balanced,Maize,Meadow,413,0.08258348330333934
+20190630,logistic,Maize,Potatoes,412,0.08238352329534093
+20190331,logistic_balanced,Soft winter wheat,Winter barley,410,0.09182530795072788
+20190531,logistic,Winter rapeseed,Winter durum wheat,410,0.6056129985228951
+20190731,logistic,Soft winter wheat,Meadow,409,0.0916013437849944
+20190331,forest_balanced,Winter rapeseed,Maize,405,0.5982274741506647
+20190531,logistic_balanced,Maize,Leguminous fodder,404,0.08078384323135374
+20190430,logistic_balanced,Sunflower,Soybeans,400,0.32546786004882017
+20190731,logistic_balanced,Meadow,Spring barley,400,0.036390101892285295
+20190531,forest,Winter barley,Meadow,398,0.14790040876997398
+20190430,logistic_balanced,Leguminous fodder,Orchard,395,0.3934262948207171
+20190630,logistic_balanced,Sunflower,Maize,393,0.3197721724979658
+20190630,logistic_balanced,Maize,Sunflower,392,0.07838432313537293
+20190630,logistic_balanced,Meadow,"Fruits, vegetables & flowers",388,0.03529839883551674
+20190331,logistic_balanced,Meadow,Sorghum,387,0.035207423580786025
+20190630,logistic_balanced,Meadow,Spring barley,387,0.035207423580786025
+20191031,logistic,Winter rapeseed,Potatoes,384,0.5672082717872969
+20190630,logistic,Soft winter wheat,Winter barley,383,0.08577827547592386
+20191031,logistic,Meadow,Leguminous fodder,383,0.034843522561863176
+20191031,forest_balanced,Sunflower,Potatoes,382,0.31082180634662326
+20190331,logistic_balanced,Leguminous fodder,Meadow,377,0.3754980079681275
+20190531,forest_balanced,Maize,Meadow,372,0.07438512297540492
+20190630,forest,Winter barley,Soft winter wheat,372,0.13823857302118173
+20191031,logistic_balanced,Meadow,Sorghum,365,0.033205967976710334
+20191031,logistic,Winter barley,Spring barley,362,0.1345224823485693
+20191031,forest,Soft winter wheat,Meadow,361,0.08085106382978724
+20190331,logistic,Winter rapeseed,Winter durum wheat,360,0.5317577548005908
+20190531,logistic,Meadow,"Fruits, vegetables & flowers",360,0.03275109170305677
+20190731,logistic_balanced,Sunflower,Maize,360,0.29292107404393813
+20190731,logistic_balanced,Leguminous fodder,Meadow,360,0.35856573705179284
+20191031,forest,Soft winter wheat,Maize,360,0.08062709966405375
+20190430,logistic_balanced,Winter barley,Winter durum wheat,359,0.13340765514678557
+20190731,forest_balanced,Sunflower,"Fruits, vegetables & flowers",359,0.2921074043938161
+20190331,forest_balanced,Sunflower,Soybeans,357,0.290480065093572
+20191031,forest,Sunflower,Maize,357,0.290480065093572
+20190630,logistic_balanced,Winter barley,Mixed cereal,355,0.1319212188777406
+20190331,logistic_balanced,Soft winter wheat,Winter triticale,354,0.07928331466965285
+20190630,forest_balanced,Sunflower,"Fruits, vegetables & flowers",354,0.28803905614320585
+20190531,logistic_balanced,Sunflower,Maize,353,0.2872253864930838
+20190731,forest_balanced,Maize,"Fruits, vegetables & flowers",353,0.07058588282343531
+20190331,forest,Winter barley,Meadow,350,0.1300631735414344
+20190531,logistic_balanced,Meadow,Grapevine,350,0.03184133915574964
+20190731,forest,Winter rapeseed,Soft winter wheat,348,0.5140324963072378
+20191031,forest_balanced,Meadow,Winter durum wheat,348,0.03165938864628821
+20190531,logistic_balanced,Meadow,Winter barley,343,0.031204512372634642
+20190731,forest,Soft winter wheat,Winter barley,341,0.07637178051511759
+20190531,logistic,Soft winter wheat,Winter barley,339,0.07592385218365062
+20190630,forest_balanced,Soft winter wheat,Winter barley,335,0.07502799552071669
+20190731,forest_balanced,Leguminous fodder,Meadow,334,0.33266932270916333
+20190331,logistic_balanced,Leguminous fodder,Grapevine,331,0.3296812749003984
+20190331,logistic_balanced,Winter barley,Winter triticale,330,0.12263099219620958
+20191031,logistic_balanced,Meadow,Spring barley,329,0.02993085880640466
+20191031,logistic,Maize,Sunflower,328,0.0655868826234753
+20190331,logistic,Meadow,Maize,327,0.02974890829694323
+20190430,forest,Sunflower,Maize,327,0.2660699755899105
+20190731,forest_balanced,Winter rapeseed,Soft winter wheat,327,0.48301329394387
+20190331,forest_balanced,Soft winter wheat,Meadow,325,0.07278835386338185
+20190331,forest,Sunflower,Soybeans,324,0.2636289666395443
+20190731,forest_balanced,Winter rapeseed,Winter barley,324,0.47858197932053176
+20190630,logistic_balanced,Winter barley,Spring barley,321,0.11928651059085842
+20190731,logistic_balanced,Soft winter wheat,Sorghum,319,0.07144456886898096
+20190630,logistic,Meadow,Leguminous fodder,318,0.028930131004366814
+20190630,forest_balanced,Maize,Soybeans,315,0.0629874025194961
+20190331,logistic_balanced,Sunflower,Leguminous fodder,313,0.2546786004882018
+20190331,forest_balanced,Soft winter wheat,Maize,313,0.07010078387458006
+20190430,logistic,Winter rapeseed,Maize,313,0.4623338257016248
+20190731,forest_balanced,Soft winter wheat,Winter barley,313,0.07010078387458006
+20190531,logistic,Maize,Sunflower,310,0.0619876024795041
+20190331,forest_balanced,Leguminous fodder,Meadow,309,0.30776892430278885
+20190331,logistic_balanced,Maize,Mixed cereal,308,0.0615876824635073
+20190630,forest_balanced,Maize,Sunflower,306,0.0611877624475105
+20190630,forest_balanced,Leguminous fodder,Meadow,305,0.30378486055776893
+20191031,forest_balanced,Maize,Winter durum wheat,305,0.0609878024395121
+20190731,logistic_balanced,Meadow,Winter triticale,304,0.027656477438136828
+20191031,forest,Maize,Winter durum wheat,302,0.060387922415516895
+20191031,logistic_balanced,Leguminous fodder,Spring barley,301,0.299800796812749
+20190331,forest,Maize,Soybeans,300,0.059988002399520096
+20190430,forest_balanced,Meadow,Winter rapeseed,299,0.02720160116448326
+20190531,logistic,Winter barley,Spring barley,299,0.1111111111111111
+20191031,logistic_balanced,Maize,Meadow,297,0.0593881223755249
+20190331,forest,Maize,Grapevine,295,0.05898820235952809
+20190430,logistic_balanced,Maize,Mixed cereal,294,0.05878824235152969
+20191031,forest_balanced,Soft winter wheat,Mixed cereal,294,0.0658454647256439
+20190430,logistic,Winter barley,Mixed cereal,290,0.10776662950575994
+20190531,forest,Maize,Grapevine,290,0.05798840231953609
+20190430,logistic,Winter barley,Spring barley,288,0.10702341137123746
+20190430,forest,Sunflower,Soybeans,288,0.23433685923515052
+20190430,forest,Winter barley,Soft winter wheat,287,0.10665180230397622
+20190630,logistic,Meadow,Maize,287,0.0261098981077147
+20190731,forest_balanced,Maize,Winter durum wheat,287,0.057388522295540895
+20190531,logistic_balanced,Winter barley,Winter durum wheat,286,0.10628019323671498
+20190331,forest_balanced,Meadow,Winter rapeseed,285,0.025927947598253277
+20190430,logistic_balanced,Maize,Grapevine,284,0.05678864227154569
+20190731,forest,Maize,Winter durum wheat,283,0.05658868226354729
+20190331,forest_balanced,Maize,Grapevine,279,0.05578884223155369
+20190531,logistic_balanced,Soft winter wheat,Spring barley,279,0.06248600223964166
+20191031,forest,Winter barley,Maize,279,0.10367892976588629
+20191031,forest,Meadow,Winter durum wheat,278,0.025291120815138284
+20190430,logistic_balanced,Maize,Meadow,277,0.05538892221555689
+20191031,logistic_balanced,Winter barley,Winter durum wheat,277,0.10293571163136381
+20190731,forest,Sunflower,"Fruits, vegetables & flowers",276,0.22457282343368593
+20190731,logistic,Meadow,Maize,275,0.025018195050946143
+20191031,forest,Winter rapeseed,Potatoes,275,0.40620384047267355
+20190331,logistic,Soft winter wheat,Maize,274,0.061366181410974247
+20190331,logistic_balanced,Winter rapeseed,Winter durum wheat,274,0.40472673559822747
+20191031,logistic_balanced,Soft winter wheat,Sunflower,274,0.061366181410974247
+20190531,logistic_balanced,Meadow,Potatoes,272,0.024745269286754003
+20190531,forest_balanced,Meadow,"Fruits, vegetables & flowers",272,0.024745269286754003
+20190731,logistic_balanced,Maize,Sunflower,270,0.05398920215956809
+20191031,forest_balanced,Sunflower,Maize,270,0.21969080553295361
+20190731,forest,Winter rapeseed,Winter barley,269,0.397341211225997
+20190430,forest,Meadow,Maize,268,0.02438136826783115
+20191031,forest_balanced,Soft winter wheat,Sunflower,268,0.06002239641657335
+20190630,forest,Maize,Sunflower,267,0.05338932213557288
+20191031,logistic,Soft winter wheat,Meadow,267,0.05979843225083987
+20190630,forest_balanced,Sunflower,Soybeans,266,0.21643612693246542
+20190430,forest_balanced,Maize,Sunflower,264,0.052789442111577684
+20191031,logistic,Soft winter wheat,Maize,263,0.05890257558790594
+20190731,forest_balanced,Meadow,"Fruits, vegetables & flowers",262,0.02383551673944687
+20190531,forest_balanced,Soft winter wheat,Meadow,261,0.05845464725643897
+20190531,logistic_balanced,Sunflower,Soybeans,260,0.2115541090317331
+20190630,forest,Sunflower,"Fruits, vegetables & flowers",260,0.2115541090317331
+20190430,forest,Winter rapeseed,Winter barley,259,0.3825701624815362
+20191031,logistic_balanced,Meadow,Winter barley,259,0.02356259097525473
+20190430,forest_balanced,Soft winter wheat,Meadow,257,0.05755879059350504
+20190531,logistic,Maize,Soybeans,257,0.05138972205558888
+20190630,forest,Maize,"Fruits, vegetables & flowers",256,0.05118976204759048
+20190731,forest,Soft winter wheat,Maize,255,0.05711086226203808
+20190531,forest,Winter rapeseed,Soft winter wheat,254,0.37518463810930575
+20190630,forest,Winter barley,Meadow,253,0.09401709401709402
+20190430,logistic,Soft winter wheat,Maize,252,0.05643896976483763
+20190731,forest_balanced,Maize,Leguminous fodder,252,0.05038992201559688
+20190630,forest_balanced,Winter barley,Soft winter wheat,249,0.09253065774804906
+20190430,logistic_balanced,Maize,Leguminous fodder,248,0.049590081983603276
+20190630,logistic,Winter barley,Spring barley,248,0.09215904868078781
+20191031,logistic_balanced,Maize,Leguminous fodder,246,0.04919016196760648
+20190531,logistic_balanced,Maize,Potatoes,245,0.04899020195960808
+20190731,logistic,Maize,Meadow,245,0.04899020195960808
+20190331,logistic_balanced,Maize,Soybeans,244,0.04879024195160968
+20190430,forest,Winter barley,Meadow,244,0.09067261241174285
+20190331,forest,Soft winter wheat,Winter barley,243,0.05442329227323628
+20190331,forest_balanced,Meadow,Grapevine,243,0.02210698689956332
+20190430,logistic,Maize,Grapevine,241,0.04819036192761448
+20190630,forest_balanced,Meadow,Grapevine,239,0.021743085880640466
+20191031,logistic_balanced,Winter barley,Winter triticale,237,0.08807134894091416
+20191031,forest_balanced,Leguminous fodder,Meadow,234,0.23306772908366533
+20190630,logistic,Maize,Meadow,233,0.046590681863627276
+20191031,logistic_balanced,Leguminous fodder,Meadow,232,0.23107569721115537
+20191031,logistic_balanced,Winter rapeseed,Winter durum wheat,231,0.3412112259970458
+20190630,logistic_balanced,Winter rapeseed,Winter barley,230,0.3397341211225997
+20191031,logistic,Soft winter wheat,Potatoes,230,0.051511758118701005
+20191031,forest_balanced,Soft winter wheat,Winter barley,230,0.051511758118701005
+20190430,forest_balanced,Meadow,Spring barley,229,0.020833333333333332
+20190531,forest_balanced,Sunflower,Maize,228,0.1855166802278275
+20190731,forest_balanced,Soft winter wheat,Meadow,228,0.05106382978723404
+20190531,forest_balanced,Maize,Grapevine,227,0.04539092181563687
+20190630,logistic_balanced,Leguminous fodder,Spring barley,227,0.22609561752988047
+20190731,forest,Maize,"Fruits, vegetables & flowers",227,0.04539092181563687
+20190731,forest_balanced,Meadow,Winter durum wheat,227,0.020651382823871908
+20190331,forest,Meadow,Winter durum wheat,226,0.020560407569141195
+20190531,logistic_balanced,Leguminous fodder,Spring barley,226,0.2250996015936255
+20190731,forest_balanced,Meadow,Spring barley,224,0.020378457059679767
+20191031,forest,Maize,Soybeans,223,0.04459108178364327
+20190731,logistic,Winter barley,Winter triticale,222,0.08249721293199554
+20190731,forest_balanced,Leguminous fodder,Winter rapeseed,221,0.2201195219123506
+20190731,logistic_balanced,Sunflower,Soybeans,220,0.1790073230268511
+20191031,logistic_balanced,Meadow,Orchard,220,0.020014556040756915
+20190430,forest,Winter rapeseed,Soft winter wheat,219,0.32348596750369274
+20190630,forest_balanced,Meadow,Spring barley,219,0.019923580786026202
+20191031,forest_balanced,Sunflower,Winter barley,218,0.177379983726607
+20190430,logistic_balanced,Meadow,Orchard,217,0.019741630276564774
+20190430,logistic_balanced,Leguminous fodder,Spring barley,216,0.2151394422310757
+20190731,forest_balanced,Winter barley,Mixed cereal,216,0.0802675585284281
+20190331,logistic,Meadow,Grapevine,215,0.01955967976710335
+20190331,forest_balanced,Meadow,Spring barley,215,0.01955967976710335
+20191031,logistic_balanced,Soft winter wheat,Winter barley,215,0.048152295632698766
+20190731,logistic_balanced,Soft winter wheat,Winter barley,214,0.047928331466965284
+20190430,logistic,Soft winter wheat,Mixed cereal,213,0.0477043673012318
+20190331,logistic,Meadow,Winter durum wheat,210,0.01910480349344978
+20190531,forest_balanced,Meadow,Spring barley,209,0.01901382823871907
+20190331,logistic_balanced,Winter barley,Sunflower,207,0.07692307692307693
+20191031,forest,Winter rapeseed,Winter barley,207,0.30576070901033975
+20190331,logistic_balanced,Maize,Sorghum,203,0.04059188162367527
+20190531,logistic,Maize,Leguminous fodder,202,0.04039192161567687
+20191031,forest_balanced,Leguminous fodder,Winter durum wheat,201,0.20019920318725098
+20190731,forest_balanced,Meadow,Grapevine,199,0.018104075691411935
+20190331,forest,Sunflower,Maize,197,0.16029292107404394
+20190430,logistic,Winter rapeseed,Winter durum wheat,197,0.29098966026587886
+20190630,logistic,Winter rapeseed,Winter barley,197,0.29098966026587886
+20190630,forest_balanced,Soft winter wheat,Meadow,197,0.04412094064949608
+20191031,forest_balanced,Winter rapeseed,Soybeans,197,0.29098966026587886
+20190630,logistic_balanced,Maize,"Fruits, vegetables & flowers",196,0.039192161567686463
+20190430,forest,Maize,Sunflower,195,0.038992201559688064
+20190731,logistic_balanced,Meadow,"Fruits, vegetables & flowers",195,0.017740174672489083
+20190531,logistic,Maize,Meadow,194,0.038792241551689664
+20191031,logistic_balanced,Soft winter wheat,Spring barley,194,0.04344904815229563
+20190331,forest_balanced,Winter rapeseed,Winter barley,193,0.28508124076809455
+20190430,logistic_balanced,Maize,"Fruits, vegetables & flowers",193,0.038592281543691265
+20191031,forest_balanced,Winter rapeseed,Potatoes,193,0.28508124076809455
+20190531,logistic,Grapevine,Sunflower,192,0.37573385518590996
+20190331,logistic_balanced,Sunflower,Maize,191,0.15541090317331163
+20191031,forest_balanced,Soft winter wheat,Maize,191,0.042777155655095184
+20190531,forest,Winter rapeseed,Meadow,190,0.28064992614475626
+20190531,logistic,Meadow,Maize,188,0.01710334788937409
+20190331,logistic_balanced,Maize,"Fruits, vegetables & flowers",187,0.03739252149570086
+20190430,logistic_balanced,Soft winter wheat,Meadow,185,0.04143337066069429
+20190731,logistic_balanced,Winter barley,Mixed cereal,185,0.06874767744332962
+20190731,logistic,Meadow,Winter durum wheat,184,0.016739446870451237
+20190430,forest,Winter rapeseed,Maize,183,0.27031019202363366
+20190630,logistic,Winter barley,Maize,183,0.06800445930880714
+20191031,forest_balanced,Maize,Leguminous fodder,183,0.03659268146370726
+20190531,forest_balanced,Winter rapeseed,Soft winter wheat,182,0.2688330871491876
+20190531,logistic_balanced,Winter barley,Winter triticale,180,0.06688963210702341
+20190731,logistic_balanced,Maize,Leguminous fodder,179,0.03579284143171366
+20191031,forest_balanced,Winter rapeseed,Winter barley,178,0.26292466765140327
+20190430,forest,Soft winter wheat,Maize,177,0.03964165733482643
+20190630,forest_balanced,Maize,Mixed cereal,177,0.03539292141571686
+20190630,logistic_balanced,Soft winter wheat,Sorghum,176,0.039417693169092945
+20190430,logistic,Meadow,Orchard,173,0.01573871906841339
+20190731,logistic,Meadow,Spring barley,173,0.01573871906841339
+20191031,forest,Soft winter wheat,Winter barley,173,0.0387458006718925
+20190531,logistic_balanced,Maize,Mixed cereal,172,0.03439312137572485
+20190430,forest,Meadow,Winter durum wheat,171,0.015556768558951965
+20190331,logistic_balanced,Grapevine,Sunflower,170,0.33268101761252444
+20190630,logistic_balanced,Winter rapeseed,Winter durum wheat,170,0.2511078286558346
+20190731,logistic_balanced,Meadow,Winter durum wheat,170,0.015465793304221253
+20191031,logistic_balanced,Meadow,Grapevine,170,0.015465793304221253
+20190331,logistic,Winter barley,Winter triticale,167,0.06205871423262728
+20190430,logistic_balanced,Meadow,Grapevine,166,0.015101892285298398
+20190430,logistic_balanced,Leguminous fodder,Meadow,166,0.16533864541832669
+20190430,forest_balanced,Meadow,Grapevine,166,0.015101892285298398
+20190331,logistic_balanced,Soft winter wheat,Sorghum,165,0.036954087346024636
+20190630,logistic_balanced,Soft winter wheat,Mixed cereal,165,0.036954087346024636
+20190531,forest_balanced,Sunflower,Soybeans,163,0.13262815296989422
+20190731,logistic_balanced,Winter barley,Spring barley,163,0.06057227796358231
+20190731,forest,Winter barley,Maize,162,0.06020066889632107
+20190531,logistic,Meadow,Leguminous fodder,160,0.01455604075691412
+20191031,logistic,Soft winter wheat,Spring barley,160,0.03583426651735722
+20190630,logistic_balanced,Maize,Leguminous fodder,159,0.03179364127174565
+20190331,forest,Meadow,"Fruits, vegetables & flowers",156,0.014192139737991267
+20190731,forest,Winter barley,Meadow,156,0.057971014492753624
+20190331,logistic,Maize,Soft winter wheat,155,0.03099380123975205
+20190331,logistic_balanced,Sunflower,Soybeans,154,0.12530512611879577
+20190331,forest_balanced,Leguminous fodder,Winter rapeseed,154,0.15338645418326693
+20190331,logistic_balanced,Meadow,Soybeans,153,0.013919213973799126
+20190331,forest_balanced,Winter barley,"Fruits, vegetables & flowers",153,0.056856187290969896
+20190430,forest,Meadow,Winter rapeseed,152,0.013828238719068414
+20190430,forest_balanced,Meadow,Winter durum wheat,152,0.013828238719068414
+20190331,forest_balanced,Maize,Leguminous fodder,151,0.030193961207758448
+20190531,logistic_balanced,Soft winter wheat,Meadow,151,0.03381858902575588
+20191031,forest,Soft winter wheat,Sunflower,150,0.0335946248600224
+20190630,logistic,Maize,"Fruits, vegetables & flowers",148,0.02959408118376325
+20190630,logistic_balanced,Soft winter wheat,Spring barley,148,0.03314669652855543
+20190630,logistic_balanced,Winter barley,Soft winter wheat,148,0.054998141954663696
+20191031,forest_balanced,Winter barley,Maize,148,0.054998141954663696
+20190430,logistic_balanced,Meadow,Winter rapeseed,147,0.013373362445414847
+20190531,forest_balanced,Maize,Leguminous fodder,147,0.029394121175764846
+20190430,logistic,Maize,"Fruits, vegetables & flowers",146,0.029194161167766446
+20190531,logistic_balanced,Meadow,Mixed cereal,146,0.013282387190684133
+20190630,forest,Winter rapeseed,Soft winter wheat,146,0.21565731166912852
+20191031,logistic,Winter barley,Maize,146,0.05425492382014121
+20191031,logistic_balanced,Maize,Soft winter wheat,146,0.029194161167766446
+20190430,logistic,Winter barley,Meadow,144,0.05351170568561873
+20190630,logistic,Winter rapeseed,Mixed cereal,144,0.21270310192023634
+20191031,logistic_balanced,Soft winter wheat,Winter triticale,144,0.0322508398656215
+20190430,logistic,Meadow,Maize,143,0.013009461426491994
+20190531,logistic,Sunflower,Soybeans,143,0.11635475996745322
+20190331,logistic_balanced,Maize,Leguminous fodder,142,0.028394321135772844
+20190430,logistic,Meadow,Grapevine,142,0.01291848617176128
+20191031,logistic,Maize,Leguminous fodder,142,0.028394321135772844
+20191031,logistic_balanced,Sunflower,Soybeans,142,0.11554109031733116
+20190331,logistic,Soft winter wheat,Winter barley,141,0.031578947368421054
+20190331,logistic,Winter barley,Maize,140,0.05202526941657377
+20190331,forest,Meadow,Grapevine,140,0.012736535662299854
+20190630,forest_balanced,Meadow,Winter rapeseed,138,0.012554585152838428
+20191031,logistic,Maize,Winter durum wheat,138,0.027594481103779243
+20191031,logistic,Leguminous fodder,Spring barley,138,0.13745019920318724
+20190430,forest,Winter barley,"Fruits, vegetables & flowers",137,0.05091044221479004
+20190531,forest,Meadow,Grapevine,137,0.012463609898107715
+20190630,logistic,Maize,Soybeans,136,0.027194561087782444
+20190430,forest_balanced,Sunflower,Maize,135,0.10984540276647681
+20190531,forest_balanced,Meadow,Grapevine,135,0.012281659388646287
+20190531,forest_balanced,Meadow,Orchard,135,0.012281659388646287
+20190731,logistic_balanced,Maize,Winter triticale,135,0.026994601079784044
+20190331,logistic,Maize,Winter triticale,134,0.026794641071785644
+20190430,forest,Maize,Soybeans,134,0.026794641071785644
+20190531,logistic_balanced,Grapevine,Sunflower,134,0.2622309197651663
+20191031,forest,Maize,"Fruits, vegetables & flowers",134,0.026794641071785644
+20190531,logistic_balanced,Maize,Grapevine,133,0.02659468106378724
+20190630,logistic_balanced,Meadow,Grapevine,133,0.012099708879184861
+20190731,forest_balanced,Maize,Soybeans,133,0.02659468106378724
+20191031,forest_balanced,Soft winter wheat,Meadow,133,0.029787234042553193
+20190331,logistic_balanced,Leguminous fodder,Winter triticale,132,0.13147410358565736
+20191031,logistic_balanced,Maize,Mixed cereal,132,0.026394721055788842
+20190331,logistic,Grapevine,Sunflower,131,0.2563600782778865
+20190430,logistic_balanced,Meadow,Mixed cereal,131,0.011917758369723435
+20190531,forest_balanced,Meadow,Winter barley,131,0.011917758369723435
+20190731,forest,Meadow,Maize,131,0.011917758369723435
+20190731,forest_balanced,Meadow,Winter rapeseed,131,0.011917758369723435
+20190430,logistic_balanced,Soft winter wheat,Sorghum,130,0.029115341545352745
+20190430,forest_balanced,Winter barley,"Fruits, vegetables & flowers",130,0.04830917874396135
+20190731,logistic_balanced,Soft winter wheat,Meadow,130,0.029115341545352745
+20190630,logistic,Meadow,Spring barley,129,0.011735807860262008
+20190731,logistic_balanced,Maize,Meadow,129,0.02579484103179364
+20190430,logistic,Soft winter wheat,Winter barley,128,0.02866741321388578
+20190430,forest,Meadow,Grapevine,128,0.011644832605531296
+20190531,forest_balanced,Winter barley,"Fruits, vegetables & flowers",128,0.04756596060943887
+20190531,logistic_balanced,Maize,Winter barley,126,0.02519496100779844
+20190531,logistic_balanced,Sunflower,Leguminous fodder,126,0.10252237591537836
+20190531,forest,Winter rapeseed,Maize,126,0.1861152141802068
+20190630,forest,Meadow,Grapevine,126,0.01146288209606987
+20190731,logistic,Winter barley,Mixed cereal,126,0.046822742474916385
+20190630,logistic,Leguminous fodder,Spring barley,125,0.12450199203187251
+20191031,logistic,Meadow,Maize,125,0.011371906841339156
+20191031,logistic_balanced,Soft winter wheat,Mixed cereal,125,0.027995520716685332
+20190430,logistic,Winter barley,Maize,124,0.046079524340393904
+20191031,logistic,Meadow,Orchard,124,0.011280931586608443
+20191031,forest,Meadow,Leguminous fodder,124,0.011280931586608443
+20190331,logistic,Maize,"Fruits, vegetables & flowers",123,0.02459508098380324
+20190731,forest,Soft winter wheat,Mixed cereal,123,0.027547592385218363
+20190331,logistic_balanced,Maize,Winter barley,122,0.02439512097580484
+20190630,logistic_balanced,Leguminous fodder,Meadow,122,0.12151394422310757
+20191031,forest,Sunflower,Winter barley,122,0.09926769731489016
+20190430,logistic,Sunflower,Soybeans,121,0.0984540276647681
+20190531,logistic,Meadow,Potatoes,121,0.011008005822416303
+20191031,forest_balanced,Winter barley,Mixed cereal,121,0.044964697138610184
+20190331,logistic_balanced,Meadow,Winter rapeseed,120,0.010917030567685589
+20191031,forest_balanced,Meadow,Grapevine,120,0.010917030567685589
+20191031,forest_balanced,Maize,Sorghum,120,0.02399520095980804
+20190630,forest_balanced,Soft winter wheat,Winter triticale,119,0.026651735722284433
+20190731,logistic_balanced,Soft winter wheat,Mixed cereal,119,0.026651735722284433
+20190531,logistic,Maize,Potatoes,118,0.023595280943811237
+20190630,forest_balanced,Leguminous fodder,"Fruits, vegetables & flowers",118,0.11752988047808766
+20190731,forest,Winter barley,Mixed cereal,118,0.043849869936826456
+20190430,forest,Meadow,Spring barley,117,0.01064410480349345
+20190731,logistic_balanced,Meadow,Mixed cereal,117,0.01064410480349345
+20190630,logistic,Maize,Leguminous fodder,115,0.02299540091981604
+20190731,logistic_balanced,Maize,Winter durum wheat,114,0.022795440911817635
+20191031,logistic,Meadow,Spring barley,114,0.01037117903930131
+20191031,forest_balanced,Maize,"Fruits, vegetables & flowers",114,0.022795440911817635
+20190331,logistic_balanced,Maize,Soft winter wheat,113,0.022595480903819236
+20190531,forest_balanced,Winter barley,Spring barley,113,0.041991824600520256
+20190331,forest,Winter barley,"Fruits, vegetables & flowers",112,0.04162021553325901
+20190331,forest_balanced,Meadow,Winter durum wheat,112,0.010189228529839884
+20190331,forest_balanced,Leguminous fodder,Orchard,112,0.11155378486055777
+20190630,logistic,Winter barley,Meadow,111,0.04124860646599777
+20191031,logistic_balanced,Maize,Winter triticale,111,0.022195560887822437
+20191031,forest,Winter barley,Meadow,111,0.04124860646599777
+20190430,forest_balanced,Meadow,Leguminous fodder,110,0.010007278020378457
+20190531,forest,Winter barley,"Fruits, vegetables & flowers",110,0.04087699739873653
+20190630,logistic_balanced,Soft winter wheat,Meadow,110,0.02463605823068309
+20190531,logistic,Winter barley,Meadow,109,0.04050538833147529
+20190331,forest_balanced,Soft winter wheat,Winter triticale,108,0.024188129899216124
+20190630,forest_balanced,Meadow,Winter barley,108,0.009825327510917031
+20190430,forest_balanced,Meadow,"Fruits, vegetables & flowers",107,0.009734352256186317
+20190531,logistic_balanced,Meadow,Soybeans,107,0.009734352256186317
+20190430,logistic,Soft winter wheat,Leguminous fodder,106,0.02374020156774916
+20190430,forest,Maize,Grapevine,106,0.021195760847830435
+20190531,logistic_balanced,Leguminous fodder,Meadow,105,0.10458167330677291
+20190630,logistic_balanced,Meadow,Mixed cereal,105,0.00955240174672489
+20191031,forest_balanced,Sunflower,"Fruits, vegetables & flowers",105,0.0854353132628153
+20190531,logistic,Winter rapeseed,Meadow,104,0.1536189069423929
+20191031,logistic,Soft winter wheat,Sunflower,104,0.023292273236282194
+20190331,logistic,Winter barley,Meadow,103,0.03827573392790784
+20191031,logistic_balanced,Winter barley,Mixed cereal,103,0.03827573392790784
+20190531,logistic,Winter barley,Sunflower,102,0.0379041248606466
+20190630,logistic,Meadow,"Fruits, vegetables & flowers",102,0.009279475982532752
+20190630,logistic_balanced,Meadow,Soybeans,101,0.009188500727802038
+20190630,forest,Soft winter wheat,Winter barley,101,0.022620380739081746
+20190430,forest,Sunflower,Meadow,100,0.08136696501220504
+20190531,logistic_balanced,Winter barley,Sunflower,100,0.03716090672612412
+20190630,logistic_balanced,Winter rapeseed,Mixed cereal,100,0.14771048744460857
+20190731,logistic,Meadow,"Fruits, vegetables & flowers",99,0.009006550218340612
+20190731,forest,Meadow,"Fruits, vegetables & flowers",99,0.009006550218340612
+20190731,forest_balanced,Sunflower,Soybeans,98,0.07973962571196094
+20190430,forest_balanced,Winter barley,Meadow,97,0.03604607952434039
+20190630,forest,Winter barley,Maize,97,0.03604607952434039
+20190531,forest_balanced,Winter barley,Meadow,96,0.03567447045707915
+20191031,logistic_balanced,Winter barley,Sunflower,96,0.03567447045707915
+20190331,logistic_balanced,Winter barley,Spring barley,95,0.03530286138981791
+20190430,logistic,Meadow,Winter triticale,95,0.008642649199417759
+20190731,logistic_balanced,Meadow,Maize,95,0.008642649199417759
+20190531,logistic,Maize,Spring barley,94,0.01879624075184963
+20191031,forest_balanced,Meadow,Spring barley,94,0.008551673944687045
+20191031,forest_balanced,Meadow,Sunflower,94,0.008551673944687045
+20190531,forest_balanced,Leguminous fodder,Orchard,93,0.09262948207171315
+20190630,forest_balanced,Meadow,Winter durum wheat,93,0.008460698689956333
+20191031,forest,Soft winter wheat,Potatoes,93,0.020828667413213885
+20190731,logistic,Meadow,Leguminous fodder,92,0.008369723435225618
+20190731,forest,Meadow,Winter durum wheat,92,0.008369723435225618
+20190331,logistic_balanced,Meadow,Sunflower,91,0.008278748180494906
+20190430,forest_balanced,Leguminous fodder,Orchard,91,0.09063745019920319
+20190731,logistic_balanced,Meadow,Soybeans,91,0.008278748180494906
+20191031,logistic,Meadow,Sorghum,91,0.008278748180494906
+20191031,forest_balanced,Meadow,Winter rapeseed,91,0.008278748180494906
+20190630,logistic,Maize,Sunflower,90,0.017996400719856028
+20190630,logistic_balanced,Meadow,Winter durum wheat,90,0.008187772925764192
+20190630,forest,Meadow,Leguminous fodder,90,0.008187772925764192
+20190331,forest,Meadow,Maize,89,0.008096797671033478
+20190331,forest_balanced,Sunflower,Maize,89,0.07241659886086249
+20190531,logistic_balanced,Soft winter wheat,Leguminous fodder,89,0.019932810750279955
+20190531,forest_balanced,Meadow,Potatoes,89,0.008096797671033478
+20191031,logistic_balanced,Meadow,Mixed cereal,89,0.008096797671033478
+20191031,forest_balanced,Maize,Mixed cereal,89,0.01779644071185763
+20190430,logistic_balanced,Sunflower,Leguminous fodder,88,0.07160292921074043
+20190630,logistic_balanced,Sunflower,"Fruits, vegetables & flowers",88,0.07160292921074043
+20190731,forest_balanced,Soft winter wheat,Maize,87,0.01948488241881299
+20191031,logistic_balanced,Leguminous fodder,Winter rapeseed,87,0.08665338645418327
+20190331,logistic,Meadow,Leguminous fodder,86,0.00782387190684134
+20190630,logistic,Soft winter wheat,Mixed cereal,86,0.019260918253079507
+20190331,logistic_balanced,Meadow,Winter durum wheat,85,0.007732896652110626
+20190430,logistic_balanced,Maize,Sorghum,85,0.016996600679864027
+20190531,forest,Winter rapeseed,Winter barley,85,0.1255539143279173
+20190731,logistic,Winter barley,Maize,85,0.031586770717205497
+20190331,logistic_balanced,Meadow,Mixed cereal,84,0.007641921397379912
+20190331,forest,Meadow,Winter rapeseed,84,0.007641921397379912
+20191031,logistic,Maize,Soybeans,84,0.016796640671865627
+20191031,logistic_balanced,Soft winter wheat,Meadow,84,0.018812989921612542
+20190430,logistic,Leguminous fodder,Orchard,83,0.08266932270916334
+20190430,forest_balanced,Soft winter wheat,Winter triticale,83,0.01858902575587906
+20190430,forest_balanced,Leguminous fodder,Winter rapeseed,83,0.08266932270916334
+20190630,forest,Meadow,"Fruits, vegetables & flowers",83,0.007550946142649199
+20190731,logistic,Winter barley,Meadow,83,0.030843552582683016
+20190331,logistic,Meadow,Winter triticale,82,0.007459970887918486
+20190331,logistic_balanced,Meadow,Maize,82,0.007459970887918486
+20190331,logistic_balanced,Meadow,Winter barley,82,0.007459970887918486
+20190331,forest_balanced,Maize,Mixed cereal,82,0.016396720655868825
+20190531,logistic,Soft winter wheat,Spring barley,82,0.018365061590145577
+20190531,forest,Winter barley,Spring barley,82,0.030471943515421776
+20190731,logistic,Leguminous fodder,Spring barley,82,0.08167330677290836
+20190430,logistic,Maize,Soybeans,81,0.016196760647870425
+20190731,logistic,Maize,Leguminous fodder,81,0.016196760647870425
+20191031,logistic,Winter barley,Meadow,81,0.030100334448160536
+20190531,logistic,Meadow,Spring barley,80,0.00727802037845706
+20190430,logistic_balanced,Meadow,Winter barley,79,0.007187045123726346
+20190430,logistic_balanced,Soft winter wheat,Leguminous fodder,79,0.01769316909294513
+20190731,logistic_balanced,Meadow,Orchard,79,0.007187045123726346
+20191031,logistic,Winter barley,Sunflower,79,0.029357116313638052
+20191031,forest_balanced,Winter barley,Sunflower,79,0.029357116313638052
+20190331,forest_balanced,Meadow,Leguminous fodder,78,0.007096069868995633
+20190430,forest,Soft winter wheat,Leguminous fodder,78,0.017469204927211646
+20190531,forest_balanced,Soft winter wheat,Spring barley,78,0.017469204927211646
+20190531,forest_balanced,Soft winter wheat,Winter triticale,78,0.017469204927211646
+20190331,forest_balanced,Leguminous fodder,"Fruits, vegetables & flowers",77,0.07669322709163347
+20190531,logistic,Sunflower,"Fruits, vegetables & flowers",77,0.06265256305939788
+20190531,logistic_balanced,Sunflower,"Fruits, vegetables & flowers",77,0.06265256305939788
+20190630,forest,Winter barley,"Fruits, vegetables & flowers",77,0.028613898179115572
+20190731,logistic,Meadow,Orchard,77,0.00700509461426492
+20190430,forest_balanced,Maize,Potatoes,76,0.015196960607878424
+20190630,forest,Meadow,Maize,76,0.006914119359534207
+20191031,logistic_balanced,Winter rapeseed,Winter barley,76,0.11225997045790251
+20191031,forest,Soft winter wheat,Mixed cereal,76,0.01702127659574468
+20190430,forest_balanced,Soft winter wheat,Maize,75,0.0167973124300112
+20190630,forest_balanced,Leguminous fodder,Winter rapeseed,75,0.07470119521912351
+20190331,forest_balanced,Meadow,Mixed cereal,74,0.006732168850072781
+20190430,logistic,Soft winter wheat,Spring barley,74,0.016573348264277716
+20190731,forest,Meadow,Leguminous fodder,74,0.006732168850072781
+20190731,forest_balanced,Leguminous fodder,Winter durum wheat,74,0.07370517928286853
+20190531,logistic,Meadow,Sunflower,73,0.0066411935953420665
+20191031,forest_balanced,Meadow,Sorghum,73,0.0066411935953420665
+20190331,logistic,Winter barley,Spring barley,72,0.026755852842809364
+20190531,forest_balanced,Soft winter wheat,Leguminous fodder,72,0.01612541993281075
+20190731,logistic,Maize,Winter durum wheat,72,0.014397120575884824
+20190731,logistic_balanced,Sunflower,Leguminous fodder,72,0.05858421480878763
+20190731,forest_balanced,Sunflower,Leguminous fodder,72,0.05858421480878763
+20190331,forest_balanced,Winter barley,Sunflower,71,0.026384243775548124
+20190331,forest_balanced,Grapevine,Sunflower,71,0.13894324853228962
+20190630,forest,Soft winter wheat,Winter triticale,71,0.015901455767077268
+20190731,logistic,Winter barley,Spring barley,71,0.026384243775548124
+20190430,forest,Maize,Potatoes,70,0.013997200559888023
+20190630,forest_balanced,Winter barley,Meadow,70,0.026012634708286884
+20190630,logistic,Meadow,Mixed cereal,69,0.006277292576419214
+20190630,forest,Meadow,Winter durum wheat,69,0.006277292576419214
+20190731,logistic,Soft winter wheat,Winter triticale,69,0.015453527435610303
+20190331,forest_balanced,Winter barley,Meadow,68,0.0252694165737644
+20190430,forest_balanced,Meadow,Winter barley,68,0.006186317321688501
+20190531,logistic,Maize,Mixed cereal,68,0.013597280543891222
+20190731,forest_balanced,Winter barley,Potatoes,68,0.0252694165737644
+20190630,forest_balanced,Winter barley,"Fruits, vegetables & flowers",67,0.02489780750650316
+20190731,forest_balanced,Meadow,Maize,67,0.0060953420669577875
+20190731,forest_balanced,Winter barley,Spring barley,67,0.02489780750650316
+20190331,forest_balanced,Meadow,Winter barley,66,0.006004366812227074
+20190430,logistic,Winter rapeseed,Soft winter wheat,66,0.09748892171344166
+20190430,forest_balanced,Maize,Grapevine,66,0.013197360527894421
+20190430,forest_balanced,Grapevine,Sunflower,66,0.12915851272015655
+20190531,forest,Meadow,Winter durum wheat,66,0.006004366812227074
+20190331,logistic_balanced,Sunflower,"Fruits, vegetables & flowers",65,0.05288852725793328
+20190331,forest_balanced,Leguminous fodder,Grapevine,65,0.0647410358565737
+20190531,logistic_balanced,Meadow,Winter durum wheat,65,0.005913391557496361
+20190531,forest,Soft winter wheat,Spring barley,65,0.014557670772676373
+20190531,forest_balanced,Maize,Potatoes,65,0.012997400519896021
+20190630,logistic,Sunflower,Soybeans,65,0.05288852725793328
+20190630,forest,Maize,Leguminous fodder,65,0.012997400519896021
+20190731,forest,Winter barley,"Fruits, vegetables & flowers",65,0.024154589371980676
+20191031,forest_balanced,Soft winter wheat,Leguminous fodder,65,0.014557670772676373
+20190331,logistic,Sunflower,Soybeans,64,0.05207485760781123
+20190331,logistic_balanced,Leguminous fodder,Winter barley,64,0.06374501992031872
+20190331,forest_balanced,Meadow,Potatoes,64,0.005822416302765648
+20190430,logistic,Maize,Leguminous fodder,64,0.01279744051189762
+20190531,forest_balanced,Meadow,Winter durum wheat,64,0.005822416302765648
+20190630,logistic_balanced,Grapevine,Sunflower,64,0.12524461839530332
+20190731,forest_balanced,Winter barley,"Fruits, vegetables & flowers",64,0.023782980304719436
+20191031,forest,Sunflower,Meadow,64,0.05207485760781123
+20190331,forest_balanced,Meadow,Maize,63,0.005731441048034935
+20190331,forest_balanced,Soft winter wheat,"Fruits, vegetables & flowers",63,0.014109742441209407
+20190430,logistic_balanced,Grapevine,Spring barley,63,0.1232876712328767
+20190531,logistic_balanced,Soft winter wheat,Winter triticale,63,0.014109742441209407
+20190630,forest_balanced,Winter barley,Potatoes,63,0.023411371237458192
+20190731,forest_balanced,Meadow,Winter barley,63,0.005731441048034935
+20190731,forest_balanced,Winter barley,Meadow,63,0.023411371237458192
+20191031,logistic_balanced,Maize,Winter durum wheat,63,0.01259748050389922
+20190430,forest_balanced,Meadow,Orchard,62,0.005640465793304222
+20190630,logistic,Meadow,Winter triticale,62,0.005640465793304222
+20190731,logistic_balanced,Maize,Potatoes,62,0.012397520495900819
+20191031,logistic,Winter barley,Potatoes,62,0.023039762170196952
+20191031,logistic_balanced,Soft winter wheat,Winter rapeseed,62,0.013885778275475923
+20190331,logistic_balanced,Soft winter wheat,Meadow,61,0.01366181410974244
+20190430,forest,Maize,Leguminous fodder,61,0.01219756048790242
+20190731,logistic,Maize,Spring barley,61,0.01219756048790242
+20190731,forest_balanced,Meadow,Sorghum,61,0.005549490538573508
+20191031,logistic,Sunflower,Soybeans,61,0.04963384865744508
+20190430,logistic_balanced,Grapevine,Sunflower,60,0.11741682974559686
+20190531,logistic_balanced,Leguminous fodder,Orchard,60,0.05976095617529881
+20190731,forest,Winter barley,Grapevine,60,0.022296544035674472
+20191031,logistic,Maize,Winter barley,60,0.01199760047990402
+20190630,logistic,Winter rapeseed,Winter durum wheat,59,0.08714918759231906
+20190731,forest,Meadow,Grapevine,59,0.005367540029112081
+20190731,forest_balanced,Soft winter wheat,Sunflower,59,0.013213885778275475
+20190731,forest_balanced,Leguminous fodder,Spring barley,59,0.05876494023904383
+20191031,logistic,Sunflower,Potatoes,59,0.04800650935720097
+20190331,forest,Soft winter wheat,Winter triticale,58,0.012989921612541993
+20190430,logistic,Maize,Spring barley,58,0.011597680463907219
+20190531,forest,Meadow,"Fruits, vegetables & flowers",58,0.005276564774381368
+20190531,forest_balanced,Soft winter wheat,"Fruits, vegetables & flowers",58,0.012989921612541993
+20190331,forest,Winter barley,Maize,57,0.021181716833890748
+20190731,logistic_balanced,Maize,Winter barley,57,0.011397720455908818
+20190731,forest,Winter barley,Spring barley,57,0.021181716833890748
+20190731,forest,Winter barley,Potatoes,57,0.021181716833890748
+20191031,logistic,Sunflower,Meadow,57,0.046379170056956874
+20191031,logistic_balanced,Meadow,Maize,57,0.005185589519650655
+20191031,forest_balanced,Meadow,Maize,57,0.005185589519650655
+20190430,logistic,Meadow,Winter durum wheat,56,0.005094614264919942
+20190430,logistic_balanced,Winter barley,Meadow,56,0.020810107766629504
+20190630,logistic,Winter barley,Winter triticale,56,0.020810107766629504
+20191031,logistic_balanced,Meadow,Winter rapeseed,56,0.005094614264919942
+20190430,logistic_balanced,Winter barley,"Fruits, vegetables & flowers",55,0.020438498699368264
+20190630,logistic,Grapevine,Sunflower,55,0.10763209393346379
+20190731,logistic_balanced,Meadow,Winter barley,55,0.005003639010189229
+20191031,forest,Meadow,Grapevine,55,0.005003639010189229
+20191031,forest_balanced,Sunflower,Leguminous fodder,55,0.044751830756712775
+20190430,logistic_balanced,Leguminous fodder,Winter rapeseed,54,0.053784860557768925
+20190531,forest,Soft winter wheat,"Fruits, vegetables & flowers",54,0.012094064949608062
+20190630,forest,Winter rapeseed,Maize,54,0.07976366322008863
+20190731,forest_balanced,Winter barley,Maize,54,0.020066889632107024
+20191031,logistic_balanced,Meadow,Sunflower,54,0.0049126637554585155
+20190331,logistic,Winter barley,Sunflower,53,0.019695280564845784
+20190331,forest,Winter barley,Grapevine,53,0.019695280564845784
+20190531,logistic_balanced,Winter barley,Beet,53,0.019695280564845784
+20190630,logistic_balanced,Meadow,Winter barley,53,0.004821688500727802
+20190630,logistic_balanced,Sunflower,Leguminous fodder,53,0.043124491456468676
+20190630,forest_balanced,Meadow,Soybeans,53,0.004821688500727802
+20191031,logistic,Sunflower,Maize,53,0.043124491456468676
+20191031,logistic_balanced,Meadow,Winter durum wheat,53,0.004821688500727802
+20190331,forest,Winter barley,Spring barley,52,0.01932367149758454
+20190331,forest,Winter barley,Sunflower,52,0.01932367149758454
+20190331,forest_balanced,Winter barley,Winter triticale,52,0.01932367149758454
+20190430,logistic,Meadow,Spring barley,52,0.004730713245997089
+20190731,forest,Meadow,Spring barley,52,0.004730713245997089
+20191031,forest,Meadow,Maize,52,0.004730713245997089
+20190331,logistic,Sunflower,Leguminous fodder,51,0.04149715215622457
+20190331,logistic_balanced,Soft winter wheat,Grapevine,51,0.011422172452407614
+20190331,logistic_balanced,Leguminous fodder,Winter rapeseed,51,0.05079681274900399
+20190331,forest,Sunflower,Meadow,51,0.04149715215622457
+20190331,forest_balanced,Winter barley,Grapevine,51,0.0189520624303233
+20190331,forest_balanced,Winter rapeseed,Soft winter wheat,51,0.07533234859675036
+20190430,forest_balanced,Maize,Leguminous fodder,51,0.010197960407918417
+20190630,forest_balanced,Winter barley,Winter triticale,51,0.0189520624303233
+20190731,forest_balanced,Sunflower,Winter barley,51,0.04149715215622457
+20191031,logistic,Leguminous fodder,Winter durum wheat,51,0.05079681274900399
+20190331,logistic_balanced,Maize,Grapevine,50,0.009998000399920015
+20190430,forest_balanced,Winter rapeseed,Maize,50,0.07385524372230429
+20190531,forest_balanced,Meadow,Maize,50,0.004548762736535662
+20191031,forest,Winter barley,Potatoes,50,0.01858045336306206
+20191031,forest,Winter rapeseed,Maize,50,0.07385524372230429
+20190331,logistic,Maize,Grapevine,49,0.009798040391921616
+20190331,forest,Maize,Soft winter wheat,49,0.009798040391921616
+20190331,forest_balanced,Maize,Soft winter wheat,49,0.009798040391921616
+20190430,logistic_balanced,Maize,Spring barley,49,0.009798040391921616
+20190430,forest,Grapevine,Winter durum wheat,49,0.0958904109589041
+20190430,forest_balanced,Grapevine,Winter durum wheat,49,0.0958904109589041
+20190531,logistic_balanced,Leguminous fodder,Grapevine,49,0.04880478087649402
+20190531,forest_balanced,Winter barley,Grapevine,49,0.018208844295800816
+20190630,forest,Winter barley,Spring barley,49,0.018208844295800816
+20190430,forest,Meadow,"Fruits, vegetables & flowers",48,0.004366812227074236
+20190430,forest_balanced,Winter barley,Spring barley,48,0.017837235228539576
+20190531,logistic_balanced,Meadow,Sunflower,48,0.004366812227074236
+20190630,forest,Soft winter wheat,Maize,48,0.010750279955207167
+20190630,forest_balanced,Winter barley,Spring barley,48,0.017837235228539576
+20190630,forest_balanced,Winter rapeseed,Soft winter wheat,48,0.07090103397341212
+20190731,logistic,Grapevine,Winter durum wheat,48,0.09393346379647749
+20190731,forest_balanced,Maize,Potatoes,48,0.009598080383923215
+20191031,forest,Winter barley,Sunflower,48,0.017837235228539576
+20190731,forest,Sunflower,Meadow,47,0.03824247355573637
+20191031,logistic,Soft winter wheat,Winter rapeseed,47,0.010526315789473684
+20191031,logistic_balanced,Winter barley,Maize,47,0.017465626161278336
+20190331,logistic_balanced,Meadow,Potatoes,46,0.004184861717612809
+20190331,forest,Grapevine,Winter durum wheat,46,0.09001956947162426
+20190331,forest_balanced,Maize,Winter barley,46,0.009198160367926415
+20190531,logistic_balanced,Winter durum wheat,Spring barley,46,0.38333333333333336
+20190531,forest,Meadow,Maize,46,0.004184861717612809
+20191031,logistic_balanced,Soft winter wheat,Maize,46,0.010302351623740201
+20191031,logistic_balanced,Soft winter wheat,Leguminous fodder,46,0.010302351623740201
+20191031,logistic_balanced,Winter barley,Winter rapeseed,46,0.017094017094017096
+20191031,forest_balanced,Sunflower,Soybeans,46,0.03742880390561432
+20190331,logistic,Maize,Spring barley,45,0.008998200359928014
+20190331,forest,Grapevine,Sunflower,45,0.08806262230919765
+20190331,forest_balanced,Maize,Winter triticale,45,0.008998200359928014
+20190531,forest,Meadow,Leguminous fodder,45,0.004093886462882096
+20190630,logistic_balanced,Meadow,Maize,45,0.004093886462882096
+20190731,logistic,Sunflower,Meadow,45,0.03661513425549227
+20191031,logistic_balanced,Leguminous fodder,Sorghum,45,0.044820717131474105
+20190430,forest,Soft winter wheat,"Fruits, vegetables & flowers",44,0.009854423292273236
+20190531,logistic,Winter barley,Beet,44,0.016350798959494612
+20190531,forest,Winter barley,Grapevine,44,0.016350798959494612
+20190630,forest_balanced,Maize,Winter triticale,44,0.008798240351929614
+20190731,logistic_balanced,Meadow,Grapevine,44,0.004002911208151383
+20191031,forest,Sunflower,"Fruits, vegetables & flowers",44,0.03580146460537022
+20190331,logistic_balanced,Winter rapeseed,Winter barley,43,0.06351550960118169
+20190430,forest,Grapevine,Sunflower,43,0.08414872798434442
+20190731,logistic_balanced,Maize,"Fruits, vegetables & flowers",43,0.008598280343931213
+20191031,forest_balanced,Soft winter wheat,Potatoes,43,0.009630459126539754
+20190331,logistic_balanced,Meadow,Orchard,42,0.003820960698689956
+20190630,logistic_balanced,Maize,Meadow,42,0.008398320335932814
+20191031,logistic_balanced,Sunflower,Winter barley,42,0.03417412530512612
+20191031,forest,Winter barley,Grapevine,42,0.01560758082497213
+20191031,forest_balanced,Winter barley,Meadow,42,0.01560758082497213
+20191031,forest_balanced,Winter barley,"Fruits, vegetables & flowers",42,0.01560758082497213
+20191031,forest_balanced,Winter barley,Potatoes,42,0.01560758082497213
+20190331,logistic,Soft winter wheat,Winter triticale,41,0.009182530795072788
+20190331,logistic,Maize,Leguminous fodder,41,0.008198360327934412
+20190331,logistic,Winter barley,"Fruits, vegetables & flowers",41,0.015235971757710888
+20190331,forest_balanced,Grapevine,Winter durum wheat,41,0.08023483365949119
+20190430,logistic_balanced,Winter rapeseed,Winter barley,41,0.060561299852289516
+20190531,forest_balanced,Winter barley,Potatoes,41,0.015235971757710888
+20190630,logistic,Winter rapeseed,Meadow,41,0.060561299852289516
+20190731,logistic_balanced,Winter rapeseed,Winter barley,41,0.060561299852289516
+20191031,logistic,Meadow,Winter durum wheat,41,0.003729985443959243
+20191031,forest,Winter barley,"Fruits, vegetables & flowers",41,0.015235971757710888
+20191031,forest_balanced,Soft winter wheat,Grapevine,41,0.009182530795072788
+20190331,logistic,Meadow,Orchard,40,0.00363901018922853
+20190331,logistic,Meadow,Sorghum,40,0.00363901018922853
+20190331,forest,Soft winter wheat,"Fruits, vegetables & flowers",40,0.008958566629339306
+20190331,forest,Winter barley,Winter triticale,40,0.014864362690449646
+20190430,logistic,Maize,Winter barley,40,0.007998400319936013
+20190630,forest,Maize,Soybeans,40,0.007998400319936013
+20190630,forest,Winter barley,Grapevine,40,0.014864362690449646
+20190630,forest,Sunflower,Meadow,40,0.03254678600488202
+20190731,forest_balanced,Leguminous fodder,Orchard,40,0.0398406374501992
+20190430,logistic,Grapevine,Winter durum wheat,39,0.07632093933463796
+20190430,logistic_balanced,Meadow,Maize,39,0.0035480349344978166
+20190531,logistic,Soft winter wheat,Maize,39,0.008734602463605823
+20190630,logistic_balanced,Maize,Grapevine,39,0.007798440311937612
+20190731,forest_balanced,Grapevine,Sunflower,39,0.07632093933463796
+20191031,forest,Soft winter wheat,Grapevine,39,0.008734602463605823
+20190430,logistic,Grapevine,Sunflower,38,0.07436399217221135
+20190531,forest,Soft winter wheat,Maize,38,0.00851063829787234
+20190731,forest,Soft winter wheat,Sunflower,38,0.00851063829787234
+20191031,logistic,Meadow,Winter rapeseed,38,0.0034570596797671035
+20191031,forest_balanced,Meadow,Mixed cereal,38,0.0034570596797671035
+20190430,logistic_balanced,Winter barley,Winter triticale,37,0.013749535488665924
+20190430,forest_balanced,Meadow,Soft winter wheat,37,0.0033660844250363903
+20190531,logistic_balanced,Meadow,Maize,37,0.0033660844250363903
+20190531,logistic_balanced,Soft winter wheat,Sorghum,37,0.008286674132138858
+20190531,forest,Soft winter wheat,Winter triticale,37,0.008286674132138858
+20190630,logistic,Winter rapeseed,Winter triticale,37,0.05465288035450517
+20190630,logistic_balanced,Maize,Winter barley,37,0.007398520295940812
+20190630,forest_balanced,Meadow,Maize,37,0.0033660844250363903
+20190630,forest_balanced,Winter barley,Grapevine,37,0.013749535488665924
+20190731,logistic_balanced,Sunflower,Winter barley,37,0.030105777054515868
+20191031,forest_balanced,Winter barley,Grapevine,37,0.013749535488665924
+20190331,logistic,Winter rapeseed,Meadow,36,0.053175775480059084
+20190430,logistic_balanced,Maize,Beet,36,0.007198560287942412
+20190430,forest_balanced,Soft winter wheat,"Fruits, vegetables & flowers",36,0.008062709966405375
+20190531,forest_balanced,Sunflower,Leguminous fodder,36,0.029292107404393815
+20190630,forest_balanced,Sunflower,Leguminous fodder,36,0.029292107404393815
+20191031,logistic_balanced,Meadow,Beet,36,0.0032751091703056767
+20190331,logistic_balanced,Soft winter wheat,Sunflower,35,0.007838745800671893
+20190331,forest,Soft winter wheat,Grapevine,35,0.007838745800671893
+20190430,logistic_balanced,Winter durum wheat,Spring barley,35,0.2916666666666667
+20191031,forest_balanced,Meadow,"Fruits, vegetables & flowers",35,0.0031841339155749635
+20190331,logistic_balanced,Winter barley,Grapevine,34,0.0126347082868822
+20190531,logistic,Maize,Grapevine,34,0.006798640271945611
+20190630,logistic_balanced,Leguminous fodder,Winter triticale,34,0.03386454183266932
+20191031,logistic_balanced,Maize,Sorghum,34,0.006798640271945611
+20191031,logistic_balanced,Grapevine,Sunflower,34,0.06653620352250489
+20191031,forest,Maize,Leguminous fodder,34,0.006798640271945611
+20191031,forest_balanced,Meadow,Soybeans,34,0.0030931586608442503
+20190331,logistic,Sunflower,Meadow,33,0.026851098454027666
+20190331,forest,Meadow,Spring barley,33,0.003002183406113537
+20190430,forest_balanced,Leguminous fodder,Winter durum wheat,33,0.03286852589641434
+20190531,logistic_balanced,Soft winter wheat,Beet,33,0.0073908174692049276
+20190630,logistic,Meadow,Winter durum wheat,33,0.003002183406113537
+20190630,forest_balanced,Soft winter wheat,Leguminous fodder,33,0.0073908174692049276
+20190731,forest,Maize,Leguminous fodder,33,0.0065986802639472104
+20191031,forest_balanced,Maize,Sunflower,33,0.0065986802639472104
+20190331,forest,Winter rapeseed,Winter barley,32,0.047267355982274745
+20190331,forest_balanced,Soft winter wheat,Grapevine,32,0.007166853303471445
+20190430,forest,Grapevine,Meadow,32,0.06262230919765166
+20190430,forest,Orchard,Meadow,32,1.0
+20190430,forest_balanced,Soft winter wheat,Spring barley,32,0.007166853303471445
+20190430,forest_balanced,Winter barley,Grapevine,32,0.011891490152359718
+20190531,forest,Orchard,Meadow,32,1.0
+20190630,forest,Orchard,Meadow,32,1.0
+20190731,forest,Orchard,Meadow,32,1.0
+20190731,forest_balanced,Winter barley,Grapevine,32,0.011891490152359718
+20191031,forest,Orchard,Meadow,32,1.0
+20190331,forest,Orchard,Meadow,31,0.96875
+20190430,logistic,Grapevine,Spring barley,31,0.060665362035225046
+20190430,logistic,Orchard,Meadow,31,0.96875
+20190430,forest_balanced,Winter rapeseed,Soft winter wheat,31,0.04579025110782865
+20190531,logistic,Meadow,Grapevine,31,0.002820232896652111
+20190531,forest,Maize,Leguminous fodder,31,0.0061987602479504095
+20190630,logistic,Soft winter wheat,Winter triticale,31,0.0069428891377379615
+20190630,logistic,Orchard,Meadow,31,0.96875
+20190630,logistic_balanced,Winter durum wheat,Spring barley,31,0.25833333333333336
+20190630,forest,Winter barley,Winter triticale,31,0.011519881085098476
+20190731,logistic_balanced,Leguminous fodder,Sorghum,31,0.030876494023904383
+20190731,forest,Winter rapeseed,Maize,31,0.04579025110782865
+20190331,logistic,Winter barley,Grapevine,30,0.011148272017837236
+20190430,logistic,Meadow,Leguminous fodder,30,0.0027292576419213972
+20190430,forest_balanced,Orchard,Meadow,30,0.9375
+20190531,logistic,Meadow,Soybeans,30,0.0027292576419213972
+20190531,logistic_balanced,Maize,Meadow,30,0.00599880023995201
+20190630,forest,Maize,Winter barley,30,0.00599880023995201
+20190731,logistic,Soft winter wheat,Mixed cereal,30,0.006718924972004479
+20190731,logistic,Sunflower,Soybeans,30,0.024410089503661515
+20190731,logistic,Orchard,Meadow,30,0.9375
+20190731,forest_balanced,Meadow,Soybeans,30,0.0027292576419213972
+20191031,logistic,Soft winter wheat,Leguminous fodder,30,0.006718924972004479
+20190331,logistic,Meadow,Soft winter wheat,29,0.002638282387190684
+20190331,logistic,Meadow,Sunflower,29,0.002638282387190684
+20190331,logistic,Winter rapeseed,Maize,29,0.04283604135893648
+20190331,forest_balanced,Soft winter wheat,Leguminous fodder,29,0.006494960806270996
+20190331,forest_balanced,Leguminous fodder,Winter durum wheat,29,0.02888446215139442
+20190430,logistic,Meadow,Mixed cereal,29,0.002638282387190684
+20190430,logistic_balanced,Winter barley,Winter rapeseed,29,0.010776662950575994
+20190531,logistic_balanced,Meadow,Orchard,29,0.002638282387190684
+20190531,forest,Winter barley,Potatoes,29,0.010776662950575994
+20190531,forest,Sunflower,Meadow,29,0.023596419853539462
+20190630,logistic_balanced,Winter barley,Grapevine,29,0.010776662950575994
+20190630,forest_balanced,Maize,Grapevine,29,0.0057988402319536095
+20190630,forest_balanced,Leguminous fodder,Grapevine,29,0.02888446215139442
+20190731,logistic,Maize,Potatoes,29,0.0057988402319536095
+20190731,logistic_balanced,Winter barley,Meadow,29,0.010776662950575994
+20191031,logistic,Grapevine,Winter durum wheat,29,0.05675146771037182
+20191031,logistic,Orchard,Meadow,29,0.90625
+20191031,logistic_balanced,Meadow,Winter triticale,29,0.002638282387190684
+20191031,logistic_balanced,Winter durum wheat,Spring barley,29,0.24166666666666667
+20191031,forest_balanced,Orchard,Meadow,29,0.90625
+20190331,logistic_balanced,Winter barley,"Fruits, vegetables & flowers",28,0.010405053883314752
+20190331,forest,Maize,Leguminous fodder,28,0.005598880223955209
+20190331,forest_balanced,Maize,Sunflower,28,0.005598880223955209
+20190331,forest_balanced,Winter barley,Spring barley,28,0.010405053883314752
+20190430,logistic,Sunflower,Meadow,28,0.022782750203417412
+20190531,logistic_balanced,Winter barley,Meadow,28,0.010405053883314752
+20190531,forest,Grapevine,Meadow,28,0.0547945205479452
+20190531,forest_balanced,Maize,Soybeans,28,0.005598880223955209
+20190630,logistic_balanced,Meadow,Sunflower,28,0.002547307132459971
+20190731,logistic_balanced,Sunflower,"Fruits, vegetables & flowers",28,0.022782750203417412
+20190731,logistic_balanced,Grapevine,Sunflower,28,0.0547945205479452
+20190731,forest_balanced,Soft winter wheat,Leguminous fodder,28,0.006270996640537514
+20190731,forest_balanced,Orchard,Meadow,28,0.875
+20191031,logistic_balanced,Winter barley,Soybeans,28,0.010405053883314752
+20191031,logistic_balanced,Grapevine,Winter rapeseed,28,0.0547945205479452
+20190331,logistic_balanced,Winter rapeseed,Leguminous fodder,27,0.03988183161004431
+20190331,forest_balanced,Orchard,Meadow,27,0.84375
+20190430,forest,Meadow,Sunflower,27,0.0024563318777292577
+20190531,logistic,Meadow,Mixed cereal,27,0.0024563318777292577
+20190531,logistic,Winter barley,Winter triticale,27,0.010033444816053512
+20190531,logistic_balanced,Leguminous fodder,Winter durum wheat,27,0.026892430278884463
+20190630,logistic,Soft winter wheat,Spring barley,27,0.006047032474804031
+20190630,logistic,Winter rapeseed,Maize,27,0.03988183161004431
+20190630,logistic_balanced,Soft winter wheat,Leguminous fodder,27,0.006047032474804031
+20190630,forest_balanced,Leguminous fodder,Spring barley,27,0.026892430278884463
+20190731,forest,Soft winter wheat,Winter triticale,27,0.006047032474804031
+20191031,logistic_balanced,Soft winter wheat,Grapevine,27,0.006047032474804031
+20191031,logistic_balanced,Winter barley,Meadow,27,0.010033444816053512
+20191031,forest_balanced,Soft winter wheat,Winter triticale,27,0.006047032474804031
+20190331,logistic,Orchard,Meadow,26,0.8125
+20190430,logistic_balanced,Sunflower,"Fruits, vegetables & flowers",26,0.02115541090317331
+20190430,logistic_balanced,Orchard,Meadow,26,0.8125
+20190531,logistic,Winter rapeseed,Mixed cereal,26,0.03840472673559823
+20190531,logistic_balanced,Maize,Orchard,26,0.005198960207958408
+20190630,forest_balanced,Soft winter wheat,"Fruits, vegetables & flowers",26,0.0058230683090705485
+20190630,forest_balanced,Leguminous fodder,Orchard,26,0.025896414342629483
+20190630,forest_balanced,Orchard,Meadow,26,0.8125
+20191031,logistic,Winter barley,Grapevine,26,0.00966183574879227
+20191031,forest_balanced,Winter rapeseed,Maize,26,0.03840472673559823
+20190331,logistic,Maize,Soybeans,25,0.004999000199960008
+20190331,forest,Soft winter wheat,Spring barley,25,0.005599104143337066
+20190331,forest_balanced,Maize,Potatoes,25,0.004999000199960008
+20190331,forest_balanced,Sunflower,Meadow,25,0.02034174125305126
+20190430,logistic_balanced,Winter barley,Maize,25,0.00929022668153103
+20190630,logistic,Sunflower,Meadow,25,0.02034174125305126
+20190630,logistic_balanced,Leguminous fodder,Sorghum,25,0.0249003984063745
+20190630,forest_balanced,Meadow,Orchard,25,0.002274381368267831
+20191031,logistic,Soft winter wheat,Winter barley,25,0.005599104143337066
+20191031,forest,Soft winter wheat,Leguminous fodder,25,0.005599104143337066
+20191031,forest_balanced,Grapevine,Winter durum wheat,25,0.04892367906066536
+20190331,logistic,Leguminous fodder,Maize,24,0.02390438247011952
+20190331,logistic_balanced,Orchard,Winter triticale,24,0.75
+20190331,forest,Grapevine,Meadow,24,0.046966731898238745
+20190430,logistic_balanced,Soft winter wheat,Maize,24,0.005375139977603583
+20190430,forest,Winter barley,Grapevine,24,0.008918617614269788
+20190531,forest_balanced,Maize,Sunflower,24,0.004799040191961607
+20190630,logistic,Soft winter wheat,Maize,24,0.005375139977603583
+20190630,forest,Grapevine,Meadow,24,0.046966731898238745
+20190630,forest_balanced,Leguminous fodder,Winter durum wheat,24,0.02390438247011952
+20190731,logistic,Meadow,Sorghum,24,0.002183406113537118
+20190731,logistic,Winter rapeseed,Soft winter wheat,24,0.03545051698670606
+20190731,logistic,Leguminous fodder,Winter durum wheat,24,0.02390438247011952
+20190731,logistic_balanced,Winter barley,Grapevine,24,0.008918617614269788
+20190731,forest_balanced,Maize,Mixed cereal,24,0.004799040191961607
+20191031,logistic,Meadow,Soft winter wheat,24,0.002183406113537118
+20191031,forest_balanced,Meadow,Orchard,24,0.002183406113537118
+20191031,forest_balanced,Winter rapeseed,Beet,24,0.03545051698670606
+20190331,logistic,Meadow,Potatoes,23,0.0020924308588064046
+20190331,forest_balanced,Meadow,Orchard,23,0.0020924308588064046
+20190331,forest_balanced,Soft winter wheat,Spring barley,23,0.005151175811870101
+20190430,logistic,Winter barley,"Fruits, vegetables & flowers",23,0.008547008547008548
+20190430,logistic_balanced,Meadow,Soybeans,23,0.0020924308588064046
+20190630,forest_balanced,Sunflower,Potatoes,23,0.01871440195280716
+20190731,logistic_balanced,Winter rapeseed,Soft winter wheat,23,0.033973412112259974
+20190731,logistic_balanced,Sunflower,Potatoes,23,0.01871440195280716
+20190731,forest,Sunflower,Potatoes,23,0.01871440195280716
+20191031,logistic_balanced,Winter rapeseed,Sunflower,23,0.033973412112259974
+20191031,logistic_balanced,Sunflower,Potatoes,23,0.01871440195280716
+20191031,logistic_balanced,Grapevine,Spring barley,23,0.04500978473581213
+20191031,logistic_balanced,Leguminous fodder,Orchard,23,0.022908366533864542
+20191031,logistic_balanced,Orchard,Meadow,23,0.71875
+20190331,forest,Leguminous fodder,Grapevine,22,0.021912350597609563
+20190430,logistic_balanced,Meadow,Sunflower,22,0.0020014556040756915
+20190430,forest_balanced,Meadow,Mixed cereal,22,0.0020014556040756915
+20190531,logistic,Winter barley,Maize,22,0.008175399479747306
+20190531,logistic_balanced,Maize,Sorghum,22,0.004399120175964807
+20190531,forest,Soft winter wheat,Leguminous fodder,22,0.004927211646136618
+20190630,logistic_balanced,Meadow,Beet,22,0.0020014556040756915
+20190630,forest_balanced,Maize,Potatoes,22,0.004399120175964807
+20190731,logistic,Maize,Soybeans,22,0.004399120175964807
+20190731,forest,Grapevine,Meadow,22,0.043052837573385516
+20190731,forest_balanced,Soft winter wheat,Spring barley,22,0.004927211646136618
+20190731,forest_balanced,Grapevine,Winter durum wheat,22,0.043052837573385516
+20191031,logistic,Meadow,Sunflower,22,0.0020014556040756915
+20191031,logistic,Sunflower,Winter barley,22,0.01790073230268511
+20191031,logistic_balanced,Meadow,Potatoes,22,0.0020014556040756915
+20190331,forest,Soft winter wheat,Leguminous fodder,21,0.0047032474804031355
+20190430,forest,Soft winter wheat,Winter triticale,21,0.0047032474804031355
+20190531,logistic_balanced,Winter rapeseed,Mixed cereal,21,0.0310192023633678
+20190531,forest,Winter rapeseed,Potatoes,21,0.0310192023633678
+20190630,forest,Winter barley,Potatoes,21,0.007803790412486065
+20190731,logistic,Winter rapeseed,Meadow,21,0.0310192023633678
+20190731,logistic_balanced,Leguminous fodder,Winter durum wheat,21,0.02091633466135458
+20190731,forest_balanced,Meadow,Orchard,21,0.001910480349344978
+20190731,forest_balanced,Sunflower,Potatoes,21,0.01708706265256306
+20191031,logistic_balanced,Sunflower,Leguminous fodder,21,0.01708706265256306
+20190331,logistic,Soft winter wheat,Mixed cereal,20,0.004479283314669653
+20190331,forest_balanced,Maize,Sorghum,20,0.003999200159968006
+20190430,forest,Soft winter wheat,Spring barley,20,0.004479283314669653
+20190430,forest_balanced,Meadow,Sunflower,20,0.001819505094614265
+20190531,logistic,Sunflower,Meadow,20,0.01627339300244101
+20190531,logistic,Orchard,Meadow,20,0.625
+20190531,logistic_balanced,Soft winter wheat,Sunflower,20,0.004479283314669653
+20190531,forest,Leguminous fodder,Maize,20,0.0199203187250996
+20190531,forest_balanced,Winter barley,Winter triticale,20,0.007432181345224823
+20190531,forest_balanced,Leguminous fodder,Maize,20,0.0199203187250996
+20190630,logistic,Winter barley,Grapevine,20,0.007432181345224823
+20190630,logistic,Grapevine,Winter durum wheat,20,0.03913894324853229
+20190630,logistic_balanced,Meadow,Orchard,20,0.001819505094614265
+20190630,logistic_balanced,Soft winter wheat,Sunflower,20,0.004479283314669653
+20190630,forest,Winter rapeseed,Meadow,20,0.029542097488921712
+20190630,forest_balanced,Meadow,Potatoes,20,0.001819505094614265
+20190731,logistic,Grapevine,Sunflower,20,0.03913894324853229
+20190731,logistic_balanced,Meadow,Sunflower,20,0.001819505094614265
+20190731,logistic_balanced,Grapevine,Winter durum wheat,20,0.03913894324853229
+20190731,logistic_balanced,Orchard,Meadow,20,0.625
+20190731,forest,Maize,Soybeans,20,0.003999200159968006
+20190731,forest_balanced,Soft winter wheat,Grapevine,20,0.004479283314669653
+20191031,logistic,Winter rapeseed,Winter barley,20,0.029542097488921712
+20191031,logistic,Grapevine,Sunflower,20,0.03913894324853229
+20191031,logistic_balanced,Winter barley,Grapevine,20,0.007432181345224823
+20191031,forest,Maize,Potatoes,20,0.003999200159968006
+20191031,forest,Grapevine,Meadow,20,0.03913894324853229
+20190331,logistic,Soft winter wheat,Grapevine,19,0.00425531914893617
+20190331,logistic_balanced,Maize,Spring barley,19,0.003799240151969606
+20190430,forest,Winter barley,Spring barley,19,0.007060572277963582
+20190531,forest_balanced,Meadow,Sorghum,19,0.0017285298398835517
+20190531,forest_balanced,Soft winter wheat,Grapevine,19,0.00425531914893617
+20190531,forest_balanced,Leguminous fodder,Winter durum wheat,19,0.018924302788844622
+20190531,forest_balanced,Orchard,Meadow,19,0.59375
+20190630,logistic,Meadow,Soybeans,19,0.0017285298398835517
+20190630,forest,Maize,Grapevine,19,0.003799240151969606
+20190630,forest_balanced,Soft winter wheat,Soybeans,19,0.00425531914893617
+20190731,logistic,Sunflower,"Fruits, vegetables & flowers",19,0.015459723352318959
+20190731,logistic_balanced,Winter barley,Winter rapeseed,19,0.007060572277963582
+20190731,forest,Maize,Potatoes,19,0.003799240151969606
+20190731,forest,Winter barley,Winter triticale,19,0.007060572277963582
+20190731,forest,Grapevine,Sunflower,19,0.03718199608610567
+20190731,forest_balanced,Soft winter wheat,Soybeans,19,0.00425531914893617
+20191031,logistic,Maize,Potatoes,19,0.003799240151969606
+20191031,logistic,Grapevine,Spring barley,19,0.03718199608610567
+20191031,logistic,Grapevine,Orchard,19,0.03718199608610567
+20191031,forest,Grapevine,Winter durum wheat,19,0.03718199608610567
+20190430,forest_balanced,Meadow,Soybeans,18,0.0016375545851528383
+20190430,forest_balanced,Soft winter wheat,Leguminous fodder,18,0.004031354983202688
+20190531,logistic,Leguminous fodder,Maize,18,0.017928286852589643
+20190531,forest,Soft winter wheat,Grapevine,18,0.004031354983202688
+20190531,forest,Sunflower,Leguminous fodder,18,0.014646053702196907
+20190531,forest,Sunflower,Soybeans,18,0.014646053702196907
+20190630,forest,Soft winter wheat,Grapevine,18,0.004031354983202688
+20190630,forest,Soft winter wheat,"Fruits, vegetables & flowers",18,0.004031354983202688
+20190630,forest_balanced,Soft winter wheat,Grapevine,18,0.004031354983202688
+20190630,forest_balanced,Maize,Soft winter wheat,18,0.003599280143971206
+20190731,forest,Soft winter wheat,Grapevine,18,0.004031354983202688
+20190331,logistic,Sunflower,"Fruits, vegetables & flowers",17,0.013832384052074858
+20190331,forest_balanced,Meadow,Sorghum,17,0.0015465793304221252
+20190331,forest_balanced,Sunflower,Winter barley,17,0.013832384052074858
+20190430,logistic_balanced,Winter rapeseed,Maize,17,0.025110782865583457
+20190430,logistic_balanced,Grapevine,Winter rapeseed,17,0.033268101761252444
+20190430,forest,Leguminous fodder,Winter durum wheat,17,0.01693227091633466
+20190531,logistic_balanced,Leguminous fodder,Winter barley,17,0.01693227091633466
+20190531,forest_balanced,Winter barley,Sunflower,17,0.0063173541434411
+20190630,logistic,Soft winter wheat,Sorghum,17,0.003807390817469205
+20190630,logistic,Grapevine,Spring barley,17,0.033268101761252444
+20190630,forest_balanced,Soft winter wheat,Maize,17,0.003807390817469205
+20190731,logistic_balanced,Soft winter wheat,Sunflower,17,0.003807390817469205
+20190731,forest,Soft winter wheat,"Fruits, vegetables & flowers",17,0.003807390817469205
+20190731,forest_balanced,Meadow,Soft winter wheat,17,0.0015465793304221252
+20190731,forest_balanced,Soft winter wheat,"Fruits, vegetables & flowers",17,0.003807390817469205
+20190731,forest_balanced,Grapevine,"Fruits, vegetables & flowers",17,0.033268101761252444
+20191031,logistic,Leguminous fodder,Winter rapeseed,17,0.01693227091633466
+20191031,forest_balanced,Leguminous fodder,Orchard,17,0.01693227091633466
+20190331,forest_balanced,Leguminous fodder,Mixed cereal,16,0.01593625498007968
+20190430,logistic,Winter barley,Orchard,16,0.005945745076179859
+20190430,forest_balanced,Maize,Winter triticale,16,0.003199360127974405
+20190430,forest_balanced,Winter barley,Winter triticale,16,0.005945745076179859
+20190531,logistic,Soft winter wheat,Leguminous fodder,16,0.0035834266517357225
+20190531,forest,Meadow,Potatoes,16,0.001455604075691412
+20190630,logistic_balanced,Grapevine,Winter durum wheat,16,0.03131115459882583
+20190630,forest_balanced,Soft winter wheat,Spring barley,16,0.0035834266517357225
+20190731,forest,Winter rapeseed,Meadow,16,0.023633677991137372
+20190731,forest_balanced,Maize,Winter barley,16,0.003199360127974405
+20191031,logistic,Winter barley,Mixed cereal,16,0.005945745076179859
+20191031,logistic_balanced,Maize,Spring barley,16,0.003199360127974405
+20191031,forest,Maize,Sunflower,16,0.003199360127974405
+20191031,forest,Leguminous fodder,Grapevine,16,0.01593625498007968
+20190430,logistic,Maize,Sunflower,15,0.002999400119976005
+20190430,forest,Winter rapeseed,Meadow,15,0.022156573116691284
+20190430,forest,Sunflower,Potatoes,15,0.012205044751830757
+20190430,forest_balanced,Grapevine,Maize,15,0.029354207436399216
+20190630,forest_balanced,Meadow,Soft winter wheat,15,0.0013646288209606986
+20190630,forest_balanced,Winter barley,Maize,15,0.005574136008918618
+20190731,logistic,Sunflower,Potatoes,15,0.012205044751830757
+20190731,logistic_balanced,Leguminous fodder,Winter triticale,15,0.014940239043824702
+20190731,forest_balanced,Meadow,Mixed cereal,15,0.0013646288209606986
+20191031,logistic,Meadow,Grapevine,15,0.0013646288209606986
+20191031,logistic,Maize,Sorghum,15,0.002999400119976005
+20191031,logistic_balanced,Meadow,Soybeans,15,0.0013646288209606986
+20191031,forest,Meadow,"Fruits, vegetables & flowers",15,0.0013646288209606986
+20191031,forest_balanced,Meadow,Soft winter wheat,15,0.0013646288209606986
+20190331,logistic_balanced,Winter barley,Maize,14,0.005202526941657376
+20190331,forest,Winter rapeseed,Meadow,14,0.0206794682422452
+20190331,forest_balanced,Grapevine,"Fruits, vegetables & flowers",14,0.0273972602739726
+20190430,logistic_balanced,Maize,Potatoes,14,0.0027994401119776045
+20190430,forest_balanced,Meadow,Sorghum,14,0.0012736535662299854
+20190430,forest_balanced,Maize,Winter barley,14,0.0027994401119776045
+20190430,forest_balanced,Sunflower,Winter barley,14,0.011391375101708706
+20190430,forest_balanced,Sunflower,Leguminous fodder,14,0.011391375101708706
+20190531,logistic,Leguminous fodder,Orchard,14,0.013944223107569721
+20190531,forest_balanced,Maize,Winter triticale,14,0.0027994401119776045
+20190630,logistic,Meadow,Grapevine,14,0.0012736535662299854
+20190630,forest_balanced,Winter rapeseed,Leguminous fodder,14,0.0206794682422452
+20190731,logistic,Meadow,Soft winter wheat,14,0.0012736535662299854
+20190731,logistic,Soft winter wheat,Maize,14,0.003135498320268757
+20190731,forest,Grapevine,Winter durum wheat,14,0.0273972602739726
+20190731,forest_balanced,Soft winter wheat,Potatoes,14,0.003135498320268757
+20190731,forest_balanced,Leguminous fodder,Grapevine,14,0.013944223107569721
+20191031,logistic_balanced,Grapevine,Winter durum wheat,14,0.0273972602739726
+20191031,forest,Sunflower,Soybeans,14,0.011391375101708706
+20191031,forest_balanced,Winter rapeseed,Leguminous fodder,14,0.0206794682422452
+20190331,logistic,Maize,Sorghum,13,0.002599480103979204
+20190331,logistic,Winter barley,Mixed cereal,13,0.004830917874396135
+20190331,logistic,Leguminous fodder,Winter durum wheat,13,0.012948207171314742
+20190331,logistic_balanced,Meadow,Spring barley,13,0.0011826783114992723
+20190331,logistic_balanced,Soft winter wheat,Maize,13,0.0029115341545352742
+20190331,forest_balanced,Soft winter wheat,Sunflower,13,0.0029115341545352742
+20190430,logistic,Winter rapeseed,Meadow,13,0.019202363367799114
+20190430,logistic_balanced,Grapevine,Winter durum wheat,13,0.025440313111545987
+20190531,logistic,Sunflower,Leguminous fodder,13,0.010577705451586655
+20190531,logistic_balanced,Winter barley,Grapevine,13,0.004830917874396135
+20190531,logistic_balanced,Leguminous fodder,Mixed cereal,13,0.012948207171314742
+20190531,logistic_balanced,Orchard,Sorghum,13,0.40625
+20190531,forest_balanced,Meadow,Soybeans,13,0.0011826783114992723
+20190531,forest_balanced,Grapevine,Sunflower,13,0.025440313111545987
+20190630,logistic_balanced,Winter barley,Meadow,13,0.004830917874396135
+20190630,logistic_balanced,Orchard,Meadow,13,0.40625
+20190630,forest_balanced,Meadow,Mixed cereal,13,0.0011826783114992723
+20190731,logistic_balanced,Sunflower,Mixed cereal,13,0.010577705451586655
+20190731,forest_balanced,Maize,Sunflower,13,0.002599480103979204
+20191031,logistic,Winter durum wheat,Spring barley,13,0.10833333333333334
+20191031,forest,Winter barley,Mixed cereal,13,0.004830917874396135
+20190331,logistic,Leguminous fodder,Winter triticale,12,0.01195219123505976
+20190331,logistic_balanced,Soft winter wheat,Spring barley,12,0.0026875699888017916
+20190331,logistic_balanced,Leguminous fodder,Winter durum wheat,12,0.01195219123505976
+20190430,forest,Meadow,Leguminous fodder,12,0.001091703056768559
+20190430,forest,Grapevine,Maize,12,0.023483365949119372
+20190430,forest_balanced,Sunflower,Meadow,12,0.009764035801464606
+20190430,forest_balanced,Sunflower,Potatoes,12,0.009764035801464606
+20190531,logistic,Meadow,Orchard,12,0.001091703056768559
+20190531,logistic,Orchard,Maize,12,0.375
+20190531,logistic_balanced,Maize,Winter triticale,12,0.0023995200959808036
+20190531,forest_balanced,Orchard,Leguminous fodder,12,0.375
+20190630,logistic,Winter rapeseed,Leguminous fodder,12,0.01772525849335303
+20190630,forest_balanced,Winter rapeseed,Mixed cereal,12,0.01772525849335303
+20190731,forest_balanced,Meadow,Potatoes,12,0.001091703056768559
+20190731,forest_balanced,Winter barley,Leguminous fodder,12,0.004459308807134894
+20191031,logistic,Soft winter wheat,Grapevine,12,0.0026875699888017916
+20191031,logistic_balanced,Winter barley,Potatoes,12,0.004459308807134894
+20191031,forest,Winter rapeseed,Meadow,12,0.01772525849335303
+20191031,forest_balanced,Winter barley,Winter triticale,12,0.004459308807134894
+20191031,forest_balanced,Leguminous fodder,Grapevine,12,0.01195219123505976
+20190331,logistic,Maize,Winter durum wheat,11,0.0021995600879824036
+20190331,logistic,Winter rapeseed,Soft winter wheat,11,0.01624815361890694
+20190430,logistic,Grapevine,Meadow,11,0.021526418786692758
+20190430,logistic_balanced,Winter rapeseed,Leguminous fodder,11,0.01624815361890694
+20190430,forest,Soft winter wheat,Grapevine,11,0.002463605823068309
+20190430,forest_balanced,Soft winter wheat,Grapevine,11,0.002463605823068309
+20190430,forest_balanced,Winter rapeseed,Meadow,11,0.01624815361890694
+20190531,forest_balanced,Meadow,Mixed cereal,11,0.0010007278020378457
+20190531,forest_balanced,Winter rapeseed,Meadow,11,0.01624815361890694
+20190630,logistic,Meadow,Sorghum,11,0.0010007278020378457
+20190630,logistic,Sunflower,"Fruits, vegetables & flowers",11,0.008950366151342554
+20190630,logistic,Winter durum wheat,Spring barley,11,0.09166666666666666
+20190630,logistic,Leguminous fodder,Maize,11,0.010956175298804782
+20190630,logistic_balanced,Orchard,Winter triticale,11,0.34375
+20190630,forest,Soft winter wheat,Spring barley,11,0.002463605823068309
+20190630,forest,Soft winter wheat,Leguminous fodder,11,0.002463605823068309
+20190630,forest_balanced,Soft winter wheat,Sunflower,11,0.002463605823068309
+20190630,forest_balanced,Grapevine,Sunflower,11,0.021526418786692758
+20190731,logistic_balanced,Soft winter wheat,Spring barley,11,0.002463605823068309
+20190731,logistic_balanced,Grapevine,Spring barley,11,0.021526418786692758
+20190731,forest_balanced,Grapevine,Spring barley,11,0.021526418786692758
+20191031,logistic,Soft winter wheat,Soybeans,11,0.002463605823068309
+20191031,logistic,Soft winter wheat,Mixed cereal,11,0.002463605823068309
+20191031,logistic,Winter rapeseed,Meadow,11,0.01624815361890694
+20191031,forest,Winter rapeseed,Soft winter wheat,11,0.01624815361890694
+20191031,forest,Sunflower,Leguminous fodder,11,0.008950366151342554
+20191031,forest_balanced,Maize,Soft winter wheat,11,0.0021995600879824036
+20191031,forest_balanced,Winter rapeseed,"Fruits, vegetables & flowers",11,0.01624815361890694
+20191031,forest_balanced,Leguminous fodder,Mixed cereal,11,0.010956175298804782
+20190331,logistic_balanced,Leguminous fodder,Spring barley,10,0.0099601593625498
+20190331,forest,Maize,Winter barley,10,0.001999600079984003
+20190331,forest,Maize,Mixed cereal,10,0.001999600079984003
+20190331,forest_balanced,Meadow,Winter triticale,10,0.0009097525473071324
+20190331,forest_balanced,Winter rapeseed,Meadow,10,0.014771048744460856
+20190331,forest_balanced,Grapevine,Spring barley,10,0.019569471624266144
+20190430,forest,Winter barley,Sunflower,10,0.0037160906726124115
+20190430,forest_balanced,Winter barley,Sunflower,10,0.0037160906726124115
+20190531,logistic,Meadow,Winter durum wheat,10,0.0009097525473071324
+20190531,logistic,Grapevine,Spring barley,10,0.019569471624266144
+20190531,logistic,Winter durum wheat,Meadow,10,0.08333333333333333
+20190531,forest,Meadow,Sorghum,10,0.0009097525473071324
+20190531,forest,Grapevine,Sunflower,10,0.019569471624266144
+20190531,forest_balanced,Leguminous fodder,Grapevine,10,0.0099601593625498
+20190630,logistic,Meadow,Orchard,10,0.0009097525473071324
+20190630,logistic_balanced,Maize,Winter durum wheat,10,0.001999600079984003
+20190630,logistic_balanced,Grapevine,Spring barley,10,0.019569471624266144
+20190630,logistic_balanced,Winter durum wheat,Leguminous fodder,10,0.08333333333333333
+20190630,forest,Maize,Mixed cereal,10,0.001999600079984003
+20190630,forest,Sunflower,Soybeans,10,0.008136696501220505
+20190731,logistic,Soft winter wheat,Winter barley,10,0.0022396416573348264
+20190731,logistic,Maize,"Fruits, vegetables & flowers",10,0.001999600079984003
+20190731,logistic,Winter barley,Grapevine,10,0.0037160906726124115
+20190731,logistic_balanced,Winter durum wheat,Spring barley,10,0.08333333333333333
+20190731,forest_balanced,Maize,Spring barley,10,0.001999600079984003
+20190731,forest_balanced,Maize,Grapevine,10,0.001999600079984003
+20190731,forest_balanced,Winter rapeseed,Leguminous fodder,10,0.014771048744460856
+20190731,forest_balanced,Leguminous fodder,"Fruits, vegetables & flowers",10,0.0099601593625498
+20191031,logistic,Meadow,"Fruits, vegetables & flowers",10,0.0009097525473071324
+20191031,logistic,Winter rapeseed,Maize,10,0.014771048744460856
+20191031,logistic,Winter durum wheat,Meadow,10,0.08333333333333333
+20191031,forest,Maize,Mixed cereal,10,0.001999600079984003
+20190331,logistic,Leguminous fodder,Winter barley,9,0.008964143426294821
+20190331,forest,Winter durum wheat,Grapevine,9,0.075
+20190331,forest_balanced,Winter rapeseed,Sunflower,9,0.013293943870014771
+20190430,forest,Maize,Winter durum wheat,9,0.001799640071985603
+20190531,logistic,Meadow,Winter triticale,9,0.0008187772925764192
+20190531,logistic,Winter rapeseed,Maize,9,0.013293943870014771
+20190531,logistic_balanced,Orchard,Mixed cereal,9,0.28125
+20190531,forest,Meadow,Spring barley,9,0.0008187772925764192
+20190531,forest_balanced,Maize,Winter barley,9,0.001799640071985603
+20190531,forest_balanced,Maize,Sorghum,9,0.001799640071985603
+20190531,forest_balanced,Winter barley,Leguminous fodder,9,0.0033444816053511705
+20190630,logistic,Meadow,Soft winter wheat,9,0.0008187772925764192
+20190630,logistic_balanced,Maize,Beet,9,0.001799640071985603
+20190630,forest,Winter rapeseed,Leguminous fodder,9,0.013293943870014771
+20190630,forest_balanced,Meadow,Sunflower,9,0.0008187772925764192
+20190731,logistic,Soft winter wheat,Sunflower,9,0.002015677491601344
+20190731,logistic,Maize,Sunflower,9,0.001799640071985603
+20190731,logistic_balanced,Maize,Spring barley,9,0.001799640071985603
+20190731,logistic_balanced,Maize,Grapevine,9,0.001799640071985603
+20190731,logistic_balanced,Maize,Mixed cereal,9,0.001799640071985603
+20190731,logistic_balanced,Leguminous fodder,Winter barley,9,0.008964143426294821
+20190731,forest,Soft winter wheat,Soybeans,9,0.002015677491601344
+20190731,forest,Winter barley,Soybeans,9,0.0033444816053511705
+20190731,forest,Sunflower,Leguminous fodder,9,0.007323026851098454
+20190731,forest_balanced,Meadow,Sunflower,9,0.0008187772925764192
+20191031,logistic,Maize,Soft winter wheat,9,0.001799640071985603
+20191031,logistic,Sunflower,Leguminous fodder,9,0.007323026851098454
+20191031,logistic,Grapevine,Winter rapeseed,9,0.01761252446183953
+20191031,forest_balanced,Meadow,Winter barley,9,0.0008187772925764192
+20191031,forest_balanced,Meadow,Potatoes,9,0.0008187772925764192
+20191031,forest_balanced,Maize,Potatoes,9,0.001799640071985603
+20191031,forest_balanced,Winter rapeseed,Sunflower,9,0.013293943870014771
+20191031,forest_balanced,Leguminous fodder,Soft winter wheat,9,0.008964143426294821
+20190331,logistic_balanced,Winter rapeseed,Mixed cereal,8,0.011816838995568686
+20190331,logistic_balanced,Sunflower,Winter barley,8,0.006509357200976403
+20190331,logistic_balanced,Leguminous fodder,Orchard,8,0.00796812749003984
+20190331,logistic_balanced,Leguminous fodder,Sorghum,8,0.00796812749003984
+20190331,forest,Maize,Winter durum wheat,8,0.0015996800639872025
+20190331,forest_balanced,Winter barley,Leguminous fodder,8,0.0029728725380899295
+20190430,logistic,Winter barley,Grapevine,8,0.0029728725380899295
+20190430,logistic_balanced,Winter barley,Sunflower,8,0.0029728725380899295
+20190430,logistic_balanced,Winter rapeseed,Soft winter wheat,8,0.011816838995568686
+20190430,logistic_balanced,Leguminous fodder,Mixed cereal,8,0.00796812749003984
+20190430,forest,Leguminous fodder,Orchard,8,0.00796812749003984
+20190430,forest_balanced,Winter barley,Leguminous fodder,8,0.0029728725380899295
+20190531,logistic,Winter barley,Potatoes,8,0.0029728725380899295
+20190531,logistic,Sunflower,Potatoes,8,0.006509357200976403
+20190531,logistic_balanced,Soft winter wheat,Maize,8,0.0017917133258678612
+20190531,logistic_balanced,Maize,Spring barley,8,0.0015996800639872025
+20190531,logistic_balanced,Winter barley,Potatoes,8,0.0029728725380899295
+20190531,logistic_balanced,Grapevine,Spring barley,8,0.015655577299412915
+20190531,logistic_balanced,Leguminous fodder,Sorghum,8,0.00796812749003984
+20190531,forest,Leguminous fodder,Grapevine,8,0.00796812749003984
+20190531,forest_balanced,Meadow,Soft winter wheat,8,0.000727802037845706
+20190531,forest_balanced,Winter rapeseed,Maize,8,0.011816838995568686
+20190531,forest_balanced,Grapevine,Meadow,8,0.015655577299412915
+20190630,logistic,Soft winter wheat,Leguminous fodder,8,0.0017917133258678612
+20190630,logistic_balanced,Winter durum wheat,Winter barley,8,0.06666666666666667
+20190630,forest,Meadow,Winter rapeseed,8,0.000727802037845706
+20190630,forest,Sunflower,Potatoes,8,0.006509357200976403
+20190630,forest,Leguminous fodder,Maize,8,0.00796812749003984
+20190630,forest,Leguminous fodder,Winter durum wheat,8,0.00796812749003984
+20190630,forest_balanced,Winter rapeseed,Meadow,8,0.011816838995568686
+20190731,logistic_balanced,Meadow,Soft winter wheat,8,0.000727802037845706
+20190731,logistic_balanced,Orchard,Winter triticale,8,0.25
+20190731,forest,Meadow,Soft winter wheat,8,0.000727802037845706
+20190731,forest,Meadow,Winter rapeseed,8,0.000727802037845706
+20190731,forest,Soft winter wheat,Potatoes,8,0.0017917133258678612
+20190731,forest,Sunflower,Soybeans,8,0.006509357200976403
+20190731,forest_balanced,Maize,Sorghum,8,0.0015996800639872025
+20191031,forest,Meadow,Winter rapeseed,8,0.000727802037845706
+20191031,forest_balanced,Soft winter wheat,Spring barley,8,0.0017917133258678612
+20190331,logistic,Meadow,Soybeans,7,0.0006368267831149927
+20190331,logistic,Soft winter wheat,Spring barley,7,0.0015677491601343784
+20190331,logistic,Winter rapeseed,Winter barley,7,0.0103397341211226
+20190331,logistic,Grapevine,Winter durum wheat,7,0.0136986301369863
+20190331,logistic,Leguminous fodder,Grapevine,7,0.0069721115537848604
+20190331,forest,Leguminous fodder,Maize,7,0.0069721115537848604
+20190331,forest_balanced,Meadow,Soybeans,7,0.0006368267831149927
+20190331,forest_balanced,Winter durum wheat,Grapevine,7,0.058333333333333334
+20190430,logistic,Leguminous fodder,Maize,7,0.0069721115537848604
+20190430,forest_balanced,Meadow,Winter triticale,7,0.0006368267831149927
+20190430,forest_balanced,Maize,Mixed cereal,7,0.0013997200559888023
+20190430,forest_balanced,Winter barley,Soybeans,7,0.002601263470828688
+20190430,forest_balanced,Leguminous fodder,Grapevine,7,0.0069721115537848604
+20190531,logistic,Winter durum wheat,Spring barley,7,0.058333333333333334
+20190531,logistic_balanced,Soft winter wheat,Grapevine,7,0.0015677491601343784
+20190531,logistic_balanced,Winter barley,Leguminous fodder,7,0.002601263470828688
+20190531,logistic_balanced,Winter rapeseed,Winter barley,7,0.0103397341211226
+20190531,logistic_balanced,Winter rapeseed,Leguminous fodder,7,0.0103397341211226
+20190531,logistic_balanced,Sunflower,Sorghum,7,0.005695687550854353
+20190531,logistic_balanced,Orchard,Winter barley,7,0.21875
+20190531,forest,Winter barley,Maize,7,0.002601263470828688
+20190630,logistic,Winter barley,Sorghum,7,0.002601263470828688
+20190630,logistic,Winter durum wheat,Meadow,7,0.058333333333333334
+20190630,logistic_balanced,Sunflower,Grapevine,7,0.005695687550854353
+20190630,forest,Meadow,Spring barley,7,0.0006368267831149927
+20190630,forest,Maize,Winter triticale,7,0.0013997200559888023
+20190630,forest_balanced,Grapevine,"Fruits, vegetables & flowers",7,0.0136986301369863
+20190731,logistic,Soft winter wheat,Sorghum,7,0.0015677491601343784
+20190731,logistic,Grapevine,Spring barley,7,0.0136986301369863
+20190731,logistic,Leguminous fodder,Maize,7,0.0069721115537848604
+20190731,logistic_balanced,Soft winter wheat,Leguminous fodder,7,0.0015677491601343784
+20190731,logistic_balanced,Winter barley,Orchard,7,0.002601263470828688
+20190731,forest,Maize,Grapevine,7,0.0013997200559888023
+20190731,forest_balanced,Winter rapeseed,Meadow,7,0.0103397341211226
+20190731,forest_balanced,Sunflower,Mixed cereal,7,0.005695687550854353
+20191031,logistic,Leguminous fodder,Maize,7,0.0069721115537848604
+20191031,logistic_balanced,Meadow,"Fruits, vegetables & flowers",7,0.0006368267831149927
+20191031,logistic_balanced,Maize,Orchard,7,0.0013997200559888023
+20191031,logistic_balanced,Winter rapeseed,Leguminous fodder,7,0.0103397341211226
+20191031,logistic_balanced,Sunflower,Mixed cereal,7,0.005695687550854353
+20191031,forest,Winter barley,Winter triticale,7,0.002601263470828688
+20191031,forest,Winter rapeseed,"Fruits, vegetables & flowers",7,0.0103397341211226
+20191031,forest,Winter rapeseed,Leguminous fodder,7,0.0103397341211226
+20191031,forest_balanced,Maize,Winter barley,7,0.0013997200559888023
+20190331,logistic,Meadow,Winter rapeseed,6,0.0005458515283842794
+20190331,logistic,Winter barley,Orchard,6,0.002229654403567447
+20190331,logistic,Orchard,Maize,6,0.1875
+20190331,forest,Meadow,Potatoes,6,0.0005458515283842794
+20190430,logistic,Maize,Mixed cereal,6,0.0011997600479904018
+20190430,logistic_balanced,Maize,Winter durum wheat,6,0.0011997600479904018
+20190430,logistic_balanced,Winter barley,Grapevine,6,0.002229654403567447
+20190430,logistic_balanced,Leguminous fodder,Winter barley,6,0.00597609561752988
+20190430,forest,Meadow,Soft winter wheat,6,0.0005458515283842794
+20190430,forest_balanced,Soft winter wheat,Sunflower,6,0.0013437849944008958
+20190430,forest_balanced,Maize,Winter durum wheat,6,0.0011997600479904018
+20190531,logistic,Meadow,Soft winter wheat,6,0.0005458515283842794
+20190531,logistic_balanced,Maize,Winter durum wheat,6,0.0011997600479904018
+20190531,logistic_balanced,Leguminous fodder,Maize,6,0.00597609561752988
+20190531,forest,Leguminous fodder,Winter durum wheat,6,0.00597609561752988
+20190630,logistic,Winter durum wheat,Leguminous fodder,6,0.05
+20190630,logistic_balanced,Winter barley,Sunflower,6,0.002229654403567447
+20190630,logistic_balanced,Orchard,Soybeans,6,0.1875
+20190630,forest,Meadow,Soft winter wheat,6,0.0005458515283842794
+20190630,forest,Soft winter wheat,Sunflower,6,0.0013437849944008958
+20190630,forest,Leguminous fodder,Orchard,6,0.00597609561752988
+20190630,forest_balanced,Maize,Winter barley,6,0.0011997600479904018
+20190731,logistic,Winter barley,Orchard,6,0.002229654403567447
+20190731,logistic_balanced,Leguminous fodder,Orchard,6,0.00597609561752988
+20190731,forest,Meadow,Sorghum,6,0.0005458515283842794
+20190731,forest,Soft winter wheat,Spring barley,6,0.0013437849944008958
+20190731,forest,Maize,Sunflower,6,0.0011997600479904018
+20190731,forest,Leguminous fodder,Soft winter wheat,6,0.00597609561752988
+20190731,forest_balanced,Leguminous fodder,Soft winter wheat,6,0.00597609561752988
+20191031,logistic,Meadow,Potatoes,6,0.0005458515283842794
+20191031,logistic,Maize,Spring barley,6,0.0011997600479904018
+20191031,logistic_balanced,Meadow,Soft winter wheat,6,0.0005458515283842794
+20191031,logistic_balanced,Soft winter wheat,Potatoes,6,0.0013437849944008958
+20191031,logistic_balanced,Sunflower,Meadow,6,0.004882017900732303
+20191031,forest,Soft winter wheat,Winter triticale,6,0.0013437849944008958
+20191031,forest_balanced,Winter barley,Spring barley,6,0.002229654403567447
+20191031,forest_balanced,Winter rapeseed,Soft winter wheat,6,0.008862629246676515
+20191031,forest_balanced,Sunflower,Meadow,6,0.004882017900732303
+20191031,forest_balanced,Grapevine,Sunflower,6,0.011741682974559686
+20190331,logistic,Meadow,Winter barley,5,0.0004548762736535662
+20190331,logistic,Maize,Winter barley,5,0.0009998000399920016
+20190331,logistic,Maize,Potatoes,5,0.0009998000399920016
+20190331,logistic_balanced,Winter barley,Meadow,5,0.0018580453363062058
+20190331,logistic_balanced,Sunflower,Potatoes,5,0.0040683482506102524
+20190331,logistic_balanced,Orchard,Mixed cereal,5,0.15625
+20190331,forest,Meadow,Leguminous fodder,5,0.0004548762736535662
+20190331,forest,Maize,Winter triticale,5,0.0009998000399920016
+20190331,forest,Winter barley,Leguminous fodder,5,0.0018580453363062058
+20190331,forest,Grapevine,"Fruits, vegetables & flowers",5,0.009784735812133072
+20190331,forest_balanced,Winter rapeseed,Leguminous fodder,5,0.007385524372230428
+20190430,logistic,Meadow,Soft winter wheat,5,0.0004548762736535662
+20190430,logistic,Meadow,Sunflower,5,0.0004548762736535662
+20190430,logistic,Sunflower,"Fruits, vegetables & flowers",5,0.0040683482506102524
+20190430,logistic,Grapevine,Orchard,5,0.009784735812133072
+20190430,logistic_balanced,Meadow,Winter durum wheat,5,0.0004548762736535662
+20190430,logistic_balanced,Leguminous fodder,Maize,5,0.0049800796812749
+20190430,logistic_balanced,Leguminous fodder,Grapevine,5,0.0049800796812749
+20190430,logistic_balanced,Orchard,Mixed cereal,5,0.15625
+20190430,forest,Winter barley,Maize,5,0.0018580453363062058
+20190430,forest,Winter barley,Leguminous fodder,5,0.0018580453363062058
+20190430,forest_balanced,Maize,Soft winter wheat,5,0.0009998000399920016
+20190531,logistic,Soft winter wheat,Sunflower,5,0.0011198208286674132
+20190531,logistic,Winter barley,Orchard,5,0.0018580453363062058
+20190531,logistic_balanced,Leguminous fodder,Sunflower,5,0.0049800796812749
+20190531,forest,Meadow,Soft winter wheat,5,0.0004548762736535662
+20190531,forest,Soft winter wheat,Sunflower,5,0.0011198208286674132
+20190531,forest,Maize,Sunflower,5,0.0009998000399920016
+20190531,forest,Maize,Winter triticale,5,0.0009998000399920016
+20190531,forest,Winter barley,Sunflower,5,0.0018580453363062058
+20190531,forest,Winter barley,Winter triticale,5,0.0018580453363062058
+20190531,forest,Grapevine,Winter durum wheat,5,0.009784735812133072
+20190531,forest_balanced,Sunflower,Potatoes,5,0.0040683482506102524
+20190531,forest_balanced,Grapevine,"Fruits, vegetables & flowers",5,0.009784735812133072
+20190630,logistic,Soft winter wheat,Sunflower,5,0.0011198208286674132
+20190630,logistic,Maize,Spring barley,5,0.0009998000399920016
+20190630,logistic,Maize,Mixed cereal,5,0.0009998000399920016
+20190630,logistic,Winter barley,Orchard,5,0.0018580453363062058
+20190630,logistic,Sunflower,Leguminous fodder,5,0.0040683482506102524
+20190630,logistic_balanced,Maize,Spring barley,5,0.0009998000399920016
+20190630,logistic_balanced,Maize,Sorghum,5,0.0009998000399920016
+20190630,logistic_balanced,Winter barley,Sorghum,5,0.0018580453363062058
+20190630,logistic_balanced,Winter rapeseed,Leguminous fodder,5,0.007385524372230428
+20190630,forest,Meadow,Sunflower,5,0.0004548762736535662
+20190630,forest,Maize,Potatoes,5,0.0009998000399920016
+20190630,forest_balanced,Maize,Winter durum wheat,5,0.0009998000399920016
+20190630,forest_balanced,Grapevine,Sorghum,5,0.009784735812133072
+20190630,forest_balanced,Leguminous fodder,Soft winter wheat,5,0.0049800796812749
+20190731,logistic,Maize,Grapevine,5,0.0009998000399920016
+20190731,logistic,Winter barley,Winter rapeseed,5,0.0018580453363062058
+20190731,logistic,Grapevine,Winter rapeseed,5,0.009784735812133072
+20190731,logistic,Winter durum wheat,Meadow,5,0.041666666666666664
+20190731,logistic_balanced,Winter rapeseed,Meadow,5,0.007385524372230428
+20190731,forest_balanced,Maize,Soft winter wheat,5,0.0009998000399920016
+20190731,forest_balanced,Winter barley,Soybeans,5,0.0018580453363062058
+20190731,forest_balanced,Winter rapeseed,"Fruits, vegetables & flowers",5,0.007385524372230428
+20191031,logistic,Meadow,Mixed cereal,5,0.0004548762736535662
+20191031,logistic,Winter rapeseed,Winter durum wheat,5,0.007385524372230428
+20191031,logistic_balanced,Winter barley,Orchard,5,0.0018580453363062058
+20191031,logistic_balanced,Sunflower,Maize,5,0.0040683482506102524
+20191031,forest,Meadow,Potatoes,5,0.0004548762736535662
+20191031,forest,Winter barley,Spring barley,5,0.0018580453363062058
+20191031,forest,Leguminous fodder,Maize,5,0.0049800796812749
+20191031,forest_balanced,Leguminous fodder,Sunflower,5,0.0049800796812749
+20190331,logistic,Sunflower,Winter barley,4,0.0032546786004882017
+20190331,logistic,Leguminous fodder,Soft winter wheat,4,0.00398406374501992
+20190331,logistic_balanced,Maize,Potatoes,4,0.0007998400319936012
+20190331,logistic_balanced,Grapevine,Spring barley,4,0.007827788649706457
+20190331,logistic_balanced,Winter durum wheat,Grapevine,4,0.03333333333333333
+20190331,forest,Meadow,Winter barley,4,0.000363901018922853
+20190331,forest,Maize,Sunflower,4,0.0007998400319936012
+20190331,forest,Maize,Potatoes,4,0.0007998400319936012
+20190331,forest_balanced,Sunflower,Potatoes,4,0.0032546786004882017
+20190331,forest_balanced,Grapevine,Meadow,4,0.007827788649706457
+20190430,logistic,Meadow,Potatoes,4,0.000363901018922853
+20190430,logistic,Maize,Winter durum wheat,4,0.0007998400319936012
+20190430,logistic_balanced,Soft winter wheat,Winter triticale,4,0.0008958566629339306
+20190430,logistic_balanced,Soft winter wheat,"Fruits, vegetables & flowers",4,0.0008958566629339306
+20190430,logistic_balanced,Winter barley,Orchard,4,0.0014864362690449647
+20190430,forest,Meadow,Orchard,4,0.000363901018922853
+20190430,forest,Winter barley,Winter triticale,4,0.0014864362690449647
+20190430,forest,Leguminous fodder,Grapevine,4,0.00398406374501992
+20190430,forest_balanced,Grapevine,Spring barley,4,0.007827788649706457
+20190531,logistic,Soft winter wheat,Beet,4,0.0008958566629339306
+20190531,logistic,Winter barley,Grapevine,4,0.0014864362690449647
+20190531,logistic,Winter rapeseed,Soft winter wheat,4,0.005908419497784343
+20190531,logistic,Grapevine,Meadow,4,0.007827788649706457
+20190531,forest,Maize,Potatoes,4,0.0007998400319936012
+20190531,forest_balanced,Meadow,Sunflower,4,0.000363901018922853
+20190531,forest_balanced,Winter rapeseed,Leguminous fodder,4,0.005908419497784343
+20190531,forest_balanced,Grapevine,Sorghum,4,0.007827788649706457
+20190630,logistic,Winter barley,Leguminous fodder,4,0.0014864362690449647
+20190630,logistic,Winter rapeseed,Potatoes,4,0.005908419497784343
+20190630,logistic,Grapevine,Meadow,4,0.007827788649706457
+20190630,logistic,Grapevine,Maize,4,0.007827788649706457
+20190630,logistic,Winter durum wheat,Winter barley,4,0.03333333333333333
+20190630,logistic_balanced,Sunflower,Winter barley,4,0.0032546786004882017
+20190630,forest,Maize,Soft winter wheat,4,0.0007998400319936012
+20190630,forest,Maize,Winter durum wheat,4,0.0007998400319936012
+20190630,forest,Grapevine,"Fruits, vegetables & flowers",4,0.007827788649706457
+20190630,forest_balanced,Soft winter wheat,Potatoes,4,0.0008958566629339306
+20190630,forest_balanced,Winter barley,Leguminous fodder,4,0.0014864362690449647
+20190630,forest_balanced,Grapevine,Meadow,4,0.007827788649706457
+20190731,logistic,Meadow,Winter triticale,4,0.000363901018922853
+20190731,logistic,Soft winter wheat,Spring barley,4,0.0008958566629339306
+20190731,logistic,Maize,Soft winter wheat,4,0.0007998400319936012
+20190731,logistic,Sunflower,Leguminous fodder,4,0.0032546786004882017
+20190731,logistic_balanced,Meadow,Winter rapeseed,4,0.000363901018922853
+20190731,logistic_balanced,Maize,Soft winter wheat,4,0.0007998400319936012
+20190731,logistic_balanced,Winter rapeseed,Mixed cereal,4,0.005908419497784343
+20190731,logistic_balanced,Winter rapeseed,Sorghum,4,0.005908419497784343
+20190731,logistic_balanced,Grapevine,Winter rapeseed,4,0.007827788649706457
+20190731,forest,Soft winter wheat,Leguminous fodder,4,0.0008958566629339306
+20190731,forest,Grapevine,"Fruits, vegetables & flowers",4,0.007827788649706457
+20190731,forest,Leguminous fodder,Spring barley,4,0.00398406374501992
+20190731,forest_balanced,Leguminous fodder,Maize,4,0.00398406374501992
+20191031,logistic,Winter barley,Soybeans,4,0.0014864362690449647
+20191031,logistic_balanced,Soft winter wheat,Orchard,4,0.0008958566629339306
+20191031,logistic_balanced,Soft winter wheat,Sorghum,4,0.0008958566629339306
+20191031,logistic_balanced,Winter durum wheat,Leguminous fodder,4,0.03333333333333333
+20191031,logistic_balanced,Leguminous fodder,Soft winter wheat,4,0.00398406374501992
+20191031,logistic_balanced,Leguminous fodder,Grapevine,4,0.00398406374501992
+20191031,forest,Meadow,Soft winter wheat,4,0.000363901018922853
+20191031,forest,Meadow,Sunflower,4,0.000363901018922853
+20191031,forest,Maize,Soft winter wheat,4,0.0007998400319936012
+20191031,forest_balanced,Maize,Spring barley,4,0.0007998400319936012
+20191031,forest_balanced,Winter barley,Leguminous fodder,4,0.0014864362690449647
+20191031,forest_balanced,Leguminous fodder,Spring barley,4,0.00398406374501992
+20190331,logistic,Sunflower,Potatoes,3,0.0024410089503661514
+20190331,logistic,Grapevine,Meadow,3,0.005870841487279843
+20190331,logistic,Grapevine,Spring barley,3,0.005870841487279843
+20190331,logistic,Leguminous fodder,Orchard,3,0.00298804780876494
+20190331,logistic_balanced,Winter barley,Orchard,3,0.0011148272017837235
+20190331,logistic_balanced,Winter rapeseed,Maize,3,0.004431314623338257
+20190331,logistic_balanced,Sunflower,Winter triticale,3,0.0024410089503661514
+20190331,logistic_balanced,Leguminous fodder,Mixed cereal,3,0.00298804780876494
+20190331,forest,Meadow,Mixed cereal,3,0.0002729257641921397
+20190331,forest,Grapevine,Maize,3,0.005870841487279843
+20190331,forest,Winter durum wheat,Spring barley,3,0.025
+20190331,forest,Leguminous fodder,Winter durum wheat,3,0.00298804780876494
+20190331,forest_balanced,Meadow,Soft winter wheat,3,0.0002729257641921397
+20190331,forest_balanced,Maize,Winter durum wheat,3,0.0005998800239952009
+20190331,forest_balanced,Winter rapeseed,Mixed cereal,3,0.004431314623338257
+20190331,forest_balanced,Winter durum wheat,"Fruits, vegetables & flowers",3,0.025
+20190331,forest_balanced,Orchard,Mixed cereal,3,0.09375
+20190430,logistic,Meadow,Winter rapeseed,3,0.0002729257641921397
+20190430,logistic,Meadow,Soybeans,3,0.0002729257641921397
+20190430,logistic,Soft winter wheat,Grapevine,3,0.0006718924972004479
+20190430,logistic,Winter barley,Sunflower,3,0.0011148272017837235
+20190430,logistic,Sunflower,Leguminous fodder,3,0.0024410089503661514
+20190430,logistic,Grapevine,Maize,3,0.005870841487279843
+20190430,logistic,Winter durum wheat,Spring barley,3,0.025
+20190430,logistic_balanced,Winter barley,Leguminous fodder,3,0.0011148272017837235
+20190430,logistic_balanced,Sunflower,Sorghum,3,0.0024410089503661514
+20190430,logistic_balanced,Leguminous fodder,Soft winter wheat,3,0.00298804780876494
+20190430,forest,Meadow,Mixed cereal,3,0.0002729257641921397
+20190430,forest,Sunflower,Winter barley,3,0.0024410089503661514
+20190430,forest,Sunflower,Leguminous fodder,3,0.0024410089503661514
+20190430,forest_balanced,Grapevine,Meadow,3,0.005870841487279843
+20190430,forest_balanced,Leguminous fodder,Soft winter wheat,3,0.00298804780876494
+20190430,forest_balanced,Leguminous fodder,Mixed cereal,3,0.00298804780876494
+20190531,logistic,Meadow,Sorghum,3,0.0002729257641921397
+20190531,logistic,Winter barley,Leguminous fodder,3,0.0011148272017837235
+20190531,logistic_balanced,Meadow,Soft winter wheat,3,0.0002729257641921397
+20190531,logistic_balanced,Winter rapeseed,Meadow,3,0.004431314623338257
+20190531,logistic_balanced,Winter rapeseed,Sunflower,3,0.004431314623338257
+20190531,logistic_balanced,Sunflower,Winter triticale,3,0.0024410089503661514
+20190531,logistic_balanced,Leguminous fodder,"Fruits, vegetables & flowers",3,0.00298804780876494
+20190531,forest,Winter barley,Leguminous fodder,3,0.0011148272017837235
+20190531,forest,Sunflower,Potatoes,3,0.0024410089503661514
+20190531,forest_balanced,Maize,Mixed cereal,3,0.0005998800239952009
+20190531,forest_balanced,Grapevine,Maize,3,0.005870841487279843
+20190531,forest_balanced,Grapevine,Winter durum wheat,3,0.005870841487279843
+20190630,logistic,Maize,Soft winter wheat,3,0.0005998800239952009
+20190630,logistic,Maize,Winter barley,3,0.0005998800239952009
+20190630,logistic,Maize,Winter durum wheat,3,0.0005998800239952009
+20190630,logistic,Winter barley,Sunflower,3,0.0011148272017837235
+20190630,logistic_balanced,Maize,Mixed cereal,3,0.0005998800239952009
+20190630,logistic_balanced,Winter barley,Orchard,3,0.0011148272017837235
+20190630,logistic_balanced,Winter rapeseed,Meadow,3,0.004431314623338257
+20190630,forest,Meadow,Sorghum,3,0.0002729257641921397
+20190630,forest,Leguminous fodder,Grapevine,3,0.00298804780876494
+20190630,forest_balanced,Orchard,Leguminous fodder,3,0.09375
+20190731,logistic,Meadow,Winter rapeseed,3,0.0002729257641921397
+20190731,logistic,Meadow,Sunflower,3,0.0002729257641921397
+20190731,logistic,Meadow,Potatoes,3,0.0002729257641921397
+20190731,logistic,Soft winter wheat,Grapevine,3,0.0006718924972004479
+20190731,logistic,Soft winter wheat,Leguminous fodder,3,0.0006718924972004479
+20190731,logistic,Maize,Winter triticale,3,0.0005998800239952009
+20190731,logistic,Winter rapeseed,Winter barley,3,0.004431314623338257
+20190731,logistic_balanced,Meadow,Potatoes,3,0.0002729257641921397
+20190731,logistic_balanced,Soft winter wheat,Grapevine,3,0.0006718924972004479
+20190731,logistic_balanced,Winter barley,Sorghum,3,0.0011148272017837235
+20190731,logistic_balanced,Orchard,Mixed cereal,3,0.09375
+20190731,forest,Maize,Soft winter wheat,3,0.0005998800239952009
+20190731,forest,Sunflower,Winter barley,3,0.0024410089503661514
+20190731,forest,Leguminous fodder,Grapevine,3,0.00298804780876494
+20190731,forest_balanced,Winter barley,Sunflower,3,0.0011148272017837235
+20190731,forest_balanced,Sunflower,Meadow,3,0.0024410089503661514
+20190731,forest_balanced,Orchard,Leguminous fodder,3,0.09375
+20191031,logistic,Maize,"Fruits, vegetables & flowers",3,0.0005998800239952009
+20191031,logistic,Winter rapeseed,Sunflower,3,0.004431314623338257
+20191031,logistic,Winter rapeseed,Leguminous fodder,3,0.004431314623338257
+20191031,logistic,Sunflower,"Fruits, vegetables & flowers",3,0.0024410089503661514
+20191031,logistic_balanced,Maize,"Fruits, vegetables & flowers",3,0.0005998800239952009
+20191031,logistic_balanced,Maize,Potatoes,3,0.0005998800239952009
+20191031,logistic_balanced,Winter barley,Sorghum,3,0.0011148272017837235
+20191031,logistic_balanced,Winter rapeseed,Potatoes,3,0.004431314623338257
+20191031,logistic_balanced,Sunflower,Sorghum,3,0.0024410089503661514
+20191031,forest,Soft winter wheat,Spring barley,3,0.0006718924972004479
+20191031,forest,Winter durum wheat,Meadow,3,0.025
+20191031,forest_balanced,Meadow,Beet,3,0.0002729257641921397
+20191031,forest_balanced,Winter rapeseed,Meadow,3,0.004431314623338257
+20190331,logistic,Meadow,Spring barley,2,0.0001819505094614265
+20190331,logistic,Soft winter wheat,Sunflower,2,0.0004479283314669653
+20190331,logistic,Winter durum wheat,Meadow,2,0.016666666666666666
+20190331,logistic_balanced,Meadow,Soft winter wheat,2,0.0001819505094614265
+20190331,logistic_balanced,Soft winter wheat,"Fruits, vegetables & flowers",2,0.0004479283314669653
+20190331,logistic_balanced,Maize,Winter durum wheat,2,0.0003999200159968006
+20190331,logistic_balanced,Winter rapeseed,Sunflower,2,0.0029542097488921715
+20190331,logistic_balanced,Sunflower,Grapevine,2,0.0016273393002441008
+20190331,logistic_balanced,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190331,logistic_balanced,Leguminous fodder,Maize,2,0.00199203187250996
+20190331,forest,Meadow,Soft winter wheat,2,0.0001819505094614265
+20190331,forest,Meadow,Sorghum,2,0.0001819505094614265
+20190331,forest,Soft winter wheat,Sunflower,2,0.0004479283314669653
+20190331,forest,Winter rapeseed,Sunflower,2,0.0029542097488921715
+20190331,forest,Sunflower,Winter barley,2,0.0016273393002441008
+20190331,forest,Grapevine,Leguminous fodder,2,0.003913894324853229
+20190331,forest,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190331,forest,Leguminous fodder,Orchard,2,0.00199203187250996
+20190331,forest,Leguminous fodder,Mixed cereal,2,0.00199203187250996
+20190331,forest_balanced,Meadow,Sunflower,2,0.0001819505094614265
+20190331,forest_balanced,Winter barley,Maize,2,0.0007432181345224824
+20190331,forest_balanced,Sunflower,Leguminous fodder,2,0.0016273393002441008
+20190331,forest_balanced,Grapevine,Maize,2,0.003913894324853229
+20190331,forest_balanced,Grapevine,Leguminous fodder,2,0.003913894324853229
+20190331,forest_balanced,Grapevine,Sorghum,2,0.003913894324853229
+20190331,forest_balanced,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190331,forest_balanced,Leguminous fodder,Spring barley,2,0.00199203187250996
+20190331,forest_balanced,Leguminous fodder,Winter triticale,2,0.00199203187250996
+20190331,forest_balanced,Orchard,Maize,2,0.0625
+20190430,logistic,Maize,Potatoes,2,0.0003999200159968006
+20190430,logistic,Winter barley,Winter rapeseed,2,0.0007432181345224824
+20190430,logistic,Winter durum wheat,Meadow,2,0.016666666666666666
+20190430,logistic,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190430,logistic,Leguminous fodder,Winter barley,2,0.00199203187250996
+20190430,logistic,Leguminous fodder,Grapevine,2,0.00199203187250996
+20190430,logistic_balanced,Meadow,Beet,2,0.0001819505094614265
+20190430,logistic_balanced,Winter rapeseed,Beet,2,0.0029542097488921715
+20190430,logistic_balanced,Winter rapeseed,Sorghum,2,0.0029542097488921715
+20190430,logistic_balanced,Sunflower,Winter barley,2,0.0016273393002441008
+20190430,logistic_balanced,Sunflower,Beet,2,0.0016273393002441008
+20190430,forest,Winter durum wheat,Spring barley,2,0.016666666666666666
+20190430,forest,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190430,forest,Leguminous fodder,Mixed cereal,2,0.00199203187250996
+20190430,forest_balanced,Soft winter wheat,Winter rapeseed,2,0.0004479283314669653
+20190430,forest_balanced,Soft winter wheat,Soybeans,2,0.0004479283314669653
+20190430,forest_balanced,Winter barley,Maize,2,0.0007432181345224824
+20190430,forest_balanced,Winter barley,Orchard,2,0.0007432181345224824
+20190430,forest_balanced,Winter durum wheat,Spring barley,2,0.016666666666666666
+20190430,forest_balanced,Leguminous fodder,Maize,2,0.00199203187250996
+20190430,forest_balanced,Leguminous fodder,Winter barley,2,0.00199203187250996
+20190430,forest_balanced,Leguminous fodder,Winter triticale,2,0.00199203187250996
+20190430,forest_balanced,Leguminous fodder,"Fruits, vegetables & flowers",2,0.00199203187250996
+20190430,forest_balanced,Orchard,"Fruits, vegetables & flowers",2,0.0625
+20190531,logistic,Soft winter wheat,Grapevine,2,0.0004479283314669653
+20190531,logistic,Soft winter wheat,Winter triticale,2,0.0004479283314669653
+20190531,logistic,Maize,Winter durum wheat,2,0.0003999200159968006
+20190531,logistic,Winter barley,"Fruits, vegetables & flowers",2,0.0007432181345224824
+20190531,logistic,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190531,logistic,Leguminous fodder,Spring barley,2,0.00199203187250996
+20190531,logistic,Leguminous fodder,Grapevine,2,0.00199203187250996
+20190531,logistic_balanced,Soft winter wheat,Orchard,2,0.0004479283314669653
+20190531,logistic_balanced,Winter rapeseed,Maize,2,0.0029542097488921715
+20190531,logistic_balanced,Winter rapeseed,Winter triticale,2,0.0029542097488921715
+20190531,logistic_balanced,Sunflower,Potatoes,2,0.0016273393002441008
+20190531,logistic_balanced,Grapevine,Winter durum wheat,2,0.003913894324853229
+20190531,forest,Meadow,Winter barley,2,0.0001819505094614265
+20190531,forest,Meadow,Orchard,2,0.0001819505094614265
+20190531,forest,Maize,Winter barley,2,0.0003999200159968006
+20190531,forest,Grapevine,Maize,2,0.003913894324853229
+20190531,forest,Leguminous fodder,Orchard,2,0.00199203187250996
+20190531,forest_balanced,Meadow,Winter triticale,2,0.0001819505094614265
+20190531,forest_balanced,Soft winter wheat,Maize,2,0.0004479283314669653
+20190531,forest_balanced,Soft winter wheat,Sunflower,2,0.0004479283314669653
+20190531,forest_balanced,Soft winter wheat,Soybeans,2,0.0004479283314669653
+20190531,forest_balanced,Soft winter wheat,Orchard,2,0.0004479283314669653
+20190531,forest_balanced,Maize,Soft winter wheat,2,0.0003999200159968006
+20190531,forest_balanced,Winter barley,Orchard,2,0.0007432181345224824
+20190531,forest_balanced,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20190531,forest_balanced,Leguminous fodder,Winter barley,2,0.00199203187250996
+20190531,forest_balanced,Leguminous fodder,Mixed cereal,2,0.00199203187250996
+20190630,logistic,Maize,Grapevine,2,0.0003999200159968006
+20190630,logistic,Maize,Winter triticale,2,0.0003999200159968006
+20190630,logistic,Sunflower,Winter durum wheat,2,0.0016273393002441008
+20190630,logistic,Grapevine,Leguminous fodder,2,0.003913894324853229
+20190630,logistic_balanced,Meadow,Soft winter wheat,2,0.0001819505094614265
+20190630,logistic_balanced,Maize,Soft winter wheat,2,0.0003999200159968006
+20190630,logistic_balanced,Maize,Orchard,2,0.0003999200159968006
+20190630,logistic_balanced,Winter barley,Maize,2,0.0007432181345224824
+20190630,logistic_balanced,Winter barley,Winter rapeseed,2,0.0007432181345224824
+20190630,logistic_balanced,Grapevine,Sorghum,2,0.003913894324853229
+20190630,logistic_balanced,Leguminous fodder,Maize,2,0.00199203187250996
+20190630,logistic_balanced,Leguminous fodder,Orchard,2,0.00199203187250996
+20190630,logistic_balanced,Leguminous fodder,Mixed cereal,2,0.00199203187250996
+20190630,forest,Meadow,Soybeans,2,0.0001819505094614265
+20190630,forest,Soft winter wheat,Potatoes,2,0.0004479283314669653
+20190630,forest,Soft winter wheat,Soybeans,2,0.0004479283314669653
+20190630,forest,Sunflower,Leguminous fodder,2,0.0016273393002441008
+20190630,forest,Grapevine,Winter durum wheat,2,0.003913894324853229
+20190630,forest,Leguminous fodder,Spring barley,2,0.00199203187250996
+20190630,forest_balanced,Meadow,Sorghum,2,0.0001819505094614265
+20190630,forest_balanced,Winter barley,Sunflower,2,0.0007432181345224824
+20190630,forest_balanced,Sunflower,Winter barley,2,0.0016273393002441008
+20190630,forest_balanced,Grapevine,Spring barley,2,0.003913894324853229
+20190630,forest_balanced,Grapevine,Winter durum wheat,2,0.003913894324853229
+20190630,forest_balanced,Leguminous fodder,Winter triticale,2,0.00199203187250996
+20190630,forest_balanced,Orchard,Soybeans,2,0.0625
+20190731,logistic,Meadow,Grapevine,2,0.0001819505094614265
+20190731,logistic,Maize,Mixed cereal,2,0.0003999200159968006
+20190731,logistic,Winter barley,Sorghum,2,0.0007432181345224824
+20190731,logistic,Sunflower,Soft winter wheat,2,0.0016273393002441008
+20190731,logistic,Orchard,Maize,2,0.0625
+20190731,logistic_balanced,Soft winter wheat,Maize,2,0.0004479283314669653
+20190731,logistic_balanced,Soft winter wheat,Winter rapeseed,2,0.0004479283314669653
+20190731,logistic_balanced,Maize,Orchard,2,0.0003999200159968006
+20190731,logistic_balanced,Sunflower,Winter rapeseed,2,0.0016273393002441008
+20190731,logistic_balanced,Leguminous fodder,Maize,2,0.00199203187250996
+20190731,forest,Meadow,Potatoes,2,0.0001819505094614265
+20190731,forest,Maize,Mixed cereal,2,0.0003999200159968006
+20190731,forest,Winter barley,Sunflower,2,0.0007432181345224824
+20190731,forest,Winter durum wheat,Meadow,2,0.016666666666666666
+20190731,forest,Leguminous fodder,Maize,2,0.00199203187250996
+20190731,forest,Leguminous fodder,Winter durum wheat,2,0.00199203187250996
+20190731,forest,Leguminous fodder,Orchard,2,0.00199203187250996
+20190731,forest_balanced,Winter rapeseed,Maize,2,0.0029542097488921715
+20191031,logistic,Maize,Mixed cereal,2,0.0003999200159968006
+20191031,logistic,Winter rapeseed,Winter triticale,2,0.0029542097488921715
+20191031,logistic,Winter durum wheat,Leguminous fodder,2,0.016666666666666666
+20191031,logistic,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20191031,logistic,Leguminous fodder,Orchard,2,0.00199203187250996
+20191031,logistic,Orchard,Mixed cereal,2,0.0625
+20191031,logistic_balanced,Soft winter wheat,Soybeans,2,0.0004479283314669653
+20191031,logistic_balanced,Leguminous fodder,Winter barley,2,0.00199203187250996
+20191031,logistic_balanced,Leguminous fodder,Winter triticale,2,0.00199203187250996
+20191031,logistic_balanced,Orchard,Mixed cereal,2,0.0625
+20191031,logistic_balanced,Orchard,Sorghum,2,0.0625
+20191031,forest,Soft winter wheat,Sorghum,2,0.0004479283314669653
+20191031,forest,Leguminous fodder,Soft winter wheat,2,0.00199203187250996
+20191031,forest_balanced,Soft winter wheat,Sorghum,2,0.0004479283314669653
+20191031,forest_balanced,Winter barley,Soybeans,2,0.0007432181345224824
+20190331,logistic,Soft winter wheat,Sorghum,1,0.00022396416573348266
+20190331,logistic,Winter rapeseed,Leguminous fodder,1,0.0014771048744460858
+20190331,logistic_balanced,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190331,logistic_balanced,Winter barley,Leguminous fodder,1,0.0003716090672612412
+20190331,logistic_balanced,Winter rapeseed,Sorghum,1,0.0014771048744460858
+20190331,logistic_balanced,Sunflower,Beet,1,0.0008136696501220504
+20190331,logistic_balanced,Sunflower,Mixed cereal,1,0.0008136696501220504
+20190331,logistic_balanced,Sunflower,Sorghum,1,0.0008136696501220504
+20190331,logistic_balanced,Orchard,Meadow,1,0.03125
+20190331,logistic_balanced,Orchard,Maize,1,0.03125
+20190331,forest,Meadow,Winter triticale,1,9.097525473071325e-05
+20190331,forest,Meadow,Soybeans,1,9.097525473071325e-05
+20190331,forest,Meadow,Orchard,1,9.097525473071325e-05
+20190331,forest,Winter rapeseed,Soft winter wheat,1,0.0014771048744460858
+20190331,forest,Grapevine,Spring barley,1,0.0019569471624266144
+20190331,forest,Leguminous fodder,Winter rapeseed,1,0.00099601593625498
+20190331,forest,Orchard,Maize,1,0.03125
+20190331,forest_balanced,Soft winter wheat,Winter rapeseed,1,0.00022396416573348266
+20190331,forest_balanced,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190331,forest_balanced,Winter barley,Orchard,1,0.0003716090672612412
+20190331,forest_balanced,Winter barley,Sorghum,1,0.0003716090672612412
+20190331,forest_balanced,Winter rapeseed,"Fruits, vegetables & flowers",1,0.0014771048744460858
+20190331,forest_balanced,Sunflower,Mixed cereal,1,0.0008136696501220504
+20190331,forest_balanced,Winter durum wheat,Leguminous fodder,1,0.008333333333333333
+20190331,forest_balanced,Leguminous fodder,Soybeans,1,0.00099601593625498
+20190430,logistic,Meadow,Sorghum,1,9.097525473071325e-05
+20190430,logistic,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190430,logistic,Maize,Sorghum,1,0.0001999600079984003
+20190430,logistic,Winter barley,Winter triticale,1,0.0003716090672612412
+20190430,logistic,Grapevine,Leguminous fodder,1,0.0019569471624266144
+20190430,logistic,Leguminous fodder,Spring barley,1,0.00099601593625498
+20190430,logistic,Leguminous fodder,Winter durum wheat,1,0.00099601593625498
+20190430,logistic,Orchard,"Fruits, vegetables & flowers",1,0.03125
+20190430,logistic_balanced,Soft winter wheat,Grapevine,1,0.00022396416573348266
+20190430,logistic_balanced,Maize,Winter rapeseed,1,0.0001999600079984003
+20190430,logistic_balanced,Maize,Winter triticale,1,0.0001999600079984003
+20190430,logistic_balanced,Winter rapeseed,Meadow,1,0.0014771048744460858
+20190430,logistic_balanced,Winter rapeseed,Mixed cereal,1,0.0014771048744460858
+20190430,logistic_balanced,Sunflower,Meadow,1,0.0008136696501220504
+20190430,logistic_balanced,Sunflower,Spring barley,1,0.0008136696501220504
+20190430,logistic_balanced,Sunflower,Mixed cereal,1,0.0008136696501220504
+20190430,logistic_balanced,Orchard,"Fruits, vegetables & flowers",1,0.03125
+20190430,forest,Meadow,Soybeans,1,9.097525473071325e-05
+20190430,forest,Meadow,Sorghum,1,9.097525473071325e-05
+20190430,forest,Soft winter wheat,Sunflower,1,0.00022396416573348266
+20190430,forest,Maize,Winter barley,1,0.0001999600079984003
+20190430,forest,Winter rapeseed,Mixed cereal,1,0.0014771048744460858
+20190430,forest,Grapevine,Sorghum,1,0.0019569471624266144
+20190430,forest,Leguminous fodder,Maize,1,0.00099601593625498
+20190430,forest_balanced,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190430,forest_balanced,Maize,Sorghum,1,0.0001999600079984003
+20190430,forest_balanced,Winter rapeseed,Leguminous fodder,1,0.0014771048744460858
+20190430,forest_balanced,Winter rapeseed,Soybeans,1,0.0014771048744460858
+20190430,forest_balanced,Winter rapeseed,Mixed cereal,1,0.0014771048744460858
+20190430,forest_balanced,Grapevine,Sorghum,1,0.0019569471624266144
+20190531,logistic,Soft winter wheat,Potatoes,1,0.00022396416573348266
+20190531,logistic,Soft winter wheat,Sorghum,1,0.00022396416573348266
+20190531,logistic,Maize,Winter triticale,1,0.0001999600079984003
+20190531,logistic,Maize,Sorghum,1,0.0001999600079984003
+20190531,logistic,Grapevine,Maize,1,0.0019569471624266144
+20190531,logistic,Grapevine,Winter durum wheat,1,0.0019569471624266144
+20190531,logistic,Grapevine,Leguminous fodder,1,0.0019569471624266144
+20190531,logistic,Winter durum wheat,Leguminous fodder,1,0.008333333333333333
+20190531,logistic,Leguminous fodder,"Fruits, vegetables & flowers",1,0.00099601593625498
+20190531,logistic_balanced,Soft winter wheat,Soybeans,1,0.00022396416573348266
+20190531,logistic_balanced,Maize,Beet,1,0.0001999600079984003
+20190531,logistic_balanced,Winter barley,Orchard,1,0.0003716090672612412
+20190531,logistic_balanced,Winter rapeseed,Sorghum,1,0.0014771048744460858
+20190531,logistic_balanced,Winter durum wheat,Leguminous fodder,1,0.008333333333333333
+20190531,logistic_balanced,Orchard,Meadow,1,0.03125
+20190531,forest,Meadow,Sunflower,1,9.097525473071325e-05
+20190531,forest,Maize,Winter durum wheat,1,0.0001999600079984003
+20190531,forest,Maize,Soybeans,1,0.0001999600079984003
+20190531,forest,Winter rapeseed,Leguminous fodder,1,0.0014771048744460858
+20190531,forest,Grapevine,Sorghum,1,0.0019569471624266144
+20190531,forest,Leguminous fodder,Soft winter wheat,1,0.00099601593625498
+20190531,forest,Leguminous fodder,Potatoes,1,0.00099601593625498
+20190531,forest_balanced,Soft winter wheat,Potatoes,1,0.00022396416573348266
+20190531,forest_balanced,Soft winter wheat,Sorghum,1,0.00022396416573348266
+20190531,forest_balanced,Maize,Winter durum wheat,1,0.0001999600079984003
+20190531,forest_balanced,Winter barley,Maize,1,0.0003716090672612412
+20190531,forest_balanced,Winter barley,Soybeans,1,0.0003716090672612412
+20190531,forest_balanced,Sunflower,Meadow,1,0.0008136696501220504
+20190531,forest_balanced,Grapevine,Spring barley,1,0.0019569471624266144
+20190531,forest_balanced,Leguminous fodder,Spring barley,1,0.00099601593625498
+20190531,forest_balanced,Leguminous fodder,"Fruits, vegetables & flowers",1,0.00099601593625498
+20190531,forest_balanced,Orchard,Winter barley,1,0.03125
+20190630,logistic,Meadow,Sunflower,1,9.097525473071325e-05
+20190630,logistic,Meadow,Potatoes,1,9.097525473071325e-05
+20190630,logistic,Winter barley,Winter rapeseed,1,0.0003716090672612412
+20190630,logistic,Sunflower,Sorghum,1,0.0008136696501220504
+20190630,logistic,Grapevine,Soybeans,1,0.0019569471624266144
+20190630,logistic,Leguminous fodder,Soft winter wheat,1,0.00099601593625498
+20190630,logistic,Leguminous fodder,Grapevine,1,0.00099601593625498
+20190630,logistic,Leguminous fodder,Winter triticale,1,0.00099601593625498
+20190630,logistic,Leguminous fodder,Orchard,1,0.00099601593625498
+20190630,logistic,Orchard,Soybeans,1,0.03125
+20190630,logistic_balanced,Soft winter wheat,Maize,1,0.00022396416573348266
+20190630,logistic_balanced,Winter barley,Leguminous fodder,1,0.0003716090672612412
+20190630,logistic_balanced,Winter rapeseed,Sunflower,1,0.0014771048744460858
+20190630,logistic_balanced,Winter rapeseed,Sorghum,1,0.0014771048744460858
+20190630,logistic_balanced,Sunflower,Winter durum wheat,1,0.0008136696501220504
+20190630,logistic_balanced,Sunflower,Sorghum,1,0.0008136696501220504
+20190630,logistic_balanced,Grapevine,Winter rapeseed,1,0.0019569471624266144
+20190630,logistic_balanced,Leguminous fodder,Sunflower,1,0.00099601593625498
+20190630,logistic_balanced,Leguminous fodder,Grapevine,1,0.00099601593625498
+20190630,logistic_balanced,Orchard,Leguminous fodder,1,0.03125
+20190630,logistic_balanced,Orchard,Mixed cereal,1,0.03125
+20190630,forest,Meadow,Winter barley,1,9.097525473071325e-05
+20190630,forest,Winter barley,Sunflower,1,0.0003716090672612412
+20190630,forest,Winter rapeseed,Potatoes,1,0.0014771048744460858
+20190630,forest,Winter rapeseed,Mixed cereal,1,0.0014771048744460858
+20190630,forest,Winter durum wheat,Meadow,1,0.008333333333333333
+20190630,forest,Leguminous fodder,Soft winter wheat,1,0.00099601593625498
+20190630,forest_balanced,Meadow,Winter triticale,1,9.097525473071325e-05
+20190630,forest_balanced,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190630,forest_balanced,Maize,Spring barley,1,0.0001999600079984003
+20190630,forest_balanced,Winter barley,Soybeans,1,0.0003716090672612412
+20190630,forest_balanced,Sunflower,Meadow,1,0.0008136696501220504
+20190630,forest_balanced,Grapevine,Soybeans,1,0.0019569471624266144
+20190630,forest_balanced,Leguminous fodder,Maize,1,0.00099601593625498
+20190630,forest_balanced,Leguminous fodder,Sunflower,1,0.00099601593625498
+20190630,forest_balanced,Leguminous fodder,Soybeans,1,0.00099601593625498
+20190630,forest_balanced,Leguminous fodder,Mixed cereal,1,0.00099601593625498
+20190630,forest_balanced,Orchard,Winter barley,1,0.03125
+20190731,logistic,Meadow,Mixed cereal,1,9.097525473071325e-05
+20190731,logistic,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190731,logistic,Maize,Winter barley,1,0.0001999600079984003
+20190731,logistic,Winter barley,Sunflower,1,0.0003716090672612412
+20190731,logistic,Winter rapeseed,Sorghum,1,0.0014771048744460858
+20190731,logistic,Sunflower,Winter triticale,1,0.0008136696501220504
+20190731,logistic,Winter durum wheat,Spring barley,1,0.008333333333333333
+20190731,logistic,Leguminous fodder,Soft winter wheat,1,0.00099601593625498
+20190731,logistic,Leguminous fodder,Orchard,1,0.00099601593625498
+20190731,logistic,Leguminous fodder,Sorghum,1,0.00099601593625498
+20190731,logistic_balanced,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190731,logistic_balanced,Maize,Sorghum,1,0.0001999600079984003
+20190731,logistic_balanced,Winter rapeseed,Leguminous fodder,1,0.0014771048744460858
+20190731,logistic_balanced,Sunflower,Meadow,1,0.0008136696501220504
+20190731,logistic_balanced,Sunflower,Soft winter wheat,1,0.0008136696501220504
+20190731,logistic_balanced,Sunflower,Sorghum,1,0.0008136696501220504
+20190731,logistic_balanced,Grapevine,Winter barley,1,0.0019569471624266144
+20190731,logistic_balanced,Orchard,Soybeans,1,0.03125
+20190731,forest,Maize,Winter triticale,1,0.0001999600079984003
+20190731,forest,Sunflower,Soft winter wheat,1,0.0008136696501220504
+20190731,forest,Grapevine,Potatoes,1,0.0019569471624266144
+20190731,forest,Leguminous fodder,Winter rapeseed,1,0.00099601593625498
+20190731,forest_balanced,Meadow,Winter triticale,1,9.097525473071325e-05
+20190731,forest_balanced,Soft winter wheat,Orchard,1,0.00022396416573348266
+20190731,forest_balanced,Soft winter wheat,Sorghum,1,0.00022396416573348266
+20190731,forest_balanced,Winter rapeseed,Winter triticale,1,0.0014771048744460858
+20190731,forest_balanced,Winter rapeseed,Mixed cereal,1,0.0014771048744460858
+20190731,forest_balanced,Winter durum wheat,Spring barley,1,0.008333333333333333
+20190731,forest_balanced,Winter durum wheat,Sunflower,1,0.008333333333333333
+20190731,forest_balanced,Leguminous fodder,Winter barley,1,0.00099601593625498
+20190731,forest_balanced,Orchard,Soft winter wheat,1,0.03125
+20191031,logistic,Winter barley,Winter rapeseed,1,0.0003716090672612412
+20191031,logistic,Winter barley,"Fruits, vegetables & flowers",1,0.0003716090672612412
+20191031,logistic,Winter barley,Orchard,1,0.0003716090672612412
+20191031,logistic,Sunflower,Winter durum wheat,1,0.0008136696501220504
+20191031,logistic,Grapevine,Meadow,1,0.0019569471624266144
+20191031,logistic,Leguminous fodder,Grapevine,1,0.00099601593625498
+20191031,logistic,Orchard,Maize,1,0.03125
+20191031,logistic_balanced,Maize,Beet,1,0.0001999600079984003
+20191031,logistic_balanced,Sunflower,Grapevine,1,0.0008136696501220504
+20191031,logistic_balanced,Sunflower,Beet,1,0.0008136696501220504
+20191031,logistic_balanced,Sunflower,"Fruits, vegetables & flowers",1,0.0008136696501220504
+20191031,logistic_balanced,Grapevine,Orchard,1,0.0019569471624266144
+20191031,logistic_balanced,Winter durum wheat,Winter barley,1,0.008333333333333333
+20191031,logistic_balanced,Winter durum wheat,Sunflower,1,0.008333333333333333
+20191031,logistic_balanced,Winter durum wheat,Sorghum,1,0.008333333333333333
+20191031,logistic_balanced,Leguminous fodder,Maize,1,0.00099601593625498
+20191031,logistic_balanced,Leguminous fodder,Mixed cereal,1,0.00099601593625498
+20191031,logistic_balanced,Orchard,Winter barley,1,0.03125
+20191031,forest,Meadow,Spring barley,1,9.097525473071325e-05
+20191031,forest,Meadow,Sorghum,1,9.097525473071325e-05
+20191031,forest,Maize,Winter barley,1,0.0001999600079984003
+20191031,forest,Winter rapeseed,Sunflower,1,0.0014771048744460858
+20191031,forest,Winter rapeseed,Winter durum wheat,1,0.0014771048744460858
+20191031,forest,Winter rapeseed,Soybeans,1,0.0014771048744460858
+20191031,forest,Grapevine,Maize,1,0.0019569471624266144
+20191031,forest,Grapevine,Sunflower,1,0.0019569471624266144
+20191031,forest,Leguminous fodder,Spring barley,1,0.00099601593625498
+20191031,forest,Leguminous fodder,Orchard,1,0.00099601593625498
+20191031,forest_balanced,Maize,Winter rapeseed,1,0.0001999600079984003
+20191031,forest_balanced,Maize,Winter triticale,1,0.0001999600079984003
+20191031,forest_balanced,Maize,Orchard,1,0.0001999600079984003
+20191031,forest_balanced,Sunflower,Mixed cereal,1,0.0008136696501220504
+20191031,forest_balanced,Grapevine,Meadow,1,0.0019569471624266144
+20191031,forest_balanced,Grapevine,Spring barley,1,0.0019569471624266144
+20191031,forest_balanced,Winter durum wheat,Sunflower,1,0.008333333333333333
+20191031,forest_balanced,Orchard,Soft winter wheat,1,0.03125
+20191031,forest_balanced,Orchard,Leguminous fodder,1,0.03125
+20191031,forest_balanced,Orchard,Mixed cereal,1,0.03125
