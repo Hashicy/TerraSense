@@ -12,3 +12,5 @@ __pycache__/
 
 # Superseded project with external layer paths
 /gis/TerraSense_30000.qgz
+
+/mapping/rasters/
