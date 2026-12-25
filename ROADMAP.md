@@ -1,28 +1,18 @@
-# TerraSense • 12-week research log
+# Research roadmap
 
-Does adding Sentinel-1 radar help identify crops early when prolonged cloud cover interrupts Sentinel-2 observations?
+**Question.** Does adding Sentinel-1 radar improve early crop identification during prolonged gaps in Sentinel-2 optical imagery?
 
-| Weeks | Milestone | Evidence to move on |
+| Milestone | Status | Evidence or planned comparison |
 |---|---|---|
-| 1–2 | Acquire and validate | Inspect optical, radar and class boundaries in QGIS. Check multiple patches across folds, record dates, ignore codes and spatial splits. |
-| 3–4 | Optical baseline | Train a Random Forest on per-pixel optical summaries up to fixed calendar cutoffs. Record validation mean IoU and per-class F1. |
-| 5–6 | Radar test | Compare optical, radar and combined features on identical pixels and dates. Measure paired score changes. |
-| 7–9 | Architecture decision | If summaries miss growth timing, test a GRU against the forest. Keep added complexity only if validation gains justify runtime. |
-| 10–11 | Research validation | Freeze settings. Evaluate held-out spatial folds under 0, 14 and 28 day optical gaps ending at each cutoff. Report variation across folds and inspect errors in QGIS. |
-| 12 | Report | Reproduce one run from scratch. Archive splits, settings, maps, metrics and limitations. |
+| 1 · Data and geography | Pilot complete | [Spatial splits and alignment](pilot/README.md) across 20 patches |
+| 2 · Optical reference | Pilot complete | [Six month-end comparisons](baselines/README.md), [class weighting](imbalance/README.md) and [validation maps](mapping/README.md) |
+| 3 · Radar integration | Planned | Compare radar alone, optical alone and combined inputs on identical pixels and dates. Use ascending and descending acquisitions where available. |
+| 4 · Model selection | Planned | Test temporal models if summary features lose useful growth timing. Compare validation gains with training and inference costs. |
+| 5 · Research validation | Planned | Expand spatial coverage, freeze settings, then report held-out scores, per-class support and variation across folds. |
+| 6 · Research report | Planned | Publish reproducible methods, maps, limitations and findings, including negative results. |
 
-The gap lengths and baseline are starting proposals. Simulated gaps test missing observations, not actual cloud detection. Exclude future images from all features and fit preprocessing only on training folds. Keep Haryana separate until local labels are verified.
+## Design for the radar experiment
 
-## Milestone 1 • First exercise
+June logistic regression is the early optical reference. The proposed stress test removes optical observations during the final 14 or 28 days before each cutoff, alongside a control with no added gap. Recompute the optical features after removing dates. Simulated gaps measure sensitivity to missing observations and cannot validate cloud detection.
 
-In QGIS drag the five TIFF files from gis into a blank project. Put S2_overlay on top of S2_median_channel0. Right-click the top layer and choose Zoom to Layer. Toggle it off and on. Yellow marks changes in label ID, including background and ignored areas. Adjacent fields of the same class can share a label. Repeat with S1A. Look for a consistent shift at several distinct corners. Record a pass, fail or uncertain for each sensor and save the project in gis.
-
-The previews use channel zero medians across all available dates for visual inspection only. The common north-up grid approximates the supplied slightly rotated footprint with its bounding box in EPSG:2154. It cannot independently verify absolute geolocation. Never use these previews as early-season training features.
-
-## Rebuild from this directory
-```sh
-.venv/bin/python fetch.py S2_30000.npy S1A_30000.npy TARGET_30000.npy
-.venv/bin/python inspect_patch.py
-```
-
-Source [PASTIS-R](https://zenodo.org/records/5735646) • [Benchmark](https://github.com/VSainteuf/pastis-benchmark). The script reads selected ZIP entries and checks their CRCs. Only ascending radar is included in this pilot.
+The single radar example from patch 30000 supports visual alignment checks only. No radar classifier has been evaluated. A separate regional study in Haryana would require independently verified local labels.

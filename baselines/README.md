@@ -2,7 +2,7 @@
 
 ![Paired validation scores](results/comparison.png)
 
-Run from the repository root after [optical preprocessing](../optical/README.md) with the pinned dependencies. CPU training is sufficient. Ask the project owner for GPU access before launching heavier training.
+Run from the repository root after [optical preprocessing](../optical/README.md) with the pinned dependencies. CPU training is sufficient.
 
 ```sh
 python -m baselines.logistic
@@ -10,10 +10,14 @@ python -m baselines.forest
 python -m baselines.compare
 ```
 
+## Training protocol
+
 1. For each cutoff, load the standardized grids from that date only. Keep agricultural IDs 1–18. Use 111,859 training pixels from 12 patches and 26,722 validation pixels from four other patches. Background and void are excluded, so this assumes known agricultural extent. No test patches are read.
 2. Fit an independent unweighted multinomial classifier per cutoff. L-BFGS minimizes softmax cross-entropy with L2 regularization (C = 1, tolerance 0.0001, maximum 1,000 iterations). Convergence warnings stop the run.
 3. Fit an unweighted forest with 100 bootstrapped Gini trees, square-root feature sampling, minimum leaf size five, seed 42 and four CPU workers. Average class probabilities and choose the maximum. No hyperparameter search.
 4. Save models and pixel predictions locally under checkpoints/optical. Only reload trusted local joblib files. The comparison script reproduces predictions, confusion matrices and metrics from each run.
+
+## Validation results
 
 | 2019 cutoff | Logistic accuracy | Forest accuracy | Logistic macro F1 | Forest macro F1 | Logistic mIoU | Forest mIoU |
 |---|---:|---:|---:|---:|---:|---:|
@@ -26,6 +30,6 @@ python -m baselines.compare
 
 Dates are month ends. October is retrospective. June is the strongest early cutoff for both models on macro F1 and mIoU. The July logistic model correctly classified 613 more maize pixels than June but 354 fewer winter barley pixels and 352 fewer leguminous fodder pixels.
 
-Dated CSV matrices have true IDs 1–18 down rows and predicted IDs across columns. Macro F1, mIoU and balanced accuracy average class F1, IoU and recall over the ten classes present in validation. Predictions into absent classes count as errors for the true classes. Missing support is blank in [per-class results](results/per_class.csv). Only four validation patches and shared geographical tiles limit generalization. Pixels within a field are correlated. These scores cannot establish a universal best prediction month.
+Dated CSV matrices have true IDs 1–18 down rows and predicted IDs across columns. Macro F1, mIoU and balanced accuracy average class F1, IoU and recall over the ten classes present in validation. Predictions into absent classes count as errors for the true classes. Scores for unsupported classes are blank in [per-class results](results/per_class.csv). Only four validation patches and shared geographical tiles limit generalization. Pixels within a field are correlated. These scores cannot establish a universal best prediction month.
 
 [Logistic scores](results/logistic.csv) · [Forest scores](results/forest.csv)

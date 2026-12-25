@@ -11,9 +11,9 @@ Download one self-contained project and open it in QGIS 4.0.3. Each file holds 9
 
 ![Comparison](overview_10467.png)
 
-## Inspect a field
+## Reading the layers
 
-1. Start at Logistic → Jun 2019 → Prediction. Expand its legend to see class IDs by colour. Turn Ground truth on and off above it to compare field shapes. The annual annotation is shared across dates.
+1. Start at Logistic → Jun 2019 → Prediction. The legend links colours to crop names. Turn Ground truth on and off above it to compare field shapes. The annual annotation is shared across dates.
 2. Turn off both layers and select Error. Teal is correct (0), vermilion incorrect (1). Transparent pixels are background or void. These maps assume known crop extent.
 3. Show only Confidence. Darker blue means a higher maximum predicted class probability. These probabilities have not been calibrated. On patch 10467, 571 June logistic predictions with confidence at least 0.8 were wrong.
 4. Show only Entropy. Higher values are purple. The index is minus the sum of p log p over 18 classes divided by log 18, with zero terms contributing zero. A uniform distribution gives 1. Low entropy can coexist with a wrong prediction.

@@ -1,6 +1,6 @@
 # Milestone 2.4 · Class weighting and validation errors
 
-Keep the unweighted June logistic model as the early-season comparison for radar. Its 42.41% macro F1 and 32.71% mean IoU lead the March–July paired runs. July weighted logistic regression is worth retaining for minority-class comparisons. October is retrospective.
+The unweighted June logistic model is the early-season reference for the planned radar comparison. Its 42.41% macro F1 and 32.71% mean IoU lead the March–July paired runs. July weighted logistic regression is worth retaining for minority-class comparisons. October is retrospective.
 
 ## Paired macro F1 (%)
 
@@ -48,4 +48,4 @@ python -m imbalance.plots
 python -m imbalance.ablation
 ```
 
-The evaluator reloads both model families, verifies predictions, labels, feature order, patch IDs, confusion matrices and aggregate scores. The ablation records scores only. Generated checkpoints stay local.
+The comparison script reloads both model families and verifies predictions, labels, feature order, patch IDs, confusion matrices and aggregate scores. The ablation records scores only. Generated checkpoints stay local.
