@@ -61,3 +61,7 @@ The QGIS projects are ready to open without rebuilding. Optional PyQGIS builders
 ## Optical preprocessing
 
 [Build and audit the 21-feature grids](optical/README.md) for six prediction dates after creating the pilot splits. All 120 patch and cutoff combinations passed the local archive checks. [View coverage by cutoff](optical/reports/summary.csv). Generated arrays stay local.
+
+## Milestone 2.4 · Class imbalance
+
+[Compare weighted models, confusion matrices and spatial errors](imbalance/README.md). June unweighted logistic regression remains the early-season reference. Weighting improved sunflower identification but reduced overall June macro F1.
