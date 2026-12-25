@@ -65,3 +65,9 @@ The QGIS projects are ready to open without rebuilding. Optional PyQGIS builders
 ## Milestone 2.4 · Class imbalance
 
 [Compare weighted models, confusion matrices and spatial errors](imbalance/README.md). June unweighted logistic regression remains the early-season reference. Weighting improved sunflower identification but reduced overall June macro F1.
+
+## Milestone 2.5 · Validation maps
+
+[Open four portable QGIS projects and the map guide](mapping/README.md). Compare prediction, reference labels, errors, confidence and entropy for four optical classifiers across six dates.
+
+![Patch 10467](mapping/overview_10467.png)
