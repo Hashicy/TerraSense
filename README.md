@@ -2,7 +2,7 @@
 
 Can Sentinel-1 radar improve early crop identification when cloud cover interrupts Sentinel-2 observations?
 
-**Milestone 2.1 · Optical preprocessing and feature engineering.** This repository contains a 20-patch optical pilot and a paired radar example. Optical baseline training and radar comparisons are planned. No model scores have been reported yet.
+ **Milestones 2.2 and 2.3 · Optical baselines.** [See the six-date comparison](baselines/README.md). Logistic regression led on validation macro F1 at every cutoff. The held-out test split remains unevaluated.
 
 ## Explore the maps
 
