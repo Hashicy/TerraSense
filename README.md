@@ -2,7 +2,7 @@
 
 Can Sentinel-1 radar improve early crop identification when cloud cover interrupts Sentinel-2 observations?
 
-**Milestone 1 · Data preparation.** This repository contains a 20-patch optical pilot and a paired radar example. Optical baseline training and radar comparisons are planned. No model scores have been reported yet.
+**Milestone 2.1 · Optical preprocessing and feature engineering.** This repository contains a 20-patch optical pilot and a paired radar example. Optical baseline training and radar comparisons are planned. No model scores have been reported yet.
 
 ## Explore the maps
 
@@ -57,3 +57,7 @@ python pilot/edges.py
 The QGIS projects are ready to open without rebuilding. Optional PyQGIS builders target QGIS 4.0.3 on macOS and require its bundled Python environment. Raw archives, generated NPZ files and the local environment stay outside Git.
 
 [Research roadmap](ROADMAP.md) · [Data attribution and licence](DATA.md)
+
+## Optical preprocessing
+
+[Build and audit the 21-feature grids](optical/README.md) for six prediction dates after creating the pilot splits. All 120 patch and cutoff combinations passed the local archive checks. [View coverage by cutoff](optical/reports/summary.csv). Generated arrays stay local.
