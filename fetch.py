@@ -25,13 +25,15 @@ if not p.exists():p.write_bytes(get(size-2600000,size))
 r.buf=p.read_bytes()
 r.start=size-len(r.buf)
 z=zipfile.ZipFile(r)
-print(z.namelist()[:3],[n for n in z.namelist() if 'metadata' in n or n.endswith('/')] [:20],flush=True)
+chunked = '--chunks' in sys.argv[1:]
 for f in z.infolist():
     name=pathlib.Path(f.filename).name
     if name=='metadata.geojson' or name in sys.argv[1:]:
         dest=root/name
         if dest.exists():continue
         r.start=f.header_offset
-        r.buf=get(r.start,min(size,r.start+f.compress_size+512))
+        end = min(size, r.start + f.compress_size + 512)
+        step = 3_000_000 if chunked else end - r.start
+        r.buf = b''.join(get(k, min(end, k + step)) for k in range(r.start, end, step))
         dest.write_bytes(z.read(f))
         print(name,flush=True)
