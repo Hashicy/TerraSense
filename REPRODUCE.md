@@ -75,3 +75,7 @@ The first command rebuilds both sample projects. The second creates four validat
 ## What stays local
 
 Raw data and the optical grids live under `data/`. The split archives, model checkpoints and separate prediction rasters are also excluded from Git. The repository includes code, sample products, portable projects, aggregate reports and plots. [Data credits and class definitions](DATA.md) apply to the derived products.
+
+## 4. Radar data
+
+The [radar workflow](radar/README.md) starts from the pilot split archives, downloads both directions and creates 20 self-contained QGIS projects. Optical model training is optional for this stage.

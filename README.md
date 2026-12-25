@@ -37,6 +37,10 @@ The distinction matters. In June, weighting helped logistic regression identify 
 | [2.4 · Error analysis](imbalance/README.md) | Class weighting, spatial errors and a feature removal experiment |
 | [2.5 · Mapping](mapping/README.md) | Four portable QGIS projects with 97 layers each |
 
+## Radar coverage
+
+[Milestone 3.1](radar/README.md) adds 2,784 radar patch observations and 20 portable alignment projects. Direct sensor comparisons peaked within one pixel per axis. Nine patches have separate label-boundary review flags.
+
 ## Limits of the evidence
 
 - The input mask identifies agricultural pixels in advance. The models do not locate farmland or delineate field boundaries.

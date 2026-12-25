@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 · Data and geography | Pilot complete | [Spatial splits and alignment](pilot/README.md) across 20 patches |
 | 2 · Optical reference | Pilot complete | [Six month-end comparisons](baselines/README.md), [class weighting](imbalance/README.md) and [validation maps](mapping/README.md) |
-| 3 · Radar integration | Planned | Compare radar alone, optical alone and combined inputs on identical pixels and dates. Use ascending and descending acquisitions where available. |
+| 3 · Radar integration | [Acquisition and spatial checks complete](radar/README.md) | Compare radar alone, optical alone and combined inputs on identical pixels and dates. Use ascending and descending acquisitions where available. |
 | 4 · Model selection | Planned | Test temporal models if summary features lose useful growth timing. Compare validation gains with training and inference costs. |
 | 5 · Research validation | Planned | Expand spatial coverage, freeze settings, then report held-out scores, per-class support and variation across folds. |
 | 6 · Research report | Planned | Publish reproducible methods, maps, limitations and findings, including negative results. |
@@ -15,4 +15,4 @@
 
 June logistic regression is the early optical reference. The proposed stress test removes optical observations during the final 14 or 28 days before each cutoff, alongside a control with no added gap. Recompute the optical features after removing dates. Simulated gaps measure sensitivity to missing observations and cannot validate cloud detection.
 
-The single radar example from patch 30000 supports visual alignment checks only. No radar classifier has been evaluated. A separate regional study in Haryana would require independently verified local labels.
+Both radar directions are available for all 20 pilot patches. No radar classifier has been evaluated. A separate regional study in Haryana would require independently verified local labels.
