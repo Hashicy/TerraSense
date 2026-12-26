@@ -87,3 +87,7 @@ Run optical preparation and radar acquisition first. The [feature workflow](rada
 ## 6. Radar-only classification
 
 [Train and verify the six radar models](radar/results/README.md#reproduction) against the optical logistic checkpoints after both feature workflows.
+
+## 7. Optical and radar fusion
+
+With both single-sensor checkpoints and feature grids available, [fit fusion and replay all 18 models](fusion/README.md#reproduction).

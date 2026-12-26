@@ -2,7 +2,7 @@
 
 TerraSense studies how early satellite imagery can identify the crop growing at a known agricultural pixel. The first experiment uses Sentinel-2 optical images of French farmland from 2018–2019. The next experiment will test whether Sentinel-1 radar helps when clouds interrupt the optical record.
 
-**Current result.** Among the March–July cutoffs, unweighted optical logistic regression through 30 June scored highest on both macro F1 (42.41%) and mean intersection over union (32.71%). These are validation results from four patches. [Radar-only logistic regression](radar/results/README.md) led in May (36.35% versus 34.15% macro F1). Optical led on the other five dates. Fusion and final testing remain pending.
+**Current result.** [Optical and radar fusion](fusion/README.md) led on validation macro F1 in March, April, May and July. July fusion scored 43.44%, the best March–July result among the three unweighted logistic models. Optical alone led in June and October. These scores use four validation patches. Controlled cloud gaps and final testing remain pending.
 
 [Explore the maps](mapping/README.md) · [Reproduce the analysis](REPRODUCE.md) · [Data and licence](DATA.md) · [Research roadmap](ROADMAP.md)
 
