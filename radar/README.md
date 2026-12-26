@@ -42,3 +42,5 @@ python -m radar.atlas
 Raw arrays stay in data/raw. The local data/radar directory holds intermediate GeoTIFFs and renders. The projects embed all four layers. Use original arrays and a prediction cutoff for subsequent feature extraction.
 
 Continue to [radar features and crop profiles](features/README.md) for Milestone 3.2.
+
+[Milestone 3.3](results/README.md) compares six radar-only models with the optical baseline.

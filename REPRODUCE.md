@@ -83,3 +83,7 @@ The [radar workflow](radar/README.md) starts from the pilot split archives, down
 ## 5. Radar features and crop profiles
 
 Run optical preparation and radar acquisition first. The [feature workflow](radar/features/README.md#rebuild-and-verify) builds and audits 120 local grids under `data/sar_features/` and generates the training profiles.
+
+## 6. Radar-only classification
+
+[Train and verify the six radar models](radar/results/README.md#reproduction) against the optical logistic checkpoints after both feature workflows.

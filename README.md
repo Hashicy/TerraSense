@@ -2,7 +2,7 @@
 
 TerraSense studies how early satellite imagery can identify the crop growing at a known agricultural pixel. The first experiment uses Sentinel-2 optical images of French farmland from 2018–2019. The next experiment will test whether Sentinel-1 radar helps when clouds interrupt the optical record.
 
-**Current result.** Among the March–July cutoffs, unweighted logistic regression through 30 June scored highest on both macro F1 (42.41%) and mean intersection over union (32.71%). These are validation results from four patches. The radar comparison and final test evaluation are still pending.
+**Current result.** Among the March–July cutoffs, unweighted optical logistic regression through 30 June scored highest on both macro F1 (42.41%) and mean intersection over union (32.71%). These are validation results from four patches. [Radar-only logistic regression](radar/results/README.md) led in May (36.35% versus 34.15% macro F1). Optical led on the other five dates. Fusion and final testing remain pending.
 
 [Explore the maps](mapping/README.md) · [Reproduce the analysis](REPRODUCE.md) · [Data and licence](DATA.md) · [Research roadmap](ROADMAP.md)
 
@@ -41,11 +41,13 @@ The distinction matters. In June, weighting helped logistic regression identify 
 
 [Milestone 3.1](radar/README.md) adds 2,784 radar patch observations and 20 portable alignment projects. Direct sensor comparisons peaked within one pixel per axis. Nine patches have separate label-boundary review flags.
 
+[Milestone 3.2](radar/features/README.md) adds 24 radar features at six cutoffs and compares seasonal radar returns with NDVI for 18 agricultural classes.
+
+[Milestone 3.3](radar/results/README.md) compares radar and optical logistic regression on identical validation pixels.
+
 ## Limits of the evidence
 
 - The input mask identifies agricultural pixels in advance. The models do not locate farmland or delineate field boundaries.
 - The splits share four satellite tiles. Nearby pixels within a field are correlated, and four validation patches provide limited evidence about other regions.
 - Cloud and shadow flags use heuristics. Confidence values are uncalibrated. In June, 1,897 incorrect logistic predictions had confidence of at least 80%.
 - The held-out test patches have been prepared and checked for integrity. Model selection and reported scores use validation data only.
-
-[Milestone 3.2](radar/features/README.md) adds 24 radar features at six cutoffs and compares seasonal radar returns with NDVI for 18 agricultural classes.
