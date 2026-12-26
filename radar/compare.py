@@ -20,7 +20,7 @@ def replay(module, date):
     with np.load(stem.with_suffix('.npz')) as saved:
         for key, arr in zip(['truth', 'patch', 'pred'], [y, ids, p]):
             np.testing.assert_array_equal(saved[key], arr)
-    folder = common.RESULTS if module is common else logistic.REPORT
+    folder = common.RESULTS if module is common else module.REPORT
     cm = confusion_matrix(y, p, labels=np.arange(1, 19))
     np.testing.assert_array_equal(cm, np.loadtxt(folder / f'logistic_{date}.csv', delimiter=','))
     labels = np.unique(y)
@@ -51,9 +51,13 @@ def compare():
             w = csv.writer(f, lineterminator='\n')
             w.writerow(fields)
             w.writerows(values)
+    plot(rows, logistic.REPORT, [(1, 'Optical', '#10765b', 'o'), (5, 'Radar', '#b94d20', 's')])
+
+
+def plot(rows, folder, series):
     fig, axes = plt.subplots(2, 2, figsize=(10, 7), sharex=True, sharey=True)
     for j, (ax, title) in enumerate(zip(axes.flat, ['Accuracy', 'Macro F1', 'Mean IoU', 'Balanced accuracy'])):
-        for offset, label, color, marker in [(1,'Optical','#10765b','o'), (5,'Radar','#b94d20','s')]:
+        for offset, label, color, marker in series:
             ax.plot([3,4,5,6,7,10], np.array(rows)[:, offset+j]*100, marker=marker,
                     color=color, label=label, lw=2)
         ax.set_title(title, loc='left', weight='bold')
@@ -61,11 +65,11 @@ def compare():
         ax.set_yticks(range(0,81,20), [f'{v}%' for v in range(0,81,20)])
         ax.grid(axis='y', alpha=.22)
         ax.spines[:].set_visible(False)
-    fig.legend(*axes[0,0].get_legend_handles_labels(), loc='upper right', ncol=2, frameon=False)
-    fig.suptitle('Crop classification at six 2019 cutoffs', x=.08, ha='left', weight='bold')
+    fig.legend(*axes[0,0].get_legend_handles_labels(), loc='upper right', ncol=len(series), frameon=False)
+    fig.suptitle('Crop classification · 2019', x=.08, ha='left', weight='bold')
     fig.text(.08,.02,'Unweighted logistic regression  •  26,722 validation pixels  •  4 patches  •  10 supported classes')
     fig.tight_layout(rect=(0,.06,1,.94))
-    fig.savefig(logistic.REPORT / 'comparison.png', dpi=160)
+    fig.savefig(folder / 'comparison.png', dpi=160)
     plt.close(fig)
 
 
