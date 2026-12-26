@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 · Data and geography | Pilot complete | [Spatial splits and alignment](pilot/README.md) across 20 patches |
 | 2 · Optical reference | Pilot complete | [Six month-end comparisons](baselines/README.md), [class weighting](imbalance/README.md) and [validation maps](mapping/README.md) |
-| 3 · Radar integration | [Acquisition and spatial checks complete](radar/README.md) | Compare radar alone, optical alone and combined inputs on identical pixels and dates. Use ascending and descending acquisitions where available. |
+| 3 · Radar integration | [Features and seasonal profiles complete](radar/features/README.md) | Compare radar alone, optical alone and combined inputs on identical pixels and dates. Use ascending and descending acquisitions where available. |
 | 4 · Model selection | Planned | Test temporal models if summary features lose useful growth timing. Compare validation gains with training and inference costs. |
 | 5 · Research validation | Planned | Expand spatial coverage, freeze settings, then report held-out scores, per-class support and variation across folds. |
 | 6 · Research report | Planned | Publish reproducible methods, maps, limitations and findings, including negative results. |

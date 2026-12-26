@@ -79,3 +79,7 @@ Raw data and the optical grids live under `data/`. The split archives, model che
 ## 4. Radar data
 
 The [radar workflow](radar/README.md) starts from the pilot split archives, downloads both directions and creates 20 self-contained QGIS projects. Optical model training is optional for this stage.
+
+## 5. Radar features and crop profiles
+
+Run optical preparation and radar acquisition first. The [feature workflow](radar/features/README.md#rebuild-and-verify) builds and audits 120 local grids under `data/sar_features/` and generates the training profiles.

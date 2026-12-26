@@ -47,3 +47,5 @@ The distinction matters. In June, weighting helped logistic regression identify 
 - The splits share four satellite tiles. Nearby pixels within a field are correlated, and four validation patches provide limited evidence about other regions.
 - Cloud and shadow flags use heuristics. Confidence values are uncalibrated. In June, 1,897 incorrect logistic predictions had confidence of at least 80%.
 - The held-out test patches have been prepared and checked for integrity. Model selection and reported scores use validation data only.
+
+[Milestone 3.2](radar/features/README.md) adds 24 radar features at six cutoffs and compares seasonal radar returns with NDVI for 18 agricultural classes.
