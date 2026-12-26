@@ -35,10 +35,10 @@ def matrix(date, split):
     return x, y, ids
 
 
-def train():
+def train(matrix=matrix, results=REPORT, models=MODELS, names=NAMES):
     warnings.simplefilter('error', ConvergenceWarning)
-    REPORT.mkdir(exist_ok=True)
-    MODELS.mkdir(exist_ok=True, parents=True)
+    results.mkdir(exist_ok=True)
+    models.mkdir(exist_ok=True, parents=True)
     rows = []
     for date in DATES:
         x, y, patches = matrix(date, 'train')
@@ -51,13 +51,13 @@ def train():
         np.testing.assert_array_equal(model.classes_, np.arange(1, 19))
         cm = confusion_matrix(truth, pred, labels=model.classes_)
         assert cm.sum() == len(truth) and (cm.sum(1) > 0).sum() == 10
-        stem = MODELS / f'logistic_{date}'
+        stem = models / f'logistic_{date}'
         joblib.dump(model, stem.with_suffix('.joblib'), compress=1)
-        np.savez_compressed(stem.with_suffix('.npz'), truth=truth, pred=pred, patch=ids, names=NAMES)
-        np.savetxt(REPORT / f'logistic_{date}.csv', cm, delimiter=',', fmt='%d')
+        np.savez_compressed(stem.with_suffix('.npz'), truth=truth, pred=pred, patch=ids, names=names)
+        np.savetxt(results / f'logistic_{date}.csv', cm, delimiter=',', fmt='%d')
         rows.append([date, *map(float, metrics(cm)), int(model.n_iter_.max())])
         print(rows[-1], flush=True)
-    with (REPORT / 'logistic.csv').open('w', newline='') as f:
+    with (results / 'logistic.csv').open('w', newline='') as f:
         w = csv.writer(f, lineterminator='\n')
         w.writerow('date accuracy macro_f1 miou balanced_accuracy iterations'.split())
         w.writerows(rows)
