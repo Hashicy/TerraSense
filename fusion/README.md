@@ -27,7 +27,7 @@ Fusion led on validation macro F1 at four cutoffs. May saw the largest gain over
 
 In May, fusion improved grapevine F1 to 82.79% and maize to 74.73%. Radar retained a large advantage on soft winter wheat (67.85% versus 53.65% fusion). Fusion achieved higher macro F1 while radar achieved higher accuracy. The metrics weight crops and pixels differently.
 
-In June, winter rapeseed F1 fell from 37.41% optical to 9.03% fusion. This class alone reduced the difference in macro F1 by 2.84 points before gains elsewhere. Rapeseed occurs in only one validation patch. Nearby pixels are correlated, and four patches provide limited evidence of geographic generalization. These comparisons use observed optical availability. A controlled cloud-gap experiment is still needed.
+In June, winter rapeseed F1 fell from 37.41% optical to 9.03% fusion. This class alone reduced the difference in macro F1 by 2.84 points before gains elsewhere. Rapeseed occurs in only one validation patch. Nearby pixels are correlated, and four patches provide limited evidence of geographic generalization. These comparisons use observed optical availability. The [controlled outage experiment](../gaps/README.md) measures sensitivity to missing recent acquisitions.
 
 ## Reproduction
 

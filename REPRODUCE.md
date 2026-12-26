@@ -91,3 +91,7 @@ Run optical preparation and radar acquisition first. The [feature workflow](rada
 ## 7. Optical and radar fusion
 
 With both single-sensor checkpoints and feature grids available, [fit fusion and replay all 18 models](fusion/README.md#reproduction).
+
+## 8. Optical outages
+
+After fitting all 18 classifiers, [simulate the 14-day and 28-day outages and verify the controls](gaps/README.md#reproduce).

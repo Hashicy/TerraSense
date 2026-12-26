@@ -1,8 +1,8 @@
 # TerraSense
 
-TerraSense studies how early satellite imagery can identify the crop growing at a known agricultural pixel. The first experiment uses Sentinel-2 optical images of French farmland from 2018–2019. The next experiment will test whether Sentinel-1 radar helps when clouds interrupt the optical record.
+TerraSense studies how early satellite imagery can identify the crop growing at a known agricultural pixel. The first experiment uses Sentinel-2 optical images of French farmland from 2018–2019. The [outage experiment](gaps/README.md) tests how the classifiers respond when recent optical observations are missing.
 
-**Current result.** [Optical and radar fusion](fusion/README.md) led on validation macro F1 in March, April, May and July. July fusion scored 43.44%, the best March–July result among the three unweighted logistic models. Optical alone led in June and October. These scores use four validation patches. Controlled cloud gaps and final testing remain pending.
+**Current result.** [Optical and radar fusion](fusion/README.md) led on validation macro F1 in March, April, May and July. July fusion scored 43.44%, the best March–July result among the three unweighted logistic models. Optical alone led in June and October. These scores use four validation patches. With simulated 14-day optical gaps, fusion led on six-date mean macro F1 (30.96%). With 28-day gaps, radar alone led (26.51%). Final testing remains pending.
 
 [Explore the maps](mapping/README.md) · [Reproduce the analysis](REPRODUCE.md) · [Data and licence](DATA.md) · [Research roadmap](ROADMAP.md)
 
